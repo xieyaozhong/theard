@@ -1,115 +1,151 @@
 {
-  "generated_at": "2026-11-29T15:35:45+08:00",
+  "generated_at": "2026-11-30T01:55:16+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "新北市副市長",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "468 pts / 227 comments",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "波克夏·海瑟威",
       "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://www.wealth.com.tw/articles/6ccdcad2-a3bc-421b-8df6-2ac66824c45d",
-      "context": "2026九合一大選》從配角到主將！李四川首度參選就當選 68歲走上新北市長之路"
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5653853",
+      "context": "最好投資不是股票！巴菲特揭致富關鍵 2大高報酬標的曝光"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "439 pts / 127 comments",
-      "url": "https://tinysfo.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "The importance of understanding what the fuck is going on",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "316 pts / 191 comments",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "385 pts / 216 comments",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "291 pts / 122 comments",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
+      "title": "Your family should have a shared two-factor authentication code",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "222 pts / 62 comments",
-      "url": "https://www.attentionshoppers.net/",
+      "traffic": "188 pts / 65 comments",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "黑豹旗",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "Disk Utility needs loving care and attention",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "123 pts / 79 comments",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "186 pts / 56 comments",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "125 pts / 41 comments",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E7%9B%83%E9%BB%91%E8%B1%B9%E6%97%97-%E5%8A%89%E4%BB%BB%E5%8F%B3%E7%84%A1%E6%B3%95%E4%B8%8A%E5%A0%B4-%E5%B9%B3%E9%8E%AE%E9%AB%98%E4%B8%AD%E6%8E%A8%E8%8C%83%E5%8D%9A%E8%B6%85%E5%B0%8D%E6%88%B0%E5%8C%97%E7%A7%91%E9%99%84%E5%B7%A5-043440190.html",
-      "context": "中信盃黑豹旗》劉任右無法上場！ 平鎮高中推范博超對戰北科附工"
-    },
-    {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "66 pts / 25 comments",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "traffic": "117 pts / 19 comments",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "91 pts / 6 comments",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 84,
+      "traffic": "73 pts / 46 comments",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "People who refuse to let their gadgets die",
-      "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "28 pts / 16 comments",
-      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "陳昭瑋",
+      "title": "兵工廠 對 曼城",
       "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1130-%E6%9B%BC%E5%9F%8E%E9%80%A34%E8%BC%AA%E4%B8%8D%E5%8B%9D-%E5%85%B5%E5%B7%A5%E5%BB%A0%E6%89%8B%E6%8F%A1%E4%B8%BB%E5%A0%B4%E5%84%AA%E5%8B%A2-074440516.html",
+      "context": "足球運彩分析》11/30 曼城連4輪不勝 兵工廠手握主場優勢"
+    },
+    {
+      "title": "愛爾達",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "法 蘭 基 蒙 塔 斯",
+      "title": "deportivo vs barcelona",
       "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "https://www.mlb.com/news/frankie-montas-reds-contract",
-      "context": "Reds reach 1-year deal with revitalized Montas (source)"
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://as.com/futbol/primera/deportivo-barcelona-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202611-d/",
+      "context": "Deportivo - Barcelona hoy, en directo: LaLiga EA Sports en vivo, última hora en Riazor"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "68 pts / 13 comments",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "新北市副市長",
+      "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「新北市副市長」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「新北市副市長」推到更高的注意力位置。2026九合一大選》從配角到主將！李四川首度參選就當選 68歲走上新北市長之路。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        }
+      ]
+    },
+    {
+      "topic": "波克夏·海瑟威",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「波克夏·海瑟威」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「波克夏·海瑟威」推到更高的注意力位置。最好投資不是股票！巴菲特揭致富關鍵 2大高報酬標的曝光。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,57 +167,21 @@
       "sources": [
         {
           "source": "GOOGLE TRENDS / TW",
-          "title": "新北市副市長",
-          "url": "https://www.wealth.com.tw/articles/6ccdcad2-a3bc-421b-8df6-2ac66824c45d"
+          "title": "波克夏·海瑟威",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5653853"
         }
       ]
     },
     {
-      "topic": "Show HN: I made a tiny live replica of SFO",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「Show HN: I made a tiny live replica of SFO」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Show HN: I made a tiny live replica of SFO」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "url": "https://tinysfo.com/"
-        }
-      ]
-    },
-    {
-      "topic": "The importance of understanding what the fuck is going on",
+      "topic": "Your family should have a shared two-factor authentication code",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「The importance of understanding what the fuck is going on」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Your family should have a shared two-factor authentication code」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The importance of understanding what the fuck is going on」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Your family should have a shared two-factor authentication code」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The importance of understanding what the fuck is going on",
-          "url": "https://blog.jsbarretto.com/post/understanding"
+          "title": "Your family should have a shared two-factor authentication code",
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
         }
       ]
     }
