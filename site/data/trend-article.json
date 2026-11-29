@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-11-29T07:42:54+08:00",
+  "generated_at": "2026-11-29T15:35:45+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
+      "title": "新北市副市長",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://www.wealth.com.tw/articles/6ccdcad2-a3bc-421b-8df6-2ac66824c45d",
+      "context": "2026九合一大選》從配角到主將！李四川首度參選就當選 68歲走上新北市長之路"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "989 pts / 404 comments",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 90,
+      "traffic": "439 pts / 127 comments",
+      "url": "https://tinysfo.com/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "title": "The importance of understanding what the fuck is going on",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "884 pts / 331 comments",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "558 pts / 215 comments",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 90,
+      "traffic": "316 pts / 191 comments",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Gmail \"Send as\" ends January 2027",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "206 pts / 150 comments",
+      "score": 90,
+      "traffic": "385 pts / 216 comments",
       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "208 pts / 84 comments",
-      "url": "https://tinysfo.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Computer Disease (2020)",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "178 pts / 65 comments",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "140 pts / 74 comments",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "PocketBase has moved off GitHub",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "61 pts / 28 comments",
+      "score": 89,
+      "traffic": "291 pts / 122 comments",
       "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "下士",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%BB%BF%E5%8B%A4%E5%8B%99%E6%8E%92%E7%8F%AD-%E6%B5%B7%E5%B7%A1%E4%B8%8B%E5%A3%AB%E6%91%94%E6%A4%85-%E8%83%B8%E5%8F%A3%E6%92%9E%E5%A3%AB%E5%AE%98%E9%95%B7-%E4%B8%8B%E5%A0%B4%E6%85%98%E4%BA%86-021408594.html",
-      "context": "不滿勤務排班！海巡下士摔椅、胸口撞士官長 下場慘了"
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "222 pts / 62 comments",
+      "url": "https://www.attentionshoppers.net/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "madrid vs alavés",
+      "title": "黑豹旗",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://as.com/futbol/primera/real-madrid-alaves-hoy-en-directo-laliga-ea-sports-en-vivo-ultima-hora-en-el-bernabeu-f202611-d/",
-      "context": "Real Madrid 1-2 Alavés: resumen, goles y resultado"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E7%9B%83%E9%BB%91%E8%B1%B9%E6%97%97-%E5%8A%89%E4%BB%BB%E5%8F%B3%E7%84%A1%E6%B3%95%E4%B8%8A%E5%A0%B4-%E5%B9%B3%E9%8E%AE%E9%AB%98%E4%B8%AD%E6%8E%A8%E8%8C%83%E5%8D%9A%E8%B6%85%E5%B0%8D%E6%88%B0%E5%8C%97%E7%A7%91%E9%99%84%E5%B7%A5-043440190.html",
+      "context": "中信盃黑豹旗》劉任右無法上場！ 平鎮高中推范博超對戰北科附工"
     },
     {
-      "title": "thứ hạng của man utd gặp brentford",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.starnewskorea.com/vi/sports/2026/11/29/2026112904313945951",
-      "context": "Hàng ngàn cổ động viên Manchester United rời sân sớm, những người còn lại hô vang phẫn nộ \"các bạn không xứng đáng mặc áo này\"... lại thua 0-4"
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "66 pts / 25 comments",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "title": "Optimizing Rustc's next trait solver",
       "source": "HACKER NEWS",
       "score": 82,
-      "traffic": "60 pts / 24 comments",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "traffic": "91 pts / 6 comments",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "People who refuse to let their gadgets die",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "28 pts / 16 comments",
+      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "陳昭瑋",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 79,
+      "traffic": "200+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "法 蘭 基 蒙 塔 斯",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 79,
+      "traffic": "200+",
+      "url": "https://www.mlb.com/news/frankie-montas-reds-contract",
+      "context": "Reds reach 1-year deal with revitalized Montas (source)"
     }
   ],
   "articles": [
     {
-      "topic": "Audible removes download option for purchased audiobooks",
+      "topic": "新北市副市長",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Audible removes download option for purchased audiobooks」開始升溫，我們真正該看的不是熱度",
+      "title": "當「新北市副市長」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Audible removes download option for purchased audiobooks」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「新北市副市長」推到更高的注意力位置。2026九合一大選》從配角到主將！李四川首度參選就當選 68歲走上新北市長之路。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "HACKER NEWS",
-          "title": "Audible removes download option for purchased audiobooks",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+          "source": "GOOGLE TRENDS / TW",
+          "title": "新北市副市長",
+          "url": "https://www.wealth.com.tw/articles/6ccdcad2-a3bc-421b-8df6-2ac66824c45d"
         }
       ]
     },
     {
-      "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "topic": "Show HN: I made a tiny live replica of SFO",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Does Task Framing Change How Claude Code Works? A Preliminary Study」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Show HN: I made a tiny live replica of SFO」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Does Task Framing Change How Claude Code Works? A Preliminary Study」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Show HN: I made a tiny live replica of SFO」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/"
         }
       ]
     },
     {
-      "topic": "Silently degrading the model's capabilities is sabotage",
+      "topic": "The importance of understanding what the fuck is going on",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Silently degrading the model's capabilities is sabotage」開始升溫，我們真正該看的不是熱度",
+      "title": "當「The importance of understanding what the fuck is going on」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Silently degrading the model's capabilities is sabotage」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「The importance of understanding what the fuck is going on」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+          "title": "The importance of understanding what the fuck is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding"
         }
       ]
     }
