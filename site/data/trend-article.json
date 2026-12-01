@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-11-30T21:51:07+08:00",
+  "generated_at": "2026-12-01T13:50:15+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "title": "We Must Pace the Frontier, Part 2",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "459 pts / 162 comments",
-      "url": "https://news.ycombinator.com/item?id=50697631",
+      "score": 94,
+      "traffic": "427 pts / 872 comments",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Post-quantum encryption adoption",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "345 pts / 179 comments",
-      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 91,
+      "traffic": "461 pts / 270 comments",
+      "url": "https://cirg.org/statements/1/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Sudoku's Hidden Rule",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "326 pts / 200 comments",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "332 pts / 153 comments",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "traffic": "386 pts / 143 comments",
+      "url": "https://www.crowdgpt.net/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "217 pts / 106 comments",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "133 pts / 94 comments",
-      "url": "https://github.com/QuixiAI/nvdriver",
+      "traffic": "192 pts / 79 comments",
+      "url": "https://usb2shell.com/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "226 pts / 81 comments",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "score": 85,
+      "traffic": "89 pts / 63 comments",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The state of Rust allocators in 2026: stabilised",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "145 pts / 55 comments",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "score": 85,
+      "traffic": "122 pts / 41 comments",
+      "url": "https://adventofpuzzles.io/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "貨幣政策",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "碰撞",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://tw.news.yahoo.com/%E7%96%91%E5%85%A7%E8%BC%AA%E5%B7%AE%E5%A5%AA%E5%91%BD-%E9%AB%98%E9%9B%84%E5%B0%8F%E6%B8%AF%E6%9B%B3%E5%BC%95%E8%BB%8A%E5%8F%B3%E8%BD%89%E6%92%9E%E6%A9%9F%E8%BB%8A-%E9%A8%8E%E5%A3%AB%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1-025831626.html",
-      "context": "疑內輪差奪命！高雄小港曳引車右轉撞機車 騎士當場死亡"
-    },
-    {
-      "title": "Roc version 0.1.0, eight years in the making",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "80 pts / 4 comments",
-      "url": "https://rtfeldman.com/roc-0.1.0",
+      "score": 85,
+      "traffic": "108 pts / 41 comments",
+      "url": "https://bel.belfortlabs.com/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "63 pts / 10 comments",
-      "url": "https://weights-as-code.pages.dev/",
-      "context": "High-engagement technology discussion"
+      "title": "黃金",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%87%91%E5%83%B9%E5%9B%9E%E5%8D%87%E7%AA%81%E7%A0%B4-3-600-%E7%BE%8E%E5%85%83-%E6%A9%9F%E6%A7%8B%E5%BB%BA%E8%AD%B0%E6%8A%95%E8%B3%87%E4%BA%BA%E6%9A%AB%E6%99%82%E8%A7%80%E6%9C%9B-224834222.html",
+      "context": "國際金價回升突破 3,600 美元 機構建議投資人暫時觀望"
     },
     {
-      "title": "林于凱",
+      "title": "林廷奕 基隆",
       "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "https://www.ettoday.net/news/20261129/3280402.htm",
-      "context": "重返高雄議會夢碎！林于凱「落選頭」吐心聲：這是最後一次參選"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://udn.com/news/story/7320/9912883",
+      "context": "選後傳悲劇 基隆林姓市議員候選人落選 今被發現和10歲女兒陳屍家中"
     },
     {
-      "title": "黃呂錦茹",
+      "title": "nono",
       "source": "GOOGLE TRENDS / TW",
-      "score": 77,
-      "traffic": "100+",
+      "score": 84,
+      "traffic": "1000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     }
   ],
   "articles": [
     {
-      "topic": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "topic": "We Must Pace the Frontier, Part 2",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Ask HN: Apple suspended my dev account 69 days ago and no human will respond」開始升溫，我們真正該看的不是熱度",
+      "title": "當「We Must Pace the Frontier, Part 2」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: Apple suspended my dev account 69 days ago and no human will respond」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「We Must Pace the Frontier, Part 2」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-          "url": "https://news.ycombinator.com/item?id=50697631"
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
         }
       ]
     },
     {
-      "topic": "Post-quantum encryption adoption",
+      "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Post-quantum encryption adoption」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Initial Assessment of Anthropic's Findings on Lattice Cryptography」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Post-quantum encryption adoption」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Initial Assessment of Anthropic's Findings on Lattice Cryptography」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Post-quantum encryption adoption",
-          "url": "https://radar.cloudflare.com/post-quantum"
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/"
         }
       ]
     },
     {
-      "topic": "Sudoku's Hidden Rule",
+      "topic": "Best Buy will officially sell physical media in stores again",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Sudoku's Hidden Rule」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Best Buy will officially sell physical media in stores again」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Sudoku's Hidden Rule」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Best Buy will officially sell physical media in stores again」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Sudoku's Hidden Rule",
-          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+          "title": "Best Buy will officially sell physical media in stores again",
+          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
         }
       ]
     }
