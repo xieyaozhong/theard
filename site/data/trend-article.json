@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-01T13:50:15+08:00",
+  "generated_at": "2026-12-02T10:47:39+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "We Must Pace the Frontier, Part 2",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "source": "HACKER NEWS",
       "score": 94,
-      "traffic": "427 pts / 872 comments",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "traffic": "1041 pts / 434 comments",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "title": "Warren Buffett has died",
+      "source": "HACKER NEWS",
+      "score": 94,
+      "traffic": "1166 pts / 448 comments",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "391 pts / 524 comments",
+      "url": "https://adventofcode.com/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Cryptopocalypse",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "461 pts / 270 comments",
-      "url": "https://cirg.org/statements/1/",
+      "traffic": "495 pts / 281 comments",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Best Buy will officially sell physical media in stores again",
+      "title": "Ty 1.0: Fast Python type checker and language server",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "326 pts / 200 comments",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "traffic": "464 pts / 114 comments",
+      "url": "https://astral.sh/blog/ty-1.0",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "386 pts / 143 comments",
-      "url": "https://www.crowdgpt.net/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "title": "ATProto's private data protocol is now in beta",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "217 pts / 106 comments",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "traffic": "244 pts / 110 comments",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "192 pts / 79 comments",
-      "url": "https://usb2shell.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "89 pts / 63 comments",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "traffic": "151 pts / 42 comments",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "122 pts / 41 comments",
-      "url": "https://adventofpuzzles.io/",
+      "traffic": "99 pts / 49 comments",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "108 pts / 41 comments",
-      "url": "https://bel.belfortlabs.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "黃金",
+      "title": "勇士 對 爵士",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%87%91%E5%83%B9%E5%9B%9E%E5%8D%87%E7%AA%81%E7%A0%B4-3-600-%E7%BE%8E%E5%85%83-%E6%A9%9F%E6%A7%8B%E5%BB%BA%E8%AD%B0%E6%8A%95%E8%B3%87%E4%BA%BA%E6%9A%AB%E6%99%82%E8%A7%80%E6%9C%9B-224834222.html",
-      "context": "國際金價回升突破 3,600 美元 機構建議投資人暫時觀望"
+      "url": "https://sports.sina.cn/nba/other/2026-12-02/detail-inkasuis9409507.d.html?vt=4",
+      "context": "停车比看球贵！勇士今日打灰熊主场门票最低22刀 停车费需31刀"
     },
     {
-      "title": "林廷奕 基隆",
+      "title": "2367",
       "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://udn.com/news/story/7320/9912883",
-      "context": "選後傳悲劇 基隆林姓市議員候選人落選 今被發現和10歲女兒陳屍家中"
-    },
-    {
-      "title": "nono",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
+      "score": 82,
+      "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "81 pts / 12 comments",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "49 pts / 25 comments",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "We Must Pace the Frontier, Part 2",
+      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「We Must Pace the Frontier, Part 2」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Amazon Ergo: A fast, cost-effective open-weights model」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「We Must Pace the Frontier, Part 2」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Amazon Ergo: A fast, cost-effective open-weights model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "We Must Pace the Frontier, Part 2",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },
     {
-      "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "topic": "Warren Buffett has died",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Initial Assessment of Anthropic's Findings on Lattice Cryptography」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Warren Buffett has died」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Initial Assessment of Anthropic's Findings on Lattice Cryptography」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Warren Buffett has died」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "url": "https://cirg.org/statements/1/"
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
         }
       ]
     },
     {
-      "topic": "Best Buy will officially sell physical media in stores again",
+      "topic": "Advent of Code 2026",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Best Buy will officially sell physical media in stores again」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Advent of Code 2026」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Best Buy will officially sell physical media in stores again」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Advent of Code 2026」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Best Buy will officially sell physical media in stores again",
-          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/"
         }
       ]
     }
