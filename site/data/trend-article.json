@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-02T10:47:39+08:00",
+  "generated_at": "2026-12-03T10:28:51+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1041 pts / 434 comments",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 96,
+      "traffic": "1658 pts / 877 comments",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Warren Buffett has died",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "source": "HACKER NEWS",
       "score": 94,
-      "traffic": "1166 pts / 448 comments",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "traffic": "324 pts / 969 comments",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Advent of Code 2026",
+      "title": "Anthropic and OpenAI should release their secret internal models",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "391 pts / 524 comments",
-      "url": "https://adventofcode.com/",
+      "traffic": "553 pts / 364 comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Cryptopocalypse",
+      "title": "What to Make of the NSA Advisory",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "495 pts / 281 comments",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "traffic": "582 pts / 177 comments",
+      "url": "https://words.filippo.io/nsa-advisory/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ty 1.0: Fast Python type checker and language server",
+      "title": "The end of freelance web development",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "367 pts / 326 comments",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "464 pts / 114 comments",
-      "url": "https://astral.sh/blog/ty-1.0",
+      "traffic": "496 pts / 111 comments",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "ATProto's private data protocol is now in beta",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "149 pts / 191 comments",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Laravel Go",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "244 pts / 110 comments",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "traffic": "161 pts / 127 comments",
+      "url": "https://github.com/laravel/go",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "151 pts / 42 comments",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "score": 87,
+      "traffic": "86 pts / 156 comments",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "99 pts / 49 comments",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "score": 87,
+      "traffic": "187 pts / 89 comments",
+      "url": "https://8e9f.github.io/amber_eye/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "勇士 對 爵士",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://sports.sina.cn/nba/other/2026-12-02/detail-inkasuis9409507.d.html?vt=4",
-      "context": "停车比看球贵！勇士今日打灰熊主场门票最低22刀 停车费需31刀"
+      "title": "Zig gets improved float parser/formatter",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "170 pts / 41 comments",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "2367",
+      "title": "敬鵬",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
+      "score": 79,
+      "traffic": "200+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
-    },
-    {
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "81 pts / 12 comments",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-      "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "49 pts / 25 comments",
-      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "topic": "NSA advises immediate transition to post-quantum cryptography",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Amazon Ergo: A fast, cost-effective open-weights model」開始升溫，我們真正該看的不是熱度",
+      "title": "當「NSA advises immediate transition to post-quantum cryptography」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Amazon Ergo: A fast, cost-effective open-weights model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「NSA advises immediate transition to post-quantum cryptography」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo"
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
         }
       ]
     },
     {
-      "topic": "Warren Buffett has died",
+      "topic": "Nvidia partners with SpaceX to launch datacenters into space",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Warren Buffett has died」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Nvidia partners with SpaceX to launch datacenters into space」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Warren Buffett has died」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Nvidia partners with SpaceX to launch datacenters into space」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Warren Buffett has died",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ]
     },
     {
-      "topic": "Advent of Code 2026",
+      "topic": "Anthropic and OpenAI should release their secret internal models",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Advent of Code 2026」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Anthropic and OpenAI should release their secret internal models」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Advent of Code 2026」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Anthropic and OpenAI should release their secret internal models」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Advent of Code 2026",
-          "url": "https://adventofcode.com/"
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
         }
       ]
     }
