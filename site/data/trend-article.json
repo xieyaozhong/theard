@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-03T10:28:51+08:00",
+  "generated_at": "2026-12-04T12:25:41+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "title": "How far behind are open-weight models?",
       "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1658 pts / 877 comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 93,
+      "traffic": "576 pts / 461 comments",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "title": "Cloudflare will be fully post-quantum in 2027",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "324 pts / 969 comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "score": 93,
+      "traffic": "788 pts / 415 comments",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
+      "title": "Rex is now available to everyone",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "553 pts / 364 comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "traffic": "729 pts / 255 comments",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "What to Make of the NSA Advisory",
+      "title": "Prelude 9B open European model",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "582 pts / 177 comments",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "score": 92,
+      "traffic": "835 pts / 210 comments",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The end of freelance web development",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "367 pts / 326 comments",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "496 pts / 111 comments",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "traffic": "445 pts / 150 comments",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "title": "I quit big tech to build with AI",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "149 pts / 191 comments",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "traffic": "261 pts / 151 comments",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Laravel Go",
+      "title": "Laravel for COBOL",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "405 pts / 124 comments",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "161 pts / 127 comments",
-      "url": "https://github.com/laravel/go",
+      "traffic": "357 pts / 61 comments",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "title": "Qwen4-35B-A3B",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "86 pts / 156 comments",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "traffic": "291 pts / 54 comments",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "187 pts / 89 comments",
-      "url": "https://8e9f.github.io/amber_eye/",
+      "traffic": "258 pts / 54 comments",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "170 pts / 41 comments",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "敬鵬",
+      "title": "台中精機",
       "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://udn.com/news/story/7325/9919535",
+      "context": "影／台中第三家Costco確定地點 盧秀燕：台中精機那塊地"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "144 pts / 50 comments",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "NSA advises immediate transition to post-quantum cryptography",
+      "topic": "How far behind are open-weight models?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「NSA advises immediate transition to post-quantum cryptography」開始升溫，我們真正該看的不是熱度",
+      "title": "當「How far behind are open-weight models?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「NSA advises immediate transition to post-quantum cryptography」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「How far behind are open-weight models?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          "title": "How far behind are open-weight models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
         }
       ]
     },
     {
-      "topic": "Nvidia partners with SpaceX to launch datacenters into space",
+      "topic": "Cloudflare will be fully post-quantum in 2027",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Nvidia partners with SpaceX to launch datacenters into space」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Cloudflare will be fully post-quantum in 2027」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Nvidia partners with SpaceX to launch datacenters into space」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Cloudflare will be fully post-quantum in 2027」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
         }
       ]
     },
     {
-      "topic": "Anthropic and OpenAI should release their secret internal models",
+      "topic": "Rex is now available to everyone",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Anthropic and OpenAI should release their secret internal models」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Rex is now available to everyone」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Anthropic and OpenAI should release their secret internal models」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Rex is now available to everyone」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
         }
       ]
     }
