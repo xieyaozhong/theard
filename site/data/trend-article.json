@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-05T15:55:43+08:00",
+  "generated_at": "2026-12-06T02:04:53+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "Your Attention Costs $100k",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "865 pts / 599 comments",
-      "url": "https://an.dywa.ng/ecc.html",
+      "score": 93,
+      "traffic": "822 pts / 375 comments",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Into which trinitarian heresy hath ye fallen?",
+      "title": "Google Play Integrity locks out alternative operating systems",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "459 pts / 345 comments",
-      "url": "https://blesswrong.com",
+      "traffic": "617 pts / 273 comments",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "499 pts / 206 comments",
-      "url": "https://echo.ls/dots-cwc/",
+      "score": 89,
+      "traffic": "328 pts / 144 comments",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "502 pts / 169 comments",
-      "url": "https://cleanyour.tv",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "source": "HACKER NEWS",
+      "title": "比特 幣",
+      "source": "GOOGLE TRENDS / TW",
       "score": 88,
-      "traffic": "230 pts / 92 comments",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "context": "High-engagement technology discussion"
+      "traffic": "5000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "173 pts / 97 comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "context": "High-engagement technology discussion"
+      "title": "man utd vs coventry",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://www.skysports.com/football/live-blog/13619577/man-utd-vs-coventry-live-premier-league-match-updates-news-and-score",
+      "context": "Man Utd vs Coventry LIVE! Premier League match updates, news and score"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "170 pts / 25 comments",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "traffic": "94 pts / 75 comments",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "交通部觀光署",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://n.yam.com/Article/20261205309792",
-      "context": "觀光署辦人才培育成果發表會 今年培訓逾1,000人次"
-    },
-    {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "69 pts / 49 comments",
-      "url": "https://andonlabs.com/evals/mmm-bench",
+      "traffic": "95 pts / 27 comments",
+      "url": "https://mistral.ai/products/vibe/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "97 pts / 42 comments",
-      "url": "https://tinybrowser.ericc.ch/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "72 pts / 21 comments",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "traffic": "85 pts / 21 comments",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "65 pts / 36 comments",
+      "url": "https://github.com/openai/mcpfs",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "英超",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://m.hupu.com/bbs/644409243.html",
+      "context": "[流言板]法尔克：班福德说我不让他进食堂？没必要回应，随他说吧"
+    },
+    {
+      "title": "三重火災",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
       "source": "HACKER NEWS",
       "score": 82,
-      "traffic": "62 pts / 22 comments",
-      "url": "https://bspicesim.com/",
+      "traffic": "79 pts / 6 comments",
+      "url": "https://scene.p10node.org/en",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "topic": "Your Attention Costs $100k",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Did AI rediscover a cryptographic attack NSA had known since 2015?」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Your Attention Costs $100k」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Did AI rediscover a cryptographic attack NSA had known since 2015?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Your Attention Costs $100k」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "url": "https://an.dywa.ng/ecc.html"
+          "title": "Your Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k/"
         }
       ]
     },
     {
-      "topic": "Into which trinitarian heresy hath ye fallen?",
+      "topic": "Google Play Integrity locks out alternative operating systems",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Into which trinitarian heresy hath ye fallen?」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Google Play Integrity locks out alternative operating systems」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Into which trinitarian heresy hath ye fallen?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Google Play Integrity locks out alternative operating systems」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Into which trinitarian heresy hath ye fallen?",
-          "url": "https://blesswrong.com"
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
         }
       ]
     },
     {
-      "topic": "My OpenAI Dot made a discovery without me asking",
+      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「My OpenAI Dot made a discovery without me asking」開始升溫，我們真正該看的不是熱度",
+      "title": "當「OpenSSH: \"switch default key type generated to ECDSA NISTP384\"」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「My OpenAI Dot made a discovery without me asking」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「OpenSSH: \"switch default key type generated to ECDSA NISTP384\"」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "url": "https://echo.ls/dots-cwc/"
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
         }
       ]
     }
