@@ -1,81 +1,89 @@
 {
-  "generated_at": "2026-12-06T15:41:36+08:00",
+  "generated_at": "2026-12-07T01:56:22+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "Local models are good enough now",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1066 pts / 720 comments",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 91,
+      "traffic": "354 pts / 284 comments",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The bitter lesson for agent memory",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "267 pts / 86 comments",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 89,
+      "traffic": "372 pts / 93 comments",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "315 pts / 145 comments",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "349 pts / 105 comments",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "275 pts / 52 comments",
-      "url": "https://www.openbridge.no",
+      "traffic": "202 pts / 58 comments",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "156 pts / 51 comments",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "馬拉松",
+      "title": "阿信",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
+      "url": "https://tw.news.yahoo.com/%E9%98%BF%E4%BF%A1%E7%94%9F%E6%97%A5%E5%96%AE%E7%8D%A8%E6%94%BB%E8%9B%8B%E9%96%8B%E5%94%B1-%E4%B8%8D%E5%96%AE%E9%A3%9B%E5%AE%A3%E8%A8%80%E6%9B%9D%E5%85%89-%E8%84%AB%E5%8F%A3-%E8%B7%9F%E4%BD%A0%E5%80%91%E5%BE%88%E8%A6%8B-125900810.html",
+      "context": "阿信生日單獨攻蛋開唱！不單飛宣言曝光 脫口「跟你們很見」"
+    },
+    {
+      "title": "畢爾包 對 皇家馬德里",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "165 pts / 38 comments",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "109 pts / 35 comments",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "traffic": "82 pts / 41 comments",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Open Music Theory",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "119 pts / 22 comments",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "score": 83,
+      "traffic": "108 pts / 10 comments",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "112 pts / 32 comments",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "context": "High-engagement technology discussion"
+      "title": "熱刺 對 兵工廠",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B127-%E5%85%B5%E5%B7%A5%E5%BB%A0%E8%81%AF%E8%B3%BD3%E9%80%A3%E5%92%8C-%E7%86%B1%E5%88%BA%E8%BF%91%E6%9C%9F%E9%98%B2%E5%AE%88%E8%A1%A8%E7%8F%BE%E5%9B%9E%E7%A9%A9-070224938.html",
+      "context": "足球運彩分析》12/7 兵工廠聯賽3連和 熱刺近期防守表現回穩"
     },
     {
-      "title": "勞動部",
+      "title": "輝達暗盤",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
@@ -83,33 +91,25 @@
       "context": ""
     },
     {
-      "title": "竹 聯 幫",
+      "title": "bilbao vs madrid",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://tw.news.yahoo.com/%E8%B9%A6%E9%97%86%E9%81%AD%E6%8D%B2%E5%85%A5%E7%AB%B9%E8%81%AF%E5%B9%AB%E6%9A%B4%E5%8A%9B%E8%A8%8E%E5%82%B5%E6%A1%88-%E8%A6%AA%E7%99%BC3%E9%BB%9E%E8%81%B2%E6%98%8E-%E8%88%87%E6%88%91%E7%84%A1%E9%97%9C-%E6%89%BF%E8%AB%BE%E5%88%A4%E6%B1%BA%E5%BE%8C%E5%85%AC%E9%96%8B%E5%A7%8B%E6%9C%AB-213730219.html",
-      "context": "蹦闆遭捲入竹聯幫暴力討債案！親發3點聲明「與我無關」 承諾判決後公開始末"
-    },
-    {
-      "title": "星巴克 買 一 送 一",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.elle.com/tw/life/hot-news/g74621293/starbucks-buyonegetonefree-12/",
-      "context": "星巴克明天買一送一！12/7週一限定「好友分享日」，大杯飲料免費多一杯"
+      "url": "https://as.com/futbol/primera/athletic-club-real-madrid-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+      "context": "Athletic Club 1-1 Real Madrid: resume, goles y resultado"
     }
   ],
   "articles": [
     {
-      "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "topic": "Local models are good enough now",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Joint statement from Anthropic and OpenAI on recent advances in cryptography」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Local models are good enough now」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Joint statement from Anthropic and OpenAI on recent advances in cryptography」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Local models are good enough now」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
         }
       ]
     },
     {
-      "topic": "The bitter lesson for agent memory",
+      "topic": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「The bitter lesson for agent memory」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tencent solves 65 unsolved math problems with open-weight models and traces」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The bitter lesson for agent memory」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tencent solves 65 unsolved math problems with open-weight models and traces」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
         }
       ]
     },
     {
-      "topic": "OpenBridge, a modern standard for industrial UIs",
+      "topic": "LLM UI Smells and How to Avoid Them",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「OpenBridge, a modern standard for industrial UIs」開始升溫，我們真正該看的不是熱度",
+      "title": "當「LLM UI Smells and How to Avoid Them」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「OpenBridge, a modern standard for industrial UIs」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「LLM UI Smells and How to Avoid Them」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "OpenBridge, a modern standard for industrial UIs",
-          "url": "https://www.openbridge.no"
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
         }
       ]
     }
