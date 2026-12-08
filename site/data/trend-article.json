@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-07T21:39:08+08:00",
+  "generated_at": "2026-12-08T12:26:11+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "明天的天氣",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 95,
-      "traffic": "50000+",
-      "url": "https://udn.com/news/story/7266/9925632",
-      "context": "明天起2波冷空氣接力來襲 低溫下探16度"
+      "title": "Ask HN: Is learning a waste of time?",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "441 pts / 412 comments",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Hardware design rules you should never break",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "762 pts / 86 comments",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "483 pts / 275 comments",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "469 pts / 109 comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "387 pts / 110 comments",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "traffic": "231 pts / 216 comments",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "title": "nba",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-more-good-news-eliminating-010033748.html",
+      "context": "Celtics Get More Good News After Eliminating Pistons From NBA Cup"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "218 pts / 121 comments",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "traffic": "290 pts / 97 comments",
+      "url": "https://cohere.com/blog/transcribe-2",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "RCE Exploit in TeamViewer",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "186 pts / 41 comments",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "traffic": "195 pts / 54 comments",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "159 pts / 38 comments",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "泡 麵",
-      "source": "GOOGLE TRENDS / TW",
       "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.yahoo.com/%E4%B8%8D%E6%98%AF%E7%B6%AD%E5%8A%9B%E7%82%B8%E9%86%AC%E9%BA%B5-%E5%8F%B0%E7%81%A3-%E6%B3%A1%E9%BA%B5%E9%8A%B7%E5%94%AE%E7%8E%8B%E6%8F%AD%E6%9B%89-%E6%97%A5%E6%9C%AC%E8%B7%8C%E5%87%BA%E5%89%8D10-%E9%9F%93%E5%9C%8B%E6%A9%AB%E6%8E%839%E5%B8%AD-075500976.html",
-      "context": "不是維力炸醬麵！台灣「泡麵銷售王揭曉」日本跌出前10、韓國橫掃9席"
-    },
-    {
-      "title": "聯發科",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%9111%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E1493%EF%BC%81%E8%A1%9D%E7%A0%B41733%E8%90%AC%E5%85%83-%E9%80%A38%E6%9C%88%E8%B5%B0%E9%AB%98-085501612.html",
-      "context": "聯發科11月營收年增1493%！衝破1733萬元 連8月走高"
-    },
-    {
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "87 pts / 21 comments",
-      "url": "https://wasmdroid.dev/",
+      "traffic": "100 pts / 44 comments",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "94 pts / 20 comments",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "tsla",
+      "title": "大港人",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-      "context": "Tesla and SpaceX call off merger talks"
+      "url": "https://www.bella.tw/articles/music/61454/2027-megaport-amazing-show-wang-shixian",
+      "context": "2027大港開唱10組台團公開！美秀集團碰王識賢、宇宙人攜手蘇慧倫，雙金天后萬芳驚喜參戰"
     },
     {
-      "title": "特斯拉",
+      "title": "三商巧福",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://tw.stock.yahoo.com/news/%E7%89%B9%E6%96%AF%E6%8B%89%E5%AE%A3%E5%B8%83%E7%B5%82%E6%AD%A2%E8%88%87spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%88%A4-%E7%9B%A4%E5%89%8D%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E5%BA%A6%E5%B4%A9%E8%B7%8C%E9%80%BE10-123900235.html",
-      "context": "特斯拉宣布終止與SpaceX合併談判 盤前大跳水一度崩跌逾10%"
+      "url": "https://tw.news.yahoo.com/%E9%99%90%E6%99%829%E5%A4%A9-%E4%B8%89%E5%95%86%E5%B7%A7%E7%A6%8F%E7%89%9B%E8%82%89%E9%BA%B5%E7%89%B9%E5%83%B9119%E5%85%83-%E5%A7%93%E5%90%8D%E6%9C%89-%E7%A6%8F-%E5%86%8D%E9%80%81%E6%8E%92%E9%AA%A8-014100211.html",
+      "context": "限時9天！三商巧福牛肉麵特價119元 姓名有「福」再送排骨"
     },
     {
-      "title": "The smooth 4D Poincaré conjecture is false",
-      "source": "HACKER NEWS",
+      "title": "史考提·巴恩斯",
+      "source": "GOOGLE TRENDS / TW",
       "score": 82,
-      "traffic": "55 pts / 22 comments",
-      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-      "context": "High-engagement technology discussion"
+      "traffic": "500+",
+      "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
+      "context": "Scottie Barnes ties Raptors' record with 54 points in win"
     }
   ],
   "articles": [
     {
-      "topic": "明天的天氣",
+      "topic": "Ask HN: Is learning a waste of time?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「明天的天氣」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ask HN: Is learning a waste of time?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「明天的天氣」推到更高的注意力位置。明天起2波冷空氣接力來襲 低溫下探16度。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ask HN: Is learning a waste of time?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "明天的天氣",
-          "url": "https://udn.com/news/story/7266/9925632"
+          "source": "HACKER NEWS",
+          "title": "Ask HN: Is learning a waste of time?",
+          "url": "https://news.ycombinator.com/item?id=50797973"
         }
       ]
     },
     {
-      "topic": "Hardware design rules you should never break",
+      "topic": "Thank You HN: Six Years of Mathematics",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Hardware design rules you should never break」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Thank You HN: Six Years of Mathematics」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Hardware design rules you should never break」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Thank You HN: Six Years of Mathematics」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Hardware design rules you should never break",
-          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828"
         }
       ]
     },
     {
-      "topic": "FreeCAD 26.3 released, moving to three releases a year",
+      "topic": "They are vibecoding in the field",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「FreeCAD 26.3 released, moving to three releases a year」開始升溫，我們真正該看的不是熱度",
+      "title": "當「They are vibecoding in the field」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「FreeCAD 26.3 released, moving to three releases a year」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「They are vibecoding in the field」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "FreeCAD 26.3 released, moving to three releases a year",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
         }
       ]
     }
