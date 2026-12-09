@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-09T13:52:00+08:00",
+  "generated_at": "2026-12-10T05:11:36+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Nano Banana 3",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "951 pts / 475 comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "778 pts / 536 comments",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: I'm burned out",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "775 pts / 423 comments",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Local LLM development is here?",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "313 pts / 309 comments",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "台積電",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "Vega",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "355 pts / 87 comments",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "State of AI, 2026",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "393 pts / 134 comments",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "郭忠祐",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 88,
-      "traffic": "5000+",
-      "url": "https://tw.news.yahoo.com/%E6%9C%AC%E5%9C%9F%E5%A5%B3%E6%98%9F%E8%82%A1%E7%81%BD%E6%85%98%E8%B3%A0%E8%BF%913%E7%99%BE%E8%90%AC-%E9%81%AD%E7%88%86-%E6%B5%81%E8%90%BD%E8%A1%97%E9%A0%AD-%E9%A6%96%E5%BA%A6%E9%9C%B2%E9%9D%A2-092906357.html",
-      "context": "本土女星股災慘賠近3百萬 遭爆「流落街頭」首度露面"
-    },
-    {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "285 pts / 103 comments",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "139 pts / 100 comments",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Anneal – Formal verification for Rust programs in Lean 4",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "143 pts / 46 comments",
+      "score": 91,
+      "traffic": "718 pts / 205 comments",
       "url": "https://github.com/google/anneal",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "磊 晶",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "453 pts / 229 comments",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "406 pts / 148 comments",
+      "url": "https://weightspacelabs.ai/theta/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "361 pts / 100 comments",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "181 pts / 144 comments",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "244 pts / 62 comments",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "SwiftCrossUI",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "130 pts / 34 comments",
+      "url": "https://swiftcrossui.dev",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "152 pts / 46 comments",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "122 pts / 51 comments",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "nvidia",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E5%85%89%E5%AD%90%E9%9C%80%E6%B1%82%E7%81%AB%E7%86%B1-%E5%85%89%E9%80%9A%E8%A8%8A%E7%A3%8A%E6%99%B6%E5%BB%A0-%E5%9C%A8%E6%89%8B%E8%A8%82%E5%96%AE%E8%B6%85%E8%B6%8A%E5%85%A8%E5%B9%B4%E7%87%9F%E6%94%B6-%E7%87%9F%E9%81%8B%E7%9C%8B%E6%97%BA%E8%87%B32030%E5%B9%B4-000000251.html",
-      "context": "矽光子需求火熱！「光通訊磊晶廠」在手訂單超越全年營收 營運看旺至2030年"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+      "context": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang"
+    },
+    {
+      "title": "Proofs for Free",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "97 pts / 27 comments",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "124 pts / 22 comments",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Nano Banana 3",
+      "topic": "Anneal – Formal verification for Rust programs in Lean 4",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Nano Banana 3」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Anneal – Formal verification for Rust programs in Lean 4」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Nano Banana 3」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Anneal – Formal verification for Rust programs in Lean 4」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Nano Banana 3",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal"
         }
       ]
     },
     {
-      "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「On Donald Knuth’s lecture “Claude and The Art of Computer Programming”」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Kodak Revives Microfilm for Long-Term Records Preservation」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「On Donald Knuth’s lecture “Claude and The Art of Computer Programming”」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Kodak Revives Microfilm for Long-Term Records Preservation」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
         }
       ]
     },
     {
-      "topic": "Ask HN: I'm burned out",
+      "topic": "Theta – A foundation model trained on neural network weights directly",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Ask HN: I'm burned out」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Theta – A foundation model trained on neural network weights directly」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: I'm burned out」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Theta – A foundation model trained on neural network weights directly」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ask HN: I'm burned out",
-          "url": "https://news.ycombinator.com/item?id=50808749"
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/"
         }
       ]
     }
