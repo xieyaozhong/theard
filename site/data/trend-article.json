@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-10T05:11:36+08:00",
+  "generated_at": "2026-12-10T17:44:12+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "718 pts / 205 comments",
-      "url": "https://github.com/google/anneal",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "453 pts / 229 comments",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "406 pts / 148 comments",
-      "url": "https://weightspacelabs.ai/theta/",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "The internet needs new locks. Don't let NSA pick them",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "361 pts / 100 comments",
+      "score": 94,
+      "traffic": "1071 pts / 419 comments",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "423 pts / 205 comments",
+      "url": "https://olo-desktop.com/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "330 pts / 221 comments",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "蔡依林 演唱 會 門票",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://tw.stock.yahoo.com/news/%E6%98%9F%E5%AE%87%E8%88%AA%E7%A9%BA%E5%90%88%E4%BD%9C%E8%94%A1%E4%BE%9D%E6%9E%97-%E7%AB%9F%E6%9C%89%E5%85%8D%E6%90%B6%E7%A5%A8%E5%85%A5%E5%A0%B4%E6%96%B9%E6%B3%95-105828301.html",
+      "context": "星宇航空合作蔡依林！ 竟有免搶票入場方法？"
+    },
+    {
+      "title": "黃仁勳復職輝達年薪1美元與財務長克雷斯獲得高額報酬的詳細原因",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8E%BB%E7%95%99%E9%99%B7%E5%85%A9%E9%9B%A3-%E5%B8%82%E5%A0%B4%E5%82%B3%E8%BC%9D%E9%81%94%E6%81%90%E6%AD%A5%E5%AE%89%E9%9A%86%E7%A0%B4%E7%94%A2%E5%BE%8C%E5%A1%B5-%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E6%90%96%E9%A0%AD%E6%8F%AD-%E9%97%9C%E9%8D%B5%E5%B7%AE%E7%95%B0-042500294.html",
+      "context": "黃仁勳去留陷兩難！市場傳輝達恐步安隆破產後塵？摩根大通搖頭揭「關鍵差異」"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "181 pts / 144 comments",
-      "url": "https://news.ycombinator.com/item?id=50820868",
+      "traffic": "241 pts / 88 comments",
+      "url": "https://github.com/tiann/iDroid",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "220 pts / 126 comments",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "244 pts / 62 comments",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "traffic": "177 pts / 74 comments",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "SwiftCrossUI",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "130 pts / 34 comments",
-      "url": "https://swiftcrossui.dev",
+      "traffic": "155 pts / 42 comments",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "152 pts / 46 comments",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "traffic": "169 pts / 36 comments",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "122 pts / 51 comments",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "nvidia",
+      "title": "請提供台股大震盪收漲246點以及美聯準會、輝達財報對大盤與台積電影響的最新消息",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
-      "context": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "Proofs for Free",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "97 pts / 27 comments",
-      "url": "https://elm-lang.org/news/proofs-for-free",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "124 pts / 22 comments",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "score": 83,
+      "traffic": "67 pts / 36 comments",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Anneal – Formal verification for Rust programs in Lean 4",
+      "topic": "The internet needs new locks. Don't let NSA pick them",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Anneal – Formal verification for Rust programs in Lean 4」開始升溫，我們真正該看的不是熱度",
+      "title": "當「The internet needs new locks. Don't let NSA pick them」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Anneal – Formal verification for Rust programs in Lean 4」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「The internet needs new locks. Don't let NSA pick them」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Anneal – Formal verification for Rust programs in Lean 4",
-          "url": "https://github.com/google/anneal"
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/"
         }
       ]
     },
     {
-      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "topic": "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Kodak Revives Microfilm for Long-Term Records Preservation」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Olo – A whole desktop for Linux, in the spirit of BeOS」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Kodak Revives Microfilm for Long-Term Records Preservation」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Olo – A whole desktop for Linux, in the spirit of BeOS」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+          "url": "https://olo-desktop.com/"
         }
       ]
     },
     {
-      "topic": "Theta – A foundation model trained on neural network weights directly",
+      "topic": "A bill to provide for federal oversight of frontier AI [pdf]",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Theta – A foundation model trained on neural network weights directly」開始升溫，我們真正該看的不是熱度",
+      "title": "當「A bill to provide for federal oversight of frontier AI [pdf]」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Theta – A foundation model trained on neural network weights directly」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「A bill to provide for federal oversight of frontier AI [pdf]」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Theta – A foundation model trained on neural network weights directly",
-          "url": "https://weightspacelabs.ai/theta/"
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
         }
       ]
     }
