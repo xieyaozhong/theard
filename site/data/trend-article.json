@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-10T17:44:12+08:00",
+  "generated_at": "2026-12-11T13:55:37+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "The internet needs new locks. Don't let NSA pick them",
+      "title": "GitLab pushes a prompt injection to every instance",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1071 pts / 419 comments",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 91,
+      "traffic": "537 pts / 297 comments",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "title": "Bring back netbooks please",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "300 pts / 324 comments",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "470 pts / 256 comments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "nba",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://www.nba.com/game/por-vs-dal-0022601228/box-score",
+      "context": "Portland Trail Blazers vs Dallas Mavericks Dec 10, 2026 Box Scores"
+    },
+    {
+      "title": "Evangelion UI",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "423 pts / 205 comments",
-      "url": "https://olo-desktop.com/",
+      "traffic": "499 pts / 105 comments",
+      "url": "https://www.ff.bio/ui/evangelion",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "title": "Attention really is all you need",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "330 pts / 221 comments",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "traffic": "464 pts / 171 comments",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "蔡依林 演唱 會 門票",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 88,
-      "traffic": "5000+",
-      "url": "https://tw.stock.yahoo.com/news/%E6%98%9F%E5%AE%87%E8%88%AA%E7%A9%BA%E5%90%88%E4%BD%9C%E8%94%A1%E4%BE%9D%E6%9E%97-%E7%AB%9F%E6%9C%89%E5%85%8D%E6%90%B6%E7%A5%A8%E5%85%A5%E5%A0%B4%E6%96%B9%E6%B3%95-105828301.html",
-      "context": "星宇航空合作蔡依林！ 竟有免搶票入場方法？"
-    },
-    {
-      "title": "黃仁勳復職輝達年薪1美元與財務長克雷斯獲得高額報酬的詳細原因",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 88,
-      "traffic": "5000+",
-      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8E%BB%E7%95%99%E9%99%B7%E5%85%A9%E9%9B%A3-%E5%B8%82%E5%A0%B4%E5%82%B3%E8%BC%9D%E9%81%94%E6%81%90%E6%AD%A5%E5%AE%89%E9%9A%86%E7%A0%B4%E7%94%A2%E5%BE%8C%E5%A1%B5-%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E6%90%96%E9%A0%AD%E6%8F%AD-%E9%97%9C%E9%8D%B5%E5%B7%AE%E7%95%B0-042500294.html",
-      "context": "黃仁勳去留陷兩難！市場傳輝達恐步安隆破產後塵？摩根大通搖頭揭「關鍵差異」"
-    },
-    {
-      "title": "Run iOS 27 as an App on Android",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "241 pts / 88 comments",
-      "url": "https://github.com/tiann/iDroid",
+      "score": 89,
+      "traffic": "337 pts / 143 comments",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "220 pts / 126 comments",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "177 pts / 74 comments",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "traffic": "181 pts / 95 comments",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "title": "Pretraining data can play a large role in misalignment",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "108 pts / 82 comments",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "155 pts / 42 comments",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "traffic": "120 pts / 51 comments",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "169 pts / 36 comments",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "請提供台股大震盪收漲246點以及美聯準會、輝達財報對大盤與台積電影響的最新消息",
-      "source": "GOOGLE TRENDS / TW",
       "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "traffic": "59 pts / 51 comments",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "title": "Artex: AI autonomous penetration testing system",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "67 pts / 36 comments",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 84,
+      "traffic": "93 pts / 29 comments",
+      "url": "https://github.com/BaaRai/ARTEX",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "The internet needs new locks. Don't let NSA pick them",
+      "topic": "GitLab pushes a prompt injection to every instance",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「The internet needs new locks. Don't let NSA pick them」開始升溫，我們真正該看的不是熱度",
+      "title": "當「GitLab pushes a prompt injection to every instance」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The internet needs new locks. Don't let NSA pick them」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「GitLab pushes a prompt injection to every instance」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The internet needs new locks. Don't let NSA pick them",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
         }
       ]
     },
     {
-      "topic": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "topic": "Bring back netbooks please",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Olo – A whole desktop for Linux, in the spirit of BeOS」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Bring back netbooks please」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Olo – A whole desktop for Linux, in the spirit of BeOS」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Bring back netbooks please」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-          "url": "https://olo-desktop.com/"
+          "title": "Bring back netbooks please",
+          "url": "https://jetgirl.art/bring-back-netbooks-please/"
         }
       ]
     },
     {
-      "topic": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "topic": "Gemini Transcribe 1",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「A bill to provide for federal oversight of frontier AI [pdf]」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Gemini Transcribe 1」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「A bill to provide for federal oversight of frontier AI [pdf]」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Gemini Transcribe 1」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
         }
       ]
     }
