@@ -155,6 +155,23 @@ THEARD does not automate around CAPTCHA, MFA, device verification, account autho
 
 Performance automation and publishing authorization remain separate. A product receiving a high ranking score does not grant permission to publish; the existing preview, publisher state, dry-run, and explicit publish confirmation remain in force.
 
+### Daily Threads publishing
+
+The GitHub Actions workflow `daily-affiliate-post.yml` targets 12:30 Asia/Taipei.
+It rotates four distinct `s.shopee.tw` links per day and discloses the commission in a reply.
+Set `THREADS_EXPECTED_USERNAME` to the intended account and store the tester token
+in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires
+`threads_basic`, `threads_content_publish`, and `threads_manage_replies`.
+
+* Run with `dry_run=true` for an offline preview. Additionally enable `probe_reply`
+  to verify the account, expiry, scopes and an unpublished reply container on a
+  recent post. Probe mode never calls the publication endpoint.
+* Set the Actions variable `THREADS_AUTO_PUBLISH=true` to enable scheduled runs.
+  Set it to `false` to pause. Renew the token before the expiry shown in the logs.
+* If a parent was published and the reply failed, inspect the original post
+  and add only the missing reply. The daily workflow checks recent posts for
+  a matching template on the same Taipei date before posting again.
+
 ## 活動票務
 
 - 首頁活動專區：`https://xieyaozhong.github.io/theard/#activities`

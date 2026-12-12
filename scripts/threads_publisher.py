@@ -1,40 +1,87 @@
+"""Threads Graph requests. Never log URLs, response bodies or credentials."""
 from __future__ import annotations
 
 import json
 import os
-from urllib import parse, request
+import re
+import time
+from urllib import error, parse, request
+
+from scripts.threads_connection import BASE
 
 
 class ThreadsPublishError(RuntimeError):
     pass
 
 
-def _post_form(url: str, payload: dict[str, str]) -> dict:
-    body = parse.urlencode(payload).encode("utf-8")
-    req = request.Request(url, data=body, method="POST")
-    req.add_header("Content-Type", "application/x-www-form-urlencoded")
+def _send(req: request.Request) -> dict:
     try:
         with request.urlopen(req, timeout=30) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except Exception as exc:
-        raise ThreadsPublishError(str(exc)) from exc
+            result = json.load(response)
+    except error.HTTPError as exc:
+        # Graph messages can contain credentials. Keep only numeric diagnostics.
+        info = f"HTTP {exc.code}"
+        try:
+            details = json.load(exc)["error"]
+            for key in ("code", "error_subcode"):
+                if isinstance(details.get(key), int):
+                    info += f" {key}={details[key]}"
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            pass
+        raise ThreadsPublishError(info) from None
+    except (OSError, ValueError):
+        raise ThreadsPublishError("Network failure or invalid response. Check Threads before retrying.") from None
+    if not isinstance(result, dict) or "error" in result:
+        raise ThreadsPublishError("Unexpected Threads API response.")
+    return result
 
 
-def publish_text(text: str) -> dict:
+def _token() -> str:
     token = os.environ.get("THREADS_ACCESS_TOKEN", "").strip()
+    if not token:
+        raise ThreadsPublishError("Missing Threads access token.")
+    return token
+
+
+def get_json(path: str, params: dict) -> dict:
+    return _send(request.Request(
+        f"{BASE}/{path}?{parse.urlencode(params)}",
+        headers={"Authorization": "Bearer " + _token(), "Accept": "application/json"},
+    ))
+
+
+def _post(endpoint: str, fields: dict) -> dict:
     user_id = os.environ.get("THREADS_USER_ID", "").strip()
-    base = os.environ.get("THREADS_API_BASE_URL", "https://graph.threads.net/v1.0").rstrip("/")
-    if not token or not user_id:
-        raise ThreadsPublishError("Missing Threads credentials")
-    container = _post_form(f"{base}/{user_id}/threads", {
-        "media_type": "TEXT",
-        "text": text,
-        "access_token": token,
-    })
-    creation_id = container.get("id")
-    if not creation_id:
-        raise ThreadsPublishError(f"Container creation failed: {container}")
-    return _post_form(f"{base}/{user_id}/threads_publish", {
-        "creation_id": creation_id,
-        "access_token": token,
-    })
+    if not re.fullmatch(r"[0-9]+", user_id):
+        raise ThreadsPublishError("Missing or invalid Threads account ID.")
+    data = parse.urlencode({**fields, "access_token": _token()}).encode("utf-8")
+    result = _send(request.Request(f"{BASE}/{user_id}/{endpoint}", data=data, method="POST"))
+    if not re.fullmatch(r"[0-9]+", str(result.get("id", ""))):
+        raise ThreadsPublishError("Threads returned no valid ID. Inspect the account before retrying.")
+    return result
+
+
+def create_text_container(text: str, *, reply_to: str | None = None) -> str:
+    if not text.strip() or len(text) > 500:
+        raise ThreadsPublishError("Expected 1–500 characters.")
+    fields = {"media_type": "TEXT", "text": text, "auto_publish_text": "false"}
+    if reply_to is not None:
+        if not re.fullmatch(r"[0-9]+", reply_to):
+            raise ThreadsPublishError("Invalid reply target.")
+        fields["reply_to_id"] = reply_to
+    cid = str(_post("threads", fields)["id"])
+    # No write retries. A timeout may mean the server already accepted the request.
+    for attempt in range(5):
+        if attempt:
+            time.sleep(60)
+        status = get_json(cid, {"fields": "status"}).get("status")
+        if status == "FINISHED":
+            return cid
+        if status != "IN_PROGRESS":
+            raise ThreadsPublishError("Container not ready. Inspect Threads before retrying.")
+    raise ThreadsPublishError("Threads processing timed out.")
+
+
+def publish_text(text: str, *, reply_to: str | None = None) -> dict:
+    cid = create_text_container(text, reply_to=reply_to)
+    return _post("threads_publish", {"creation_id": cid})

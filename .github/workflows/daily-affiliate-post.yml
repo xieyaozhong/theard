@@ -7,9 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Preview only; do not publish to Threads'
+        description: 'Preview only (no publication)'
         required: true
         default: true
+        type: boolean
+      probe_reply:
+        description: 'Test permissions and create an unpublished reply container only'
+        required: false
+        default: false
         type: boolean
       confirm:
         description: 'For real publishing, enter PUBLISH_THREADS_NOW'
@@ -28,20 +33,20 @@ jobs:
     # Scheduled publishing is opt-in; adding an access token alone cannot activate it.
     if: github.event_name != 'schedule' || vars.THREADS_AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       THEARD_LINK_POOL_MODE: '1'
       THEARD_DAILY_POSTS: '1'
       THEARD_LOCAL_AI: '0'
-      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-      THREADS_API_BASE_URL: https://graph.threads.net/v1.0
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -59,15 +64,29 @@ jobs:
         run: python scripts/publisher_run.py
 
       - name: Require manual publish confirmation
-        if: github.event_name == 'workflow_dispatch' && inputs.dry_run == false
+        if: github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply
         env:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
       - name: Verify Threads account
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false)
-        run: python scripts/threads_connection.py
+        if: github.event_name == 'schedule' || inputs.probe_reply || !inputs.dry_run
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_EXPECTED_USERNAME: ${{ vars.THREADS_EXPECTED_USERNAME }}
+        run: |
+          test -n "$THREADS_EXPECTED_USERNAME" || { echo "Configure THREADS_EXPECTED_USERNAME before publishing"; exit 1; }
+          python scripts/threads_connection.py
+
+      - name: Probe reply permissions without publishing
+        if: github.event_name == 'workflow_dispatch' && inputs.probe_reply
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python scripts/publisher_run.py --probe-reply
 
       - name: Publish one Threads post and affiliate reply
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply)
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: python scripts/publisher_run.py --publish --confirm PUBLISH_THREADS_NOW

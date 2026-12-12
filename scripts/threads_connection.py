@@ -31,6 +31,9 @@ def check_connection() -> str:
         raise RuntimeError("Threads did not return a valid account ID.")
     if expected and expected != user_id:
         raise RuntimeError("The token belongs to a different Threads account than THREADS_USER_ID.")
+    username = os.environ.get("THREADS_EXPECTED_USERNAME", "").strip().lstrip("@")
+    if username and username.casefold() != str(profile.get("username", "")).casefold():
+        raise RuntimeError("Unexpected Threads username. Check the configured account.")
     return user_id
 
 
