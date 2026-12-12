@@ -11,16 +11,22 @@ on:
         required: true
         default: true
         type: boolean
+      confirm:
+        description: 'For real publishing, enter PUBLISH_THREADS_NOW'
+        required: false
+        type: string
 
 permissions:
   contents: read
 
 concurrency:
-  group: theard-daily-affiliate-post
+  group: theard-threads-publish
   cancel-in-progress: false
 
 jobs:
   prepare-and-publish:
+    # Scheduled publishing is opt-in; adding an access token alone cannot activate it.
+    if: github.event_name != 'schedule' || vars.THREADS_AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
     env:
       THEARD_LINK_POOL_MODE: '1'
@@ -52,14 +58,15 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run == true
         run: python scripts/publisher_run.py
 
-      - name: Verify Threads credentials
+      - name: Require manual publish confirmation
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run == false
+        env:
+          CONFIRMATION: ${{ inputs.confirm }}
+        run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
+
+      - name: Verify Threads account
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false)
-        shell: bash
-        run: |
-          if [ -z "$THREADS_ACCESS_TOKEN" ] || [ -z "$THREADS_USER_ID" ]; then
-            echo 'Missing THREADS_ACCESS_TOKEN or THREADS_USER_ID GitHub Actions secret.'
-            exit 1
-          fi
+        run: python scripts/threads_connection.py
 
       - name: Publish one Threads post and affiliate reply
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false)
