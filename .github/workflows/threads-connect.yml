@@ -1,0 +1,65 @@
+name: Threads connection and reviewed post
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'Check connection (read-only) or publish reviewed text'
+        type: choice
+        options:
+          - check
+          - publish
+        default: check
+        required: true
+      text:
+        description: 'Reviewed Threads text (up to 500 characters; publish only)'
+        type: string
+        required: false
+      confirm:
+        description: 'For publishing, enter PUBLISH_THREADS_NOW'
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: theard-threads-publish
+  cancel-in-progress: false
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    env:
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      THREADS_API_BASE_URL: https://graph.threads.net/v1.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify account connection (no posting)
+        run: python scripts/threads_connection.py
+      - name: Publish reviewed text
+        if: inputs.action == 'publish'
+        env:
+          REVIEWED_TEXT: ${{ inputs.text }}
+          CONFIRMATION: ${{ inputs.confirm }}
+        run: |
+          python - <<'PY'
+          import os
+          from scripts.threads_publisher import publish_text
+          text = os.environ.get("REVIEWED_TEXT", "").strip()
+          if os.environ.get("CONFIRMATION") != "PUBLISH_THREADS_NOW":
+              raise SystemExit("Missing exact publish confirmation.")
+          if not text or len(text) > 500:
+              raise SystemExit("Reviewed text must contain 1–500 characters.")
+          try:
+              result = publish_text(text)
+              if not result.get("id"):
+                  raise RuntimeError("No post ID")
+          except Exception:
+              raise SystemExit("Publish failed or could not be confirmed. Check Threads before retrying; do not blindly repost.") from None
+          print("Reviewed post published successfully.")
+          PY
