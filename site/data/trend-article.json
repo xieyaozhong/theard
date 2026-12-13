@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-12T22:52:11+08:00",
+  "generated_at": "2026-12-13T13:58:45+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "GPT-6.3 Astra",
+      "title": "The abc conjecture [pdf]",
       "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1576 pts / 870 comments",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 93,
+      "traffic": "526 pts / 495 comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "title": "拓元",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://www.businessweekly.com.tw/style/blog/3023763",
+      "context": "2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略｜商周"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "445 pts / 206 comments",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "371 pts / 113 comments",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "traffic": "289 pts / 150 comments",
+      "url": "https://math.mit.edu/~drew/erh/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "How Diplomats See the World",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "402 pts / 90 comments",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Show HN: I built a retro game console for my kids",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "318 pts / 79 comments",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "traffic": "317 pts / 62 comments",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Cosmopolitan v5.0",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "344 pts / 84 comments",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Notes on the TRACE Act",
+      "title": "Cat Petting Simulator",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "198 pts / 69 comments",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "traffic": "217 pts / 77 comments",
+      "url": "https://pet-the-cat.pages.dev/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "title": "Installing PWA just became way easier",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "135 pts / 81 comments",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "score": 85,
+      "traffic": "125 pts / 40 comments",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "六合彩",
+      "title": "年金",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://www.businesstimes.com.hk/articles/363698/%E5%85%AD%E5%90%88%E5%BD%A9-12%E6%9C%8812%E6%97%A5-%E6%94%AA%E7%8F%A0-%E5%B9%B8%E9%81%8B%E8%99%9F%E7%A2%BC-%E4%B8%80%E5%80%8B%E7%9B%B2%E9%96%80%E5%86%A7%E6%8A%8A/",
-      "context": "六合彩 12月12日攪珠：5個「幸運號碼」 一個盲門「冧把」連續17期無出現"
+      "url": "https://tw.news.yahoo.com/%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE2-%E5%80%9F10%E8%90%AC%E4%B8%8D%E9%82%84%E4%BB%A3%E5%83%B9%E5%A4%A7-%E9%80%80%E4%BC%91%E5%B9%B4%E9%87%91%E6%81%90%E8%A2%AB%E6%89%A31-3-5%E5%A4%A7%E7%B5%A6%E4%BB%98%E9%83%BD%E5%8F%97%E5%BD%B1%E9%9F%BF-230000885.html",
+      "context": "勞保紓困貸款2／借10萬不還代價大！退休年金恐被扣1/3 5大給付都受影響"
     },
     {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "60 pts / 31 comments",
-      "url": "https://github.com/plainprince/pwb",
-      "context": "High-engagement technology discussion"
+      "title": "國巨股價大跌散戶暴增及套牢的最新相關報導",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E5%B7%A8%E8%82%A1%E6%9D%B1%E5%8D%8A%E5%B9%B4%E5%A2%9E45%E8%90%AC%E4%BA%BA-%E8%82%A1%E5%83%B9-%E5%B0%8D%E6%8A%98%E5%86%8D%E5%B0%8D%E6%8A%98-%E6%95%A3%E6%88%B6%E5%A5%97%E7%89%A2-021000540.html",
+      "context": "國巨股東半年增45萬人！股價「對折再對折」散戶套牢"
     },
     {
-      "title": "空槍",
+      "title": "布萊斯·森素",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/brice-sensabaugh-explodes-for-35-and-nine-rebounds",
+      "context": "Brice Sensabaugh explodes for 35 and nine rebounds"
     },
     {
-      "title": "anxiety",
+      "title": "台股6週內3度暴跌原因與專家阮慕驊投資建議",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://www.bbc.com/news/articles/cm4gnkrgk4p0o",
-      "context": "Gotye sues Doechii over sample from Somebody That I Used To Know"
+      "url": "https://tw.stock.yahoo.com/news/%E3%80%90%E5%8F%B0%E8%82%A111%E6%9C%88%E8%82%A1%E7%81%BD%E6%9C%881%E3%80%91%E5%A4%A7%E7%9B%A4%E7%8B%82%E6%8C%AB4000%E9%BB%9E%E8%AA%B0%E6%9C%80%E6%89%9B%EF%BC%9F%E9%87%91%E8%9E%8D%E8%82%A1%E7%AB%9F%E5%B4%A913%E6%B2%92%E6%92%90%E4%BD%8F-%E6%9C%80%E5%BC%B7%E3%80%8C%E9%80%99%E9%A1%9E%E8%82%A1%E3%80%8D%E5%83%85%E8%B7%8C1%E6%88%90%E9%81%BF%E9%A2%A8%E6%B8%AF-024320125.html",
+      "context": "【台股11月股災月1】大盤狂挫4000點誰最扛？金融股竟崩13%沒撐住最強「這類股」僅跌1%成避風港"
     },
     {
-      "title": "What the Old Internet Was and Why It Was Better",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "41 pts / 30 comments",
-      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "score": 81,
+      "traffic": "58 pts / 8 comments",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "GPT-6.3 Astra",
+      "topic": "The abc conjecture [pdf]",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「GPT-6.3 Astra」開始升溫，我們真正該看的不是熱度",
+      "title": "當「The abc conjecture [pdf]」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「GPT-6.3 Astra」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「The abc conjecture [pdf]」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ]
     },
     {
-      "topic": "Search smuggling: AI rigs its research to prove its point",
+      "topic": "拓元",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Search smuggling: AI rigs its research to prove its point」開始升溫，我們真正該看的不是熱度",
+      "title": "當「拓元」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Search smuggling: AI rigs its research to prove its point」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「拓元」推到更高的注意力位置。2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略｜商周。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -166,22 +166,22 @@
       ],
       "sources": [
         {
-          "source": "HACKER NEWS",
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          "source": "GOOGLE TRENDS / TW",
+          "title": "拓元",
+          "url": "https://www.businessweekly.com.tw/style/blog/3023763"
         }
       ]
     },
     {
-      "topic": "How Diplomats See the World",
+      "topic": "I found re-used images in Alzheimer's papers",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「How Diplomats See the World」開始升溫，我們真正該看的不是熱度",
+      "title": "當「I found re-used images in Alzheimer's papers」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「How Diplomats See the World」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「I found re-used images in Alzheimer's papers」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "How Diplomats See the World",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://science.caseyhandmer.com/alzheimers/"
         }
       ]
     }
