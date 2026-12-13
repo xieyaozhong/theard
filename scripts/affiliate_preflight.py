@@ -5,6 +5,8 @@ import os
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
+from core.io import PREVIEW, save_json
+from scripts.affiliate_scenes import CAPTION_SCENES
 from scripts.daily_production import LINK_POOL_CAPTIONS
 from scripts.threads_publisher import ThreadsPublishError, get_json
 
@@ -45,11 +47,24 @@ def recent_posts() -> list[dict]:
     return posts
 
 
-def already_posted(posts: list[dict], today: date) -> bool:
+def daily_history(posts: list[dict]) -> dict[str, str]:
+    """Keep only recognized captions and their most recent Taipei date."""
+    history = {}
     for post in posts:
-        if (post.get("text") or "").strip() not in LINK_POOL_CAPTIONS:
+        text = (post.get("text") or "").strip()
+        if text not in LINK_POOL_CAPTIONS and text not in CAPTION_SCENES:
             continue
         stamp = datetime.fromisoformat(post["timestamp"])
-        if stamp.astimezone(TAIPEI).date() == today:
-            return True
-    return False
+        if stamp.utcoffset() is None:
+            raise ThreadsPublishError("Missing timezone for a recent daily post.")
+        day = stamp.astimezone(TAIPEI).date().isoformat()
+        history[text] = max(history.get(text, ""), day)
+    return history
+
+
+def already_posted(posts: list[dict], today: date) -> bool:
+    return today.isoformat() in daily_history(posts).values()
+
+
+if __name__ == "__main__":
+    save_json(PREVIEW / "recent-daily.json", daily_history(recent_posts()))

@@ -35,9 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      THEARD_LINK_POOL_MODE: '1'
-      THEARD_DAILY_POSTS: '1'
-      THEARD_LOCAL_AI: '0'
+      THEARD_TREND_MODE: '1'
 
     steps:
       - name: Checkout
@@ -50,26 +48,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Import official Shopee affiliate link pool
-        run: python affiliate/import_links.py data/affiliate-link-pool.csv
-
-      - name: Generate today's post
-        run: python scripts/daily_production.py
-
-      - name: Validate publisher payload
-        run: python scripts/publisher_pipeline.py
-
-      - name: Dry-run preview
-        if: github.event_name == 'workflow_dispatch' && inputs.dry_run == true
-        run: python scripts/publisher_run.py
-
       - name: Require manual publish confirmation
         if: github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply
         env:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
-      - name: Verify Threads account
+      - name: Verify Threads account and read recent daily captions
         if: github.event_name == 'schedule' || inputs.probe_reply || !inputs.dry_run
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
@@ -78,15 +63,38 @@ jobs:
         run: |
           test -n "$THREADS_EXPECTED_USERNAME" || { echo "Configure THREADS_EXPECTED_USERNAME before publishing"; exit 1; }
           python scripts/threads_connection.py
+          python -m scripts.affiliate_preflight
+
+      - name: Rank fresh Taiwan trends and match four Shopee offers
+        id: plan
+        env:
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.probe_reply) }}
+          PROBE: ${{ inputs.probe_reply }}
+        run: |
+          if [ "$PROBE" = "true" ]; then
+            python -m scripts.trend_post --history
+          elif [ "$PREVIEW" = "true" ]; then
+            python -m scripts.trend_post
+          else
+            python -m scripts.trend_post --history --live
+          fi
+
+      - name: Validate publisher payload
+        if: steps.plan.outputs.ready == 'true'
+        run: python scripts/publisher_pipeline.py
+
+      - name: Dry-run preview
+        if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run
+        run: python scripts/publisher_run.py
 
       - name: Probe reply permissions without publishing
-        if: github.event_name == 'workflow_dispatch' && inputs.probe_reply
+        if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.probe_reply
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: python scripts/publisher_run.py --probe-reply
 
       - name: Publish one Threads post and affiliate reply
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply)
+        if: steps.plan.outputs.ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply))
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: python scripts/publisher_run.py --publish --confirm PUBLISH_THREADS_NOW

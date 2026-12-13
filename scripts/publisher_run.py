@@ -21,6 +21,12 @@ CONFIRMATION = "PUBLISH_THREADS_NOW"
 
 
 def build_reply(post: dict) -> str:
+    if post.get("caption_source") == "taiwan-trend":
+        entries = [
+            f"{p['title']}｜{p['reason']}\n{p['reply_url']}" for p in post["products"]
+        ]
+        return "以下是蝦皮分潤連結，透過連結購買我可能獲得佣金。\n\n" + "\n\n".join(entries)
+
     labels = ("第一個", "第二個", "第三個", "第四個")
     links = "\n\n".join(
         f"{label}\n{product['reply_url']}"
@@ -103,7 +109,9 @@ def main() -> None:
         print("Refusing real publish: demo Shopee URLs must be replaced with verified product/affiliate links")
         raise SystemExit(3)
 
-    if args.probe_reply or os.getenv("THEARD_LINK_POOL_MODE") == "1":
+    if (args.probe_reply or os.getenv("THEARD_LINK_POOL_MODE") == "1"
+            or os.getenv("THEARD_TREND_MODE") == "1"
+            or any(p.get("caption_source") == "taiwan-trend" for p in previews)):
         if len(previews) != 1:
             raise ThreadsPublishError("Expected exactly one daily post.")
         guard_daily(previews[0], probe=args.probe_reply)

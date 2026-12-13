@@ -1,15 +1,18 @@
 from __future__ import annotations
 
+import os
 import sys
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from core.io import PREVIEW, load_json, save_json
+from core.io import DATA, PREVIEW, load_json, save_json
 from scripts.daily_production import build_daily_previews
 from scripts.reply_url_strategy import validate_previews
+from scripts.trend_planner import TAIPEI, valid_plan
 
 FORBIDDEN_MAIN = ("shopee", "蝦皮", "分潤", "affiliate", "http://", "https://")
 
@@ -33,9 +36,16 @@ def validate_content(previews: list[dict]) -> list[str]:
 
 def run_pipeline() -> dict:
     previews = load_json(PREVIEW / "daily.json", default=[])
-    if not previews:
+    trend_mode = os.getenv("THEARD_TREND_MODE") == "1" or any(
+        p.get("caption_source") == "taiwan-trend" for p in previews
+    )
+    if not previews and not trend_mode:
         previews = build_daily_previews()
     errors = validate_content(previews) + validate_previews(previews)
+    if trend_mode and (len(previews) != 1 or not valid_plan(
+        previews[0], load_json(DATA / "affiliate-catalog.json"), datetime.now(TAIPEI)
+    )):
+        errors.append("Expected one fresh trend and four reviewed, relevant affiliate offers.")
     report = {
         "status": "BLOCKED" if errors else "READY_TO_PUBLISH",
         "preview_count": len(previews),

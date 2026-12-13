@@ -158,12 +158,34 @@ Performance automation and publishing authorization remain separate. A product r
 ### Daily Threads publishing
 
 The GitHub Actions workflow `daily-affiliate-post.yml` targets 12:30 Asia/Taipei.
-It rotates four distinct `s.shopee.tw` links per day and discloses the commission in a reply.
+GitHub may start cron runs late. Each run uses the actual Taipei date. It ranks
+Taiwan Google Trends and Google News items from the last 24 hours, then matches
+a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
+The reply explains each choice and discloses commission. The job summary records
+the evidence, catalog date, caption and reply. No news or seller copy is posted.
+
+One direct search trend or at least two relevant headlines qualify. The planner
+weighs freshness, search volume, corroboration and recent use. It skips a day if
+there is no eligible fit or the account already posted a daily caption. If all
+feeds fail, it reports an error. It never fills a missing slot with an unrelated
+link. Live runs and probes use the latest 100 account posts to avoid repeating
+a caption within 14 days and to favor less recently featured categories.
+
+The reviewed catalog is a snapshot of the Taiwan [Shopee product offers](https://affiliate.shopee.tw/offer/product_offer)
+export tagged `THEARDThreads`. Scheduled runs do not log in to Shopee or check
+live inventory, pricing or rates. After reviewing changes, disable unavailable
+items (`active: false`) and run `python affiliate/refresh_catalog.py PATH_TO_CSV`
+with a complete new export of active products. Commit only the updated
+`data/affiliate-catalog.json`. Keep raw exports outside the repository.
+Edit `scripts/affiliate_scenes.py` to extend topic patterns, hooks or needs.
+
 Set `THREADS_EXPECTED_USERNAME` to the intended account and store the tester token
 in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires
 `threads_basic`, `threads_content_publish`, and `threads_manage_replies`.
 
-* Run with `dry_run=true` for an offline preview. Additionally enable `probe_reply`
+* Run with `dry_run=true` for a preview using live feeds without contacting Threads.
+  Locally, run `python -m scripts.trend_post` from the project root.
+  Additionally enable `probe_reply` in the workflow
   to verify the account, expiry, scopes and an unpublished reply container on a
   recent post. Probe mode never calls the publication endpoint.
 * Set the Actions variable `THREADS_AUTO_PUBLISH=true` to enable scheduled runs.
