@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-13T13:58:45+08:00",
+  "generated_at": "2026-12-14T05:47:35+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "The abc conjecture [pdf]",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "526 pts / 495 comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "拓元",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://www.businessweekly.com.tw/style/blog/3023763",
-      "context": "2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略｜商周"
-    },
-    {
-      "title": "I found re-used images in Alzheimer's papers",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "445 pts / 206 comments",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "289 pts / 150 comments",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "traffic": "212 pts / 172 comments",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "title": "First steps on a new server",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "308 pts / 151 comments",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "317 pts / 62 comments",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "traffic": "66 pts / 225 comments",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Cat Petting Simulator",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "217 pts / 77 comments",
-      "url": "https://pet-the-cat.pages.dev/",
+      "score": 88,
+      "traffic": "253 pts / 128 comments",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Installing PWA just became way easier",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "166 pts / 54 comments",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "190 pts / 43 comments",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "140 pts / 67 comments",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "125 pts / 40 comments",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "traffic": "100 pts / 66 comments",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "年金",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.news.yahoo.com/%E5%8B%9E%E4%BF%9D%E7%B4%93%E5%9B%B0%E8%B2%B8%E6%AC%BE2-%E5%80%9F10%E8%90%AC%E4%B8%8D%E9%82%84%E4%BB%A3%E5%83%B9%E5%A4%A7-%E9%80%80%E4%BC%91%E5%B9%B4%E9%87%91%E6%81%90%E8%A2%AB%E6%89%A31-3-5%E5%A4%A7%E7%B5%A6%E4%BB%98%E9%83%BD%E5%8F%97%E5%BD%B1%E9%9F%BF-230000885.html",
-      "context": "勞保紓困貸款2／借10萬不還代價大！退休年金恐被扣1/3 5大給付都受影響"
-    },
-    {
-      "title": "國巨股價大跌散戶暴增及套牢的最新相關報導",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E5%B7%A8%E8%82%A1%E6%9D%B1%E5%8D%8A%E5%B9%B4%E5%A2%9E45%E8%90%AC%E4%BA%BA-%E8%82%A1%E5%83%B9-%E5%B0%8D%E6%8A%98%E5%86%8D%E5%B0%8D%E6%8A%98-%E6%95%A3%E6%88%B6%E5%A5%97%E7%89%A2-021000540.html",
-      "context": "國巨股東半年增45萬人！股價「對折再對折」散戶套牢"
-    },
-    {
-      "title": "布萊斯·森素",
+      "title": "premier league",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/brice-sensabaugh-explodes-for-35-and-nine-rebounds",
-      "context": "Brice Sensabaugh explodes for 35 and nine rebounds"
+      "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
+      "context": "Arsenal 4-1 Bournemouth: Martin Odegaard double as champions end winless Premier League run"
     },
     {
-      "title": "台股6週內3度暴跌原因與專家阮慕驊投資建議",
+      "title": "亞細亞的孤兒",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://tw.stock.yahoo.com/news/%E3%80%90%E5%8F%B0%E8%82%A111%E6%9C%88%E8%82%A1%E7%81%BD%E6%9C%881%E3%80%91%E5%A4%A7%E7%9B%A4%E7%8B%82%E6%8C%AB4000%E9%BB%9E%E8%AA%B0%E6%9C%80%E6%89%9B%EF%BC%9F%E9%87%91%E8%9E%8D%E8%82%A1%E7%AB%9F%E5%B4%A913%E6%B2%92%E6%92%90%E4%BD%8F-%E6%9C%80%E5%BC%B7%E3%80%8C%E9%80%99%E9%A1%9E%E8%82%A1%E3%80%8D%E5%83%85%E8%B7%8C1%E6%88%90%E9%81%BF%E9%A2%A8%E6%B8%AF-024320125.html",
-      "context": "【台股11月股災月1】大盤狂挫4000點誰最扛？金融股竟崩13%沒撐住最強「這類股」僅跌1%成避風港"
+      "url": "https://tw.news.yahoo.com/%E6%8A%B5%E7%B4%90%E7%B4%84%E6%89%8D%E7%9F%A5%E7%88%B8%E7%88%B8%E8%B5%B0%E4%BA%86-%E6%A2%81%E5%82%91%E8%B2%A111%E6%AD%B2%E5%85%92%E8%B5%B4%E9%81%87%E8%A5%B2%E6%9C%88%E5%8F%B0%E9%80%81%E5%88%A5%E5%93%AD%E5%88%B0%E6%9A%88%E5%8E%A5-095400392.html",
+      "context": "抵紐約才知爸爸走了！梁傑財11歲兒赴遇襲月台送別哭到暈厥"
     },
     {
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "title": "台中停水",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.storm.mg/lifestyle/11190457",
+      "context": "快去儲水！明天8縣市停水「最長23小時早晚全家沒水」 自家停水範圍一鍵查詢"
+    },
+    {
+      "title": "Consider the Lobster (2004) [pdf]",
       "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "58 pts / 8 comments",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "score": 82,
+      "traffic": "68 pts / 15 comments",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "The abc conjecture [pdf]",
+      "topic": "AI is writing the equivalent of the public internet every 15 days",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「The abc conjecture [pdf]」開始升溫，我們真正該看的不是熱度",
+      "title": "當「AI is writing the equivalent of the public internet every 15 days」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The abc conjecture [pdf]」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「AI is writing the equivalent of the public internet every 15 days」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,57 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ]
     },
     {
-      "topic": "拓元",
+      "topic": "First steps on a new server",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「拓元」開始升溫，我們真正該看的不是熱度",
+      "title": "當「First steps on a new server」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「拓元」推到更高的注意力位置。2027 IU高雄世運演唱會12/25開賣！拓元售票時間、票價、座位圖一次看－活動旅遊全攻略｜商周。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "拓元",
-          "url": "https://www.businessweekly.com.tw/style/blog/3023763"
-        }
-      ]
-    },
-    {
-      "topic": "I found re-used images in Alzheimer's papers",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「I found re-used images in Alzheimer's papers」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「I found re-used images in Alzheimer's papers」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「First steps on a new server」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+        }
+      ]
+    },
+    {
+      "topic": "Ask HN: What are you working on? (December 2026)",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Ask HN: What are you working on? (December 2026)」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Ask HN: What are you working on? (December 2026)」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50880426"
         }
       ]
     }
