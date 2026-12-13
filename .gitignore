@@ -5,6 +5,7 @@ __pycache__/
 logs/*.log
 preview/*.json
 preview/*.md
+preview/shopee-latest.csv
 dist/
 .openai/*.tar.gz
 .theard-shopee-sync.json

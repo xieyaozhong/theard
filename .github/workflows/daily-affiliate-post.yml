@@ -36,6 +36,7 @@ jobs:
     timeout-minutes: 20
     env:
       THEARD_TREND_MODE: '1'
+      THEARD_REQUIRE_DAILY_OFFERS: '1'
 
     steps:
       - name: Checkout
@@ -54,8 +55,14 @@ jobs:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
+      - name: Check today's in-stock Shopee offers with positive social commission
+        id: offers
+        env:
+          SHOPEE_DAILY_OFFERS: ${{ secrets.SHOPEE_DAILY_OFFERS }}
+        run: python -m affiliate.check_offers
+
       - name: Verify Threads account and read recent daily captions
-        if: github.event_name == 'schedule' || inputs.probe_reply || !inputs.dry_run
+        if: steps.offers.outputs.ready == 'true' && (github.event_name == 'schedule' || inputs.probe_reply || !inputs.dry_run)
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
@@ -66,6 +73,7 @@ jobs:
           python -m scripts.affiliate_preflight
 
       - name: Rank fresh Taiwan trends and match four Shopee offers
+        if: steps.offers.outputs.ready == 'true'
         id: plan
         env:
           PREVIEW: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.probe_reply) }}

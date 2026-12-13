@@ -171,9 +171,25 @@ feeds fail, it reports an error. It never fills a missing slot with an unrelated
 link. Live runs and probes use the latest 100 account posts to avoid repeating
 a caption within 14 days and to favor less recently featured categories.
 
-The reviewed catalog is a snapshot of the Taiwan [Shopee product offers](https://affiliate.shopee.tw/offer/product_offer)
-export tagged `THEARDThreads`. Scheduled runs do not log in to Shopee or check
-live inventory, pricing or rates. After reviewing changes, disable unavailable
+The reviewed links come from the Taiwan [Shopee product offers](https://affiliate.shopee.tw/offer/product_offer)
+export tagged `THEARDThreads`. A separate daily Codex task on the local computer
+uses signed-in Chrome before the scheduled run. For each reviewed ID, it checks
+the offer page's 社群媒體 row (including shared percentage cells that span that row)
+and the matching marketplace page's 商品數量 or explicit sold-out status. Sales counts,
+seller copy and promotion eligibility cannot establish stock. No purchase is needed.
+
+Feed a UTF-8 JSON batch on stdin to `python -m affiliate.daily_offers --sync`.
+The expected shape is `{"checked_at":"YYYY-MM-DDTHH:MM:SS+08:00","items":[["ID","in","2.5%"]]}`.
+Stock accepts "in", "out", "unknown" or a nonnegative integer. Unknown rates are null.
+The tool merges newer observations on the same Taipei date. Rates and inventory are
+kept in ignored `preview/shopee-YYYY-MM-DD.json` and `preview/shopee-latest.csv`.
+Only the date and ordered eligible IDs go to the `SHOPEE_DAILY_OFFERS` Actions
+secret via GitHub CLI. The workflow requires this day's verified list, skips
+missing, zero-rate or unknown-stock items and prefers the higher social rate
+within a matching category. If the computer is offline or Shopee requires
+verification and four relevant items cannot be confirmed, publication is skipped.
+
+After reviewing changes, disable unavailable
 items (`active: false`) and run `python affiliate/refresh_catalog.py PATH_TO_CSV`
 with a complete new export of active products. Commit only the updated
 `data/affiliate-catalog.json`. Keep raw exports outside the repository.

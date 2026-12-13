@@ -7,7 +7,8 @@ from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
 
-from core.io import DATA, PREVIEW, load_json, save_json
+from affiliate.check_offers import current_catalog
+from core.io import PREVIEW, load_json, save_json
 from scripts.publisher_run import build_reply
 from scripts.taiwan_signals import FEEDS, fetch_signals
 from scripts.trend_planner import TAIPEI, plan, ranked_scenes, valid_plan
@@ -41,10 +42,10 @@ def prepare(now: datetime, history: dict[str, str], preview: bool) -> None:
         report(lines + ["沒有取得有效的近期趨勢，已停止發文。"])
         raise SystemExit(1)
     choices = ranked_scenes(signals, now, history)
-    catalog = load_json(DATA / "affiliate-catalog.json")
+    catalog = current_catalog(now)
     if (today - date.fromisoformat(catalog["verified_on"])).days > 30:
         print("::warning::商品資料已超過 30 天，請用蝦皮商品推廣匯出檔重新核對。")
-    lines.append(f"蝦皮商品推廣清單核對日期　{catalog['verified_on']}")
+    lines.append(f"蝦皮推廣連結匯出日期　{catalog['verified_on']}")
     if choices:
         lines.append("候選情境依熱度、時效及近期發文排序　" + "、".join(
             f"{c.scene.name}（{c.hits} 則）" for c in choices[:4]

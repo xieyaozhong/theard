@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from core.io import DATA, PREVIEW, load_json, save_json
+from affiliate.check_offers import current_catalog
+from core.io import PREVIEW, load_json, save_json
 from scripts.daily_production import build_daily_previews
 from scripts.reply_url_strategy import validate_previews
 from scripts.trend_planner import TAIPEI, valid_plan
@@ -42,10 +43,14 @@ def run_pipeline() -> dict:
     if not previews and not trend_mode:
         previews = build_daily_previews()
     errors = validate_content(previews) + validate_previews(previews)
-    if trend_mode and (len(previews) != 1 or not valid_plan(
-        previews[0], load_json(DATA / "affiliate-catalog.json"), datetime.now(TAIPEI)
-    )):
-        errors.append("Expected one fresh trend and four reviewed, relevant affiliate offers.")
+    if trend_mode:
+        now = datetime.now(TAIPEI)
+        try:
+            valid = len(previews) == 1 and valid_plan(previews[0], current_catalog(now), now)
+        except (FileNotFoundError, ValueError, KeyError, TypeError):
+            valid = False
+        if not valid:
+            errors.append("Expected one fresh trend and four reviewed, eligible affiliate offers.")
     report = {
         "status": "BLOCKED" if errors else "READY_TO_PUBLISH",
         "preview_count": len(previews),

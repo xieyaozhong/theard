@@ -90,7 +90,8 @@ def match_products(scene: Scene, catalog: dict, today: date) -> list[dict]:
                   and p["title"].strip() and SHORT_URL.fullmatch(p["reply_url"])]
         if not offers:
             return []
-        product = offers[today.toordinal() % len(offers)]
+        # The daily list is sorted by rate, only within a matching need.
+        product = offers[0] if "checked_on" in catalog else offers[today.toordinal() % len(offers)]
         selected.append({**product, "reason": reason})
     for field in ("id", "category", "reply_url"):
         if len({p[field] for p in selected}) != 4:
@@ -110,6 +111,7 @@ def plan(choices: list[Candidate], catalog: dict, now: datetime) -> dict | None:
                 "source": choice.evidence.source, "keyword": choice.keyword,
                 "published": choice.evidence.published.isoformat(), "hits": choice.hits,
                 "catalog_date": catalog["verified_on"], "products": products,
+                "checked_on": catalog.get("checked_on"),
             }
     return None
 
@@ -133,4 +135,5 @@ def valid_plan(post: dict, catalog: dict, now: datetime) -> bool:
     return bool(expected and post.get("id") == f"daily-{today}"
                 and post.get("caption_source") == "taiwan-trend"
                 and post.get("catalog_date") == catalog["verified_on"]
+                and post.get("checked_on") == catalog.get("checked_on")
                 and post.get("products") == expected)
