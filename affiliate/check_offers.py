@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from affiliate.daily_offers import TAIPEI, _unique_keys
@@ -11,9 +11,13 @@ from core.io import DATA, PREVIEW, load_json, save_json
 
 
 def filter_catalog(catalog: dict, payload: dict, now: datetime) -> dict:
-    today = now.astimezone(TAIPEI).date().isoformat()
+    today = now.astimezone(TAIPEI).date()
+    # GitHub cron runs can start many hours late and cross Taipei midnight.
+    # Accept yesterday's verified list too, so a delayed run still publishes
+    # instead of skipping a whole day; anything older stays fail-closed.
+    fresh = {today.isoformat(), (today - timedelta(days=1)).isoformat()}
     if (not isinstance(payload, dict) or set(payload) != {"date", "eligible"}
-            or payload["date"] != today or not isinstance(payload["eligible"], list)):
+            or payload["date"] not in fresh or not isinstance(payload["eligible"], list)):
         raise ValueError("Missing, malformed or outdated daily Shopee observations.")
     ids = payload["eligible"]
     products = {p["id"]: p for p in catalog["products"] if p["active"] is True}
@@ -22,7 +26,7 @@ def filter_catalog(catalog: dict, payload: dict, now: datetime) -> dict:
         raise ValueError("Unexpected or duplicate ID in daily Shopee observations.")
     # The local collector already sorted the items by the social media rate.
     # Titles, reviewed links and categories always come from the checked-in catalog.
-    return {**catalog, "products": [products[pid] for pid in ids], "checked_on": today}
+    return {**catalog, "products": [products[pid] for pid in ids], "checked_on": payload["date"]}
 
 
 def current_catalog(now: datetime) -> dict:
@@ -39,7 +43,7 @@ def prepare(now: datetime, raw: str) -> bool:
         payload = json.loads(raw, object_pairs_hook=_unique_keys)
         catalog = filter_catalog(load_json(DATA / "affiliate-catalog.json"), payload, now)
     except (ValueError, KeyError, TypeError):
-        message = "未取得台北當日有效的蝦皮核對結果，暫停這次選品及發文。"
+        message = "未取得台北當日或前一日有效的蝦皮核對結果，暫停這次選品及發文。"
         ready = False
     else:
         count = len(catalog["products"])

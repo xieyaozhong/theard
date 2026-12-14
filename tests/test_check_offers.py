@@ -79,6 +79,20 @@ class DailyGateTests(unittest.TestCase):
             self.assertFalse(check_offers.prepare(NOW, raw))
             self.assertEqual(publisher_pipeline.run_pipeline()["status"], "BLOCKED")
 
+    def test_yesterdays_verified_list_survives_delayed_run(self):
+        # A cron run delayed past Taipei midnight sees yesterday's list.
+        yesterday = (NOW - timedelta(days=1)).date().isoformat()
+        self.assertTrue(check_offers.prepare(
+            NOW, json.dumps({"date": yesterday, "eligible": self.ids})))
+        trend_post.prepare(NOW, {}, preview=False)
+        post, = load_json(trend_post.PREVIEW / "daily.json")
+        self.assertEqual(post["checked_on"], yesterday)
+        self.assertEqual(publisher_pipeline.run_pipeline()["status"], "READY_TO_PUBLISH")
+        # Two days old is stale and still fails closed.
+        stale = (NOW - timedelta(days=2)).date().isoformat()
+        self.assertFalse(check_offers.prepare(
+            NOW, json.dumps({"date": stale, "eligible": self.ids})))
+
     def test_unrelated_products_do_not_replace_missing_need(self):
         self.assertTrue(self.check([p["id"] for p in CATALOG["products"] if p["category"] != "earbuds"]))
         trend_post.prepare(NOW, {}, preview=False)

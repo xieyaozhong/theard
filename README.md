@@ -157,8 +157,10 @@ Performance automation and publishing authorization remain separate. A product r
 
 ### Daily Threads publishing
 
-The GitHub Actions workflow `daily-affiliate-post.yml` targets 12:30 Asia/Taipei.
-GitHub may start cron runs late. Each run uses the actual Taipei date. It ranks
+The GitHub Actions workflow `daily-affiliate-post.yml` targets 08:30 and
+12:30 Asia/Taipei. GitHub may start cron runs many hours late, so there are
+two attempts; the planner skips when a daily post already exists that Taipei
+day, keeping it to one post per day. Each run uses the actual Taipei date. It ranks
 Taiwan Google Trends and Google News items from the last 24 hours, then matches
 a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
 The reply explains each choice and discloses commission. The job summary records
@@ -184,7 +186,9 @@ Stock accepts "in", "out", "unknown" or a nonnegative integer. Unknown rates are
 The tool merges newer observations on the same Taipei date. Rates and inventory are
 kept in ignored `preview/shopee-YYYY-MM-DD.json` and `preview/shopee-latest.csv`.
 Only the date and ordered eligible IDs go to the `SHOPEE_DAILY_OFFERS` Actions
-secret via GitHub CLI. The workflow requires this day's verified list, skips
+secret via GitHub CLI. The workflow accepts today's or yesterday's verified
+list (a cron run delayed past Taipei midnight would otherwise skip a whole
+day), skips
 missing, zero-rate or unknown-stock items and prefers the higher social rate
 within a matching category. If the computer is offline or Shopee requires
 verification and four relevant items cannot be confirmed, publication is skipped.
