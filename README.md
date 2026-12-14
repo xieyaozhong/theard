@@ -157,10 +157,10 @@ Performance automation and publishing authorization remain separate. A product r
 
 ### Daily Threads publishing
 
-The GitHub Actions workflow `daily-affiliate-post.yml` targets 08:30 and
-12:30 Asia/Taipei. GitHub may start cron runs many hours late, so there are
-two attempts; the planner skips when a daily post already exists that Taipei
-day, keeping it to one post per day. Each run uses the actual Taipei date. It ranks
+The GitHub Actions workflow `daily-affiliate-post.yml` targets 12:30 Asia/Taipei.
+GitHub may start cron runs many hours late; the planner skips when a daily
+post already exists that Taipei day, keeping it to one post per day. Each
+run uses the actual Taipei date. It ranks
 Taiwan Google Trends and Google News items from the last 24 hours, then matches
 a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
 The reply explains each choice and discloses commission. The job summary records
