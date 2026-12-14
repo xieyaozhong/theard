@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-14T05:47:35+08:00",
+  "generated_at": "2026-12-14T22:18:39+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "212 pts / 172 comments",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "First steps on a new server",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "308 pts / 151 comments",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "66 pts / 225 comments",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "253 pts / 128 comments",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "166 pts / 54 comments",
+      "score": 92,
+      "traffic": "626 pts / 302 comments",
       "url": "https://gravitylinux.org/blog/m4-release/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "DeepSeek-v4.1-Flash-1214",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "190 pts / 43 comments",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 91,
+      "traffic": "485 pts / 226 comments",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "140 pts / 67 comments",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "score": 90,
+      "traffic": "652 pts / 93 comments",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Google Fi adds Verizon as a second 5G network",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "100 pts / 66 comments",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "score": 90,
+      "traffic": "544 pts / 143 comments",
+      "url": "https://vurt.org/articles/leaving-canonical/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "premier league",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "166 pts / 87 comments",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "聯發科",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "context": "Arsenal 4-1 Bournemouth: Martin Odegaard double as champions end winless Premier League run"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777884_1B57YFCO9UI1WI3WXEUHN",
+      "context": "聯發科、世芯與創意ASIC營收起飛 Turnkey模式成獲利挑戰"
     },
     {
-      "title": "亞細亞的孤兒",
+      "title": "司機",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://tw.news.yahoo.com/%E6%8A%B5%E7%B4%90%E7%B4%84%E6%89%8D%E7%9F%A5%E7%88%B8%E7%88%B8%E8%B5%B0%E4%BA%86-%E6%A2%81%E5%82%91%E8%B2%A111%E6%AD%B2%E5%85%92%E8%B5%B4%E9%81%87%E8%A5%B2%E6%9C%88%E5%8F%B0%E9%80%81%E5%88%A5%E5%93%AD%E5%88%B0%E6%9A%88%E5%8E%A5-095400392.html",
-      "context": "抵紐約才知爸爸走了！梁傑財11歲兒赴遇襲月台送別哭到暈厥"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "台中停水",
+      "title": "persib bandung vs pss",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.storm.mg/lifestyle/11190457",
-      "context": "快去儲水！明天8縣市停水「最長23小時早晚全家沒水」 自家停水範圍一鍵查詢"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://twaslnews1.twaslnews.com/9521135/",
+      "context": "Persib Kehilangan Peralta Saat Menjamu PSS di GBLA"
     },
     {
-      "title": "Consider the Lobster (2004) [pdf]",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "68 pts / 15 comments",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "score": 81,
+      "traffic": "43 pts / 16 comments",
+      "url": "https://status.hashicorp.com",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Advent of NT4",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "61 pts / 13 comments",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "20 pts / 18 comments",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "支付",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 79,
+      "traffic": "200+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     }
   ],
   "articles": [
     {
-      "topic": "AI is writing the equivalent of the public internet every 15 days",
+      "topic": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「AI is writing the equivalent of the public internet every 15 days」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「AI is writing the equivalent of the public internet every 15 days」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/"
         }
       ]
     },
     {
-      "topic": "First steps on a new server",
+      "topic": "DeepSeek-v4.1-Flash-1214",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「First steps on a new server」開始升溫，我們真正該看的不是熱度",
+      "title": "當「DeepSeek-v4.1-Flash-1214」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「First steps on a new server」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「DeepSeek-v4.1-Flash-1214」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "First steps on a new server",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
         }
       ]
     },
     {
-      "topic": "Ask HN: What are you working on? (December 2026)",
+      "topic": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Ask HN: What are you working on? (December 2026)」開始升溫，我們真正該看的不是熱度",
+      "title": "當「GitHub Sponsors is still not paying thousands of dollars to open source devs」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: What are you working on? (December 2026)」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「GitHub Sponsors is still not paying thousands of dollars to open source devs」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "url": "https://news.ycombinator.com/item?id=50880426"
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
         }
       ]
     }
