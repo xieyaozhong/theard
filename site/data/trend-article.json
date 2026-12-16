@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-15T20:02:01+08:00",
+  "generated_at": "2026-12-16T13:58:47+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Skydive",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
       "source": "HACKER NEWS",
       "score": 96,
-      "traffic": "1470 pts / 1246 comments",
-      "url": "https://openai.com/index/meet-skydive/",
+      "traffic": "1988 pts / 1028 comments",
+      "url": "https://github.com/lostfnm/hotd0g",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "2210 pts / 932 comments",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "title": "OpenPilot 1.0",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "681 pts / 306 comments",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "traffic": "733 pts / 277 comments",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Gemini Agent",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "557 pts / 267 comments",
-      "url": "https://gemini.google/overview/agent/",
+      "traffic": "604 pts / 235 comments",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "No home",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "463 pts / 176 comments",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Technical Review at Oxide",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "399 pts / 123 comments",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "traffic": "439 pts / 92 comments",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "357 pts / 108 comments",
-      "url": "https://github.com/ds-kimi/keytremor",
+      "traffic": "358 pts / 102 comments",
+      "url": "https://www.health100.com/phr_privacy_policy",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "How to get P-384 certificates from Let's Encrypt",
+      "title": "Go Contributions in the LLM Era",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "165 pts / 68 comments",
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "score": 89,
+      "traffic": "381 pts / 134 comments",
+      "url": "https://go.dev/blog/llm-era",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "title": "Gemini Decision 2",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "132 pts / 58 comments",
-      "url": "https://taggart-tech.com/edge/",
+      "score": 88,
+      "traffic": "324 pts / 94 comments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "請提供入冬首波大陸冷氣團週末來襲的降溫與降雪最新氣象預報",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "2000+",
-      "url": "https://udn.com/news/story/7266/9941721",
-      "context": "今年首波大陸冷氣團有望！周六晚影響到下周二先濕後乾、低溫13度"
+      "traffic": "94 pts / 59 comments",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "三立新聞網",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "xsmb",
+      "title": "友達股價",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://huengaynay.vn/diemdanh-20261215/sxmb-ket-qua-xo-so-mien-bac-hom-nay/",
-      "context": "sxmb kết quả xổ số miền bắc hôm nay - Ứng dụng trên Google Play"
+      "url": "https://www.bnext.com.tw/article/93506/auo-2409-factory-sale-panel-transformation",
+      "context": "友達半年賣廠763億元！純面板營收占比更要降至3成，彭双浪看見什麼危機？"
+    },
+    {
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "80 pts / 48 comments",
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "86 pts / 30 comments",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "臺北上海城市論壇",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.thenewslens.com/article/271723",
+      "context": "雙城論壇登場：藍白地方版圖萎縮，兩岸城市交流如何轉向「四股區域治理力量」？"
     }
   ],
   "articles": [
     {
-      "topic": "Skydive",
+      "topic": "Researcher releases iOS zero-day after no response from Apple",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Skydive」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Researcher releases iOS zero-day after no response from Apple」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Skydive」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Researcher releases iOS zero-day after no response from Apple」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Skydive",
-          "url": "https://openai.com/index/meet-skydive/"
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g"
         }
       ]
     },
     {
-      "topic": "DeepSeek-v4.1-Flash-1214",
+      "topic": "OpenPilot 1.0",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「DeepSeek-v4.1-Flash-1214」開始升溫，我們真正該看的不是熱度",
+      "title": "當「OpenPilot 1.0」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「DeepSeek-v4.1-Flash-1214」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「OpenPilot 1.0」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/"
         }
       ]
     },
     {
-      "topic": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "topic": "We call upon Congress to protect open source and open-weight A.I.",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「GPT-6.3 Astra is a beast at video creation and 3D modeling」開始升溫，我們真正該看的不是熱度",
+      "title": "當「We call upon Congress to protect open source and open-weight A.I.」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「GPT-6.3 Astra is a beast at video creation and 3D modeling」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「We call upon Congress to protect open source and open-weight A.I.」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/"
         }
       ]
     }
