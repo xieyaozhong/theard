@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-17T21:16:46+08:00",
+  "generated_at": "2026-12-18T03:46:05+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "The end of Anna's Archive",
+      "title": "Bill C-22's passage is a generational mistake",
       "source": "HACKER NEWS",
-      "score": 97,
-      "traffic": "3452 pts / 851 comments",
-      "url": "https://annas-archive.gl/",
+      "score": 92,
+      "traffic": "911 pts / 248 comments",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1882 pts / 740 comments",
-      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 92,
+      "traffic": "613 pts / 321 comments",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 95,
-      "traffic": "50000+",
-      "url": "https://tw.news.yahoo.com/%E5%91%A8%E6%9C%AB%E5%85%A8%E5%8F%B0%E6%80%A5%E5%87%8D-%E9%84%AD%E6%98%8E%E5%85%B8%E6%9B%9D%E5%8C%97%E6%A5%B5%E6%B8%A6%E6%97%8B-%E6%AF%94%E5%B9%B3%E5%9D%87%E9%82%84%E5%BC%B7-060200053.html",
-      "context": "周末全台急凍！鄭明典曝北極渦旋「比平均還強」"
-    },
-    {
-      "title": "Own Your Phone",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1403 pts / 386 comments",
-      "url": "https://www.ownyourphone.org/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "500 pts / 198 comments",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "556 pts / 125 comments",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "traffic": "480 pts / 179 comments",
+      "url": "https://news.ycombinator.com/item?id=50936177",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "508 pts / 136 comments",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "322 pts / 196 comments",
-      "url": "https://www.php.net/archive/2026.php",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "title": "Mistral 5 Nano and Flash",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "276 pts / 110 comments",
-      "url": "https://news.ycombinator.com/item?id=50933107",
+      "traffic": "234 pts / 125 comments",
+      "url": "https://mistral.ai/news/mistral-5/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "title": "Claude Conjectures",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "255 pts / 126 comments",
+      "url": "https://www.anthropic.com/conjectures",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "226 pts / 63 comments",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "traffic": "190 pts / 67 comments",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "2027 is prime year",
+      "title": "1Password autofill leaked name, email and partial card numbers",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "179 pts / 40 comments",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "score": 85,
+      "traffic": "88 pts / 52 comments",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "華 邦 電",
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "74 pts / 42 comments",
+      "url": "https://go.dev/doc/go1.28",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "63 pts / 31 comments",
+      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "美光",
       "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E9%87%8D%E8%BF%94%E6%A6%AE%E8%80%80-%E5%A4%A7%E6%91%A9%E6%8F%AD%E7%BE%8E%E5%85%89-%E6%A5%AD%E7%B8%BE%E5%A4%A7%E5%88%A9%E5%A4%9A-%E7%A9%A9%E5%AE%9A%E5%87%BA%E8%B2%A8%E5%B0%B1%E5%A5%BD-090300574.html",
+      "context": "記憶體重返榮耀？ 大摩揭美光「業績大利多」：穩定出貨就好"
+    },
+    {
+      "title": "高鐵訂票",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "土地銀行紓困貸款",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.cna.com.tw/news/ahel/202612170035.aspx",
+      "context": "勞保紓困貸款12/18起開辦每人最高可貸10萬元| 生活"
     }
   ],
   "articles": [
     {
-      "topic": "The end of Anna's Archive",
+      "topic": "Bill C-22's passage is a generational mistake",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「The end of Anna's Archive」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Bill C-22's passage is a generational mistake」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The end of Anna's Archive」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Bill C-22's passage is a generational mistake」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The end of Anna's Archive",
-          "url": "https://annas-archive.gl/"
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
         }
       ]
     },
     {
-      "topic": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "topic": "Goodbye Electron: Native desktop and web on Rune",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Goodbye Electron: Native desktop and web on Rune」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Goodbye Electron: Native desktop and web on Rune」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "url": "https://news.ycombinator.com/item?id=50927980"
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0"
         }
       ]
     },
     {
-      "topic": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
+      "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ask HN: Google disabled my company's billing mail out of the blue」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況」推到更高的注意力位置。周末全台急凍！鄭明典曝北極渦旋「比平均還強」。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ask HN: Google disabled my company's billing mail out of the blue」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -202,9 +202,9 @@
       ],
       "sources": [
         {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
-          "url": "https://tw.news.yahoo.com/%E5%91%A8%E6%9C%AB%E5%85%A8%E5%8F%B0%E6%80%A5%E5%87%8D-%E9%84%AD%E6%98%8E%E5%85%B8%E6%9B%9D%E5%8C%97%E6%A5%B5%E6%B8%A6%E6%97%8B-%E6%AF%94%E5%B9%B3%E5%9D%87%E9%82%84%E5%BC%B7-060200053.html"
+          "source": "HACKER NEWS",
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "url": "https://news.ycombinator.com/item?id=50936177"
         }
       ]
     }
