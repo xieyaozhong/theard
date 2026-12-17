@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-17T14:01:00+08:00",
+  "generated_at": "2026-12-17T21:16:46+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "The end of Anna's Archive",
       "source": "HACKER NEWS",
       "score": 97,
-      "traffic": "2750 pts / 676 comments",
+      "traffic": "3452 pts / 851 comments",
       "url": "https://annas-archive.gl/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "974 pts / 394 comments",
+      "score": 96,
+      "traffic": "1882 pts / 740 comments",
       "url": "https://news.ycombinator.com/item?id=50927980",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Own Your Phone",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "925 pts / 265 comments",
-      "url": "https://www.ownyourphone.org/",
-      "context": "High-engagement technology discussion"
+      "title": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 95,
+      "traffic": "50000+",
+      "url": "https://tw.news.yahoo.com/%E5%91%A8%E6%9C%AB%E5%85%A8%E5%8F%B0%E6%80%A5%E5%87%8D-%E9%84%AD%E6%98%8E%E5%85%B8%E6%9B%9D%E5%8C%97%E6%A5%B5%E6%B8%A6%E6%97%8B-%E6%AF%94%E5%B9%B3%E5%9D%87%E9%82%84%E5%BC%B7-060200053.html",
+      "context": "周末全台急凍！鄭明典曝北極渦旋「比平均還強」"
     },
     {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "title": "Own Your Phone",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "398 pts / 114 comments",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 94,
+      "traffic": "1403 pts / 386 comments",
+      "url": "https://www.ownyourphone.org/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Linux privilege escalation on every kernel from v4.20",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "263 pts / 92 comments",
+      "score": 91,
+      "traffic": "500 pts / 198 comments",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "278 pts / 110 comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Windscribe Is Leaving Canada",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "262 pts / 32 comments",
+      "score": 90,
+      "traffic": "556 pts / 125 comments",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "218 pts / 46 comments",
-      "url": "https://wisdomtable.ai/",
+      "score": 90,
+      "traffic": "508 pts / 136 comments",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "華邦電",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "title": "Upcoming Critical PHP Security Release",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "322 pts / 196 comments",
+      "url": "https://www.php.net/archive/2026.php",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "76 pts / 46 comments",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "score": 88,
+      "traffic": "276 pts / 110 comments",
+      "url": "https://news.ycombinator.com/item?id=50933107",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "115 pts / 14 comments",
+      "score": 87,
+      "traffic": "226 pts / 63 comments",
       "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Pixel Art for an Incompetent Artist",
+      "title": "2027 is prime year",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "66 pts / 28 comments",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "score": 86,
+      "traffic": "179 pts / 40 comments",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "華 邦 電",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     }
   ],
   "articles": [
@@ -173,15 +173,15 @@
       ]
     },
     {
-      "topic": "Own Your Phone",
+      "topic": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Own Your Phone」開始升溫，我們真正該看的不是熱度",
+      "title": "當「入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Own Your Phone」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況」推到更高的注意力位置。周末全台急凍！鄭明典曝北極渦旋「比平均還強」。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -202,9 +202,9 @@
       ],
       "sources": [
         {
-          "source": "HACKER NEWS",
-          "title": "Own Your Phone",
-          "url": "https://www.ownyourphone.org/"
+          "source": "GOOGLE TRENDS / TW",
+          "title": "入冬首波大陸冷氣團週六報到的最新氣象預報與各地低溫情況",
+          "url": "https://tw.news.yahoo.com/%E5%91%A8%E6%9C%AB%E5%85%A8%E5%8F%B0%E6%80%A5%E5%87%8D-%E9%84%AD%E6%98%8E%E5%85%B8%E6%9B%9D%E5%8C%97%E6%A5%B5%E6%B8%A6%E6%97%8B-%E6%AF%94%E5%B9%B3%E5%9D%87%E9%82%84%E5%BC%B7-060200053.html"
         }
       ]
     }
