@@ -94,8 +94,11 @@ def send_pair(post: dict) -> dict:
         comment = published_link("分潤留言", str(reply_result["id"]))
         message = f"已發布 {parent} 和 {comment}。"
         print(message)
-        with Path(summary).open("a", encoding="utf-8") as fh:
-            fh.write("## " + message + "\n")
+        try:
+            with Path(summary).open("a", encoding="utf-8") as fh:
+                fh.write("## " + message + "\n")
+        except OSError:
+            print("::warning::Both posts are live. Failed to write the run summary.")
     return {"preview_id": post["id"], "post": main_result, "reply": reply_result}
 
 

@@ -1,8 +1,10 @@
 import os
 import sys
+import tempfile
 import time
 import unittest
 from datetime import date
+from pathlib import Path
 from urllib.parse import parse_qs
 from unittest.mock import patch
 
@@ -75,7 +77,9 @@ class DailyDuplicateTests(unittest.TestCase):
 
 class DailyWorkflowTests(unittest.TestCase):
     def setUp(self):
+        self.summary = Path(self.enterContext(tempfile.TemporaryDirectory())) / "summary"
         self.enterContext(patch.dict(os.environ, {
+            "GITHUB_STEP_SUMMARY": str(self.summary),
             "THREADS_ACCESS_TOKEN": "offline-only",
             "THREADS_USER_ID": "123",
             "THEARD_LINK_POOL_MODE": "1",
@@ -117,8 +121,13 @@ class DailyWorkflowTests(unittest.TestCase):
         self.send.side_effect = [
             {"id": "500"}, {"status": "FINISHED"}, {"id": "501"},
             {"id": "600"}, {"status": "FINISHED"}, {"id": "601"},
+            {"permalink": "https://www.threads.com/@tester/post/Ab-1_2"},
+            ThreadsPublishError("timeout"),
         ]
         self.invoke(*self.real_args)
+        summary = self.summary.read_text(encoding="utf-8")
+        self.assertIn("[主文](https://www.threads.com/@tester/post/Ab-1_2)", summary)
+        self.assertIn("分潤留言（601）", summary)
         writes = self.writes()
         self.assertEqual([w[0] for w in writes], ["threads", "threads_publish"] * 2)
         self.assertEqual(writes[1][1]["creation_id"], ["500"])
