@@ -8,6 +8,7 @@ on:
         type: choice
         options:
           - check
+          - check-daily
           - publish
         default: check
         required: true
@@ -40,7 +41,26 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify account connection (no posting)
+        env:
+          THREADS_EXPECTED_USERNAME: ${{ vars.THREADS_EXPECTED_USERNAME }}
         run: python scripts/threads_connection.py
+      - name: Check daily publishing status (read only)
+        if: inputs.action == 'check-daily'
+        env:
+          THREADS_EXPECTED_USERNAME: ${{ vars.THREADS_EXPECTED_USERNAME }}
+        run: |
+          test -n "$THREADS_EXPECTED_USERNAME" || exit 1
+          python - <<'PY'
+          import os
+          from datetime import datetime
+          from scripts.affiliate_preflight import TAIPEI, already_posted, check_permissions, recent_posts
+          check_permissions(os.environ["THREADS_USER_ID"])
+          today = datetime.now(TAIPEI).date()
+          exists = already_posted(recent_posts(), today)
+          print(f"Taipei date: {today}")
+          print(f"Existing daily post detected today: {exists}")
+          print("Read-only check complete. No publication requested.")
+          PY
       - name: Publish reviewed text
         if: inputs.action == 'publish'
         env:

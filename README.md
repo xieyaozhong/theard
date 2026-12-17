@@ -214,6 +214,9 @@ in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires
   recent post. Probe mode never calls the publication endpoint.
 * Set the Actions variable `THREADS_AUTO_PUBLISH=true` to enable scheduled runs.
   Set it to `false` to pause. Renew the token before the expiry shown in the logs.
+* Use `threads-connect.yml` with `action=check-daily` for a read-only check of
+  the expected account, permissions and whether today's daily caption is live.
+  This check does not create a post or reply container.
 * If a parent was published and the reply failed, inspect the original post
   and add only the missing reply. The daily workflow checks recent posts for
   a matching template on the same Taipei date before posting again.
