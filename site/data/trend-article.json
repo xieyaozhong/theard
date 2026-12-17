@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-17T08:12:44+08:00",
+  "generated_at": "2026-12-17T14:01:00+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "The end of Anna's Archive",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "2097 pts / 474 comments",
+      "score": 97,
+      "traffic": "2750 pts / 676 comments",
       "url": "https://annas-archive.gl/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Own Your Phone Initiative",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "586 pts / 191 comments",
+      "score": 93,
+      "traffic": "974 pts / 394 comments",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Own Your Phone",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "925 pts / 265 comments",
       "url": "https://www.ownyourphone.org/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "408 pts / 187 comments",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "346 pts / 155 comments",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "419 pts / 107 comments",
-      "url": "https://github.com/saadkamal/opensky",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "295 pts / 83 comments",
+      "score": 89,
+      "traffic": "398 pts / 114 comments",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "I don't want your goddamn Claude output",
+      "title": "Linux privilege escalation on every kernel from v4.20",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "237 pts / 70 comments",
-      "url": "https://news.ycombinator.com/item?id=50927814",
+      "score": 88,
+      "traffic": "263 pts / 92 comments",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "209 pts / 84 comments",
+      "score": 88,
+      "traffic": "278 pts / 110 comments",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "title": "Windscribe Is Leaving Canada",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "231 pts / 65 comments",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "traffic": "262 pts / 32 comments",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Xorg-Server 26.1.0",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "123 pts / 42 comments",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "score": 86,
+      "traffic": "218 pts / 46 comments",
+      "url": "https://wisdomtable.ai/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Muse Ember 1.1",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "102 pts / 38 comments",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "群創光電",
+      "title": "華邦電",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
+      "score": 84,
+      "traffic": "1000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "76 pts / 46 comments",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "115 pts / 14 comments",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Pixel Art for an Incompetent Artist",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "66 pts / 28 comments",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
@@ -137,15 +137,15 @@
       ]
     },
     {
-      "topic": "Own Your Phone Initiative",
+      "topic": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Own Your Phone Initiative」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Own Your Phone Initiative」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Own Your Phone Initiative",
-          "url": "https://www.ownyourphone.org/"
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980"
         }
       ]
     },
     {
-      "topic": "Micron and Apple expand partnership with American-made memory",
+      "topic": "Own Your Phone",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Micron and Apple expand partnership with American-made memory」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Own Your Phone」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Micron and Apple expand partnership with American-made memory」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Own Your Phone」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Micron and Apple expand partnership with American-made memory",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/"
         }
       ]
     }
