@@ -59,6 +59,9 @@ def prepare(now: datetime, history: dict[str, str], preview: bool) -> None:
         report(lines + ["文案或商品檢查失敗，已停止發文。"])
         raise SystemExit(1)
     at = datetime.fromisoformat(post["published"]).astimezone(TAIPEI)
+    pending = sum(p.get("stock_status") == "unknown" for p in post["products"])
+    if pending:
+        lines.append(f"本次選品中 {pending} 件庫存待查，已在留言提醒讀者查看商品頁。")
     lines.extend([
         f"**{post['keyword']}**（{post['source']}，台北 {at:%m/%d %H:%M}，共 {post['hits']} 則相關資料）"
         f" → **{post['topic']}**",

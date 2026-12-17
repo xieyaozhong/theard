@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -28,6 +29,11 @@ def validate_content(previews: list[dict]) -> list[str]:
             errors.append(f"{post.get('id')}: empty caption")
         if any(token in lowered for token in FORBIDDEN_MAIN):
             errors.append(f"{post.get('id')}: main caption contains forbidden commercial/link wording")
+        products = post.get("products", [])
+        if any(p.get("stock_status") == "unknown" for p in products):
+            copy = [caption] + [p.get(k, "") for p in products for k in ("title", "reason")]
+            if any(re.search(r"現貨|有貨|有庫存|庫存充足|立即出貨|最後[幾0-9]+件", text) for text in copy):
+                errors.append(f"{post.get('id')}: stock claim on an unverified offer")
         h = post.get("similarity_hash")
         if h in seen_hashes:
             errors.append(f"{post.get('id')}: duplicate caption hash")

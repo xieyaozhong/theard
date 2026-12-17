@@ -14,7 +14,7 @@ if str(ROOT) not in sys.path:
 from core.io import PREVIEW, load_json, save_json
 from scripts.affiliate_preflight import TAIPEI, already_posted, check_permissions, recent_posts
 from scripts.publisher_pipeline import run_pipeline
-from scripts.threads_publisher import ThreadsPublishError, create_text_container, publish_text
+from scripts.threads_publisher import ThreadsPublishError, create_text_container, get_json, publish_text
 from scripts.threads_reply_publisher import publish_reply
 
 CONFIRMATION = "PUBLISH_THREADS_NOW"
@@ -25,7 +25,10 @@ def build_reply(post: dict) -> str:
         entries = [
             f"{p['title']}｜{p['reason']}\n{p['reply_url']}" for p in post["products"]
         ]
-        return "以下是蝦皮分潤連結，透過連結購買我可能獲得佣金。\n\n" + "\n\n".join(entries)
+        disclosure = "以下是蝦皮分潤連結，透過連結購買我可能獲得佣金。"
+        if any(p.get("stock_status") == "unknown" for p in post["products"]):
+            disclosure += "庫存與規格請以商品頁為準。"
+        return disclosure + "\n\n" + "\n\n".join(entries)
 
     labels = ("第一個", "第二個", "第三個", "第四個")
     links = "\n\n".join(
@@ -62,6 +65,19 @@ def guard_daily(post: dict, *, probe: bool) -> None:
         raise ThreadsPublishError("Daily post already exists today. Inspect its reply. No repost.")
 
 
+def published_link(label: str, media_id: str) -> str:
+    """Fetching a public link is best effort. Never retry a successful write."""
+    try:
+        link = get_json(media_id, {"fields": "permalink"}).get("permalink")
+    except ThreadsPublishError:
+        link = None
+    if isinstance(link, str) and re.fullmatch(
+        r"https://(?:www\.)?threads\.(?:com|net)/@[A-Za-z0-9._]+/post/[a-zA-Z0-9_-]+/?", link
+    ):
+        return f"[{label}]({link})"
+    return f"{label}（{media_id}）"
+
+
 def send_pair(post: dict) -> dict:
     main_result = publish_text(post["caption"])
     parent_id = str(main_result["id"])
@@ -73,6 +89,13 @@ def send_pair(post: dict) -> dict:
             f"Parent {parent_id} is live. Check its reply before any manual recovery. {exc}"
         ) from None
     print(f"Published reply {reply_result['id']}.")
+    if summary := os.getenv("GITHUB_STEP_SUMMARY"):
+        parent = published_link("主文", parent_id)
+        comment = published_link("分潤留言", str(reply_result["id"]))
+        message = f"已發布 {parent} 和 {comment}。"
+        print(message)
+        with Path(summary).open("a", encoding="utf-8") as fh:
+            fh.write("## " + message + "\n")
     return {"preview_id": post["id"], "post": main_result, "reply": reply_result}
 
 

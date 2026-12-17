@@ -3,7 +3,7 @@ import os
 import tempfile
 import unittest
 from contextlib import redirect_stdout
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from io import StringIO
 from pathlib import Path
 from unittest.mock import patch
@@ -59,14 +59,83 @@ class DailyGateTests(unittest.TestCase):
         self.clock.now.return_value = NOW + timedelta(hours=12)
         self.assertEqual(publisher_pipeline.run_pipeline()["status"], "BLOCKED")
 
-    def test_unknown_zero_stock_or_zero_rate_cannot_fill_required_slot(self):
-        for stock, rate in ((0, "11%"), ("unknown", "11%"), ("in", "0%"), ("in", None)):
+    def test_zero_stock_or_missing_positive_rate_cannot_fill_required_slot(self):
+        for stock, rate in ((0, "11%"), ("out", "11%"), ("unknown", "0%"),
+                            ("unknown", None), ("in", "0%"), ("in", None)):
             items = [[p["id"], stock, rate] if p["category"] == "power" else [p["id"], 3, "5%"]
                      for p in self.offers]
             with tempfile.TemporaryDirectory() as directory, patch("affiliate.daily_offers.PREVIEW", Path(directory)):
-                payload = process({"checked_at": NOW.isoformat(), "items": items}, NOW)
+                payload = process({"checked_at": NOW.isoformat(), "items": items}, NOW,
+                                  allow_unverified_stock=True)
             self.assertFalse(check_offers.prepare(NOW, json.dumps(payload)))
             self.assertNotIn("ready=true", self.output.read_text())
+
+    def test_today_pending_offers_can_fill_a_scene_but_remain_unknown(self):
+        payload = process({"checked_at": NOW.isoformat(),
+                           "items": [[pid, "unknown", "2.5%"] for pid in self.ids]}, NOW,
+                          allow_unverified_stock=True)
+        self.assertEqual(payload["eligible"], [])
+        self.assertCountEqual(payload["pending"], self.ids)
+        self.assertTrue(check_offers.prepare(NOW, json.dumps(payload)))
+        trend_post.prepare(NOW, {}, preview=False)
+        self.assertEqual(publisher_pipeline.run_pipeline()["status"], "READY_TO_PUBLISH")
+        post, = load_json(trend_post.PREVIEW / "daily.json")
+        self.assertEqual({p["category"] for p in post["products"]},
+                         {"stand", "earbuds", "cable", "power"})
+        self.assertTrue(all(p["stock_status"] == "unknown" for p in post["products"]))
+        # A preview cannot be promoted to confirmed stock by editing the local file.
+        post["products"][0]["stock_status"] = "in"
+        (trend_post.PREVIEW / "daily.json").write_text(json.dumps([post]), encoding="utf-8")
+        self.assertEqual(publisher_pipeline.run_pipeline()["status"], "BLOCKED")
+
+    def test_confirmed_stand_precedes_pending_and_unknown_fills_other_need(self):
+        stands = [p["id"] for p in self.offers if p["category"] == "stand"]
+        pending_stand, confirmed_stand = stands[:2]
+        power = next(p["id"] for p in self.offers if p["category"] == "power")
+        items = [[pid, "unknown", "20%"] if pid in {pending_stand, power} else [pid, "in", "1%"]
+                 for pid in self.ids if pid not in stands[2:]]
+        payload = process({"checked_at": NOW.isoformat(), "items": items}, NOW,
+                          allow_unverified_stock=True)
+        self.assertTrue(check_offers.prepare(NOW, json.dumps(payload)))
+        trend_post.prepare(NOW, {}, preview=False)
+        self.assertEqual(publisher_pipeline.run_pipeline()["status"], "READY_TO_PUBLISH")
+        post, = load_json(trend_post.PREVIEW / "daily.json")
+        selected = {p["id"]: p["stock_status"] for p in post["products"]}
+        self.assertEqual(selected, {**dict.fromkeys(payload["eligible"], "in"), power: "unknown"})
+        self.assertIn(confirmed_stand, selected)
+
+    def test_only_confirmed_items_survive_taipei_midnight(self):
+        midnight = datetime(2026, 12, 14, 16, 0, tzinfo=timezone.utc)
+        pending = next(p["id"] for p in self.offers if p["category"] == "power")
+        eligible = [pid for pid in self.ids if pid != pending]
+        payload = {"date": TODAY, "eligible": eligible, "pending": [pending]}
+        self.assertTrue(check_offers.prepare(midnight - timedelta(seconds=1), json.dumps(payload)))
+        catalog = check_offers.current_catalog(midnight)
+        self.assertEqual(catalog["checked_on"], TODAY)
+        self.assertEqual([(p["id"], p["stock_status"]) for p in catalog["products"]],
+                         [(pid, "in") for pid in eligible])
+        # Four remaining IDs cover only three categories.
+        self.assertFalse(check_offers.prepare(midnight, json.dumps(payload)))
+        for moment in (midnight - timedelta(days=1, seconds=1), midnight + timedelta(days=1)):
+            with self.subTest(moment=moment), self.assertRaises(ValueError):
+                check_offers.filter_catalog(CATALOG, payload, moment)
+
+    def test_pending_validates_schema_ids_and_overlap(self):
+        confirmed = self.ids[:-1]
+        other = self.ids[-1]
+        base = {"date": TODAY, "eligible": confirmed, "pending": [other]}
+        for change in ({"pending": None}, {"pending": other}, {"pending": {}},
+                       {"pending": [other, other]}, {"pending": [confirmed[0]]},
+                       {"pending": [int(other)]}, {"pending": ["999999999999999"]},
+                       {"pending": [["bad"]]}, {"eligible": other}, {"date": None},
+                       {"other": []}):
+            with self.subTest(change=change):
+                self.assertFalse(check_offers.prepare(NOW, json.dumps(base | change)))
+        inactive = {**CATALOG, "products": [
+            {**p, "active": False} if p["id"] == other else p for p in CATALOG["products"]
+        ]}
+        with self.assertRaises(ValueError):
+            check_offers.filter_catalog(inactive, base, NOW)
 
     def test_invalid_data_and_old_catalog_fail_closed_even_after_success(self):
         self.assertTrue(self.check(self.ids))

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -12,21 +13,25 @@ from core.io import DATA, PREVIEW, load_json, save_json
 
 def filter_catalog(catalog: dict, payload: dict, now: datetime) -> dict:
     today = now.astimezone(TAIPEI).date()
-    # GitHub cron runs can start many hours late and cross Taipei midnight.
-    # Accept yesterday's verified list too, so a delayed run still publishes
-    # instead of skipping a whole day; anything older stays fail-closed.
+    # Only fully verified offers retain the previous-day grace period for late cron runs.
     fresh = {today.isoformat(), (today - timedelta(days=1)).isoformat()}
-    if (not isinstance(payload, dict) or set(payload) != {"date", "eligible"}
-            or payload["date"] not in fresh or not isinstance(payload["eligible"], list)):
+    if (not isinstance(payload, dict)
+            or set(payload) not in ({"date", "eligible"}, {"date", "eligible", "pending"})
+            or not isinstance(payload["date"], str) or payload["date"] not in fresh
+            or not isinstance(payload["eligible"], list) or not isinstance(payload.get("pending", []), list)):
         raise ValueError("Missing, malformed or outdated daily Shopee observations.")
-    ids = payload["eligible"]
+    confirmed = payload["eligible"]
+    pending = payload.get("pending", [])
+    ids = confirmed + pending
     products = {p["id"]: p for p in catalog["products"] if p["active"] is True}
-    if (any(not isinstance(pid, str) or pid not in products for pid in ids)
+    if (any(not isinstance(pid, str) or not re.fullmatch("[0-9]+", pid) or pid not in products for pid in ids)
             or len(ids) != len(set(ids))):
         raise ValueError("Unexpected or duplicate ID in daily Shopee observations.")
-    # The local collector already sorted the items by the social media rate.
-    # Titles, reviewed links and categories always come from the checked-in catalog.
-    return {**catalog, "products": [products[pid] for pid in ids], "checked_on": payload["date"]}
+    # The first matching item wins. Keep both rate-sorted groups separate.
+    selected = [dict(products[pid], stock_status="in") for pid in confirmed]
+    if payload["date"] == today.isoformat():
+        selected.extend(dict(products[pid], stock_status="unknown") for pid in pending)
+    return {**catalog, "products": selected, "checked_on": payload["date"]}
 
 
 def current_catalog(now: datetime) -> dict:
@@ -46,9 +51,13 @@ def prepare(now: datetime, raw: str) -> bool:
         message = "未取得台北當日或前一日有效的蝦皮核對結果，暫停這次選品及發文。"
         ready = False
     else:
-        count = len(catalog["products"])
+        confirmed = len(payload["eligible"])
+        pending = len(catalog["products"]) - confirmed
         ready = len({p["category"] for p in catalog["products"]}) >= 4
-        message = f"蝦皮 {catalog['checked_on']} 核對完成，有庫存且社群分潤率大於零的商品共 {count} 件。"
+        message = (f"蝦皮 {catalog['checked_on']} 已確認正分潤且有貨 {confirmed} 件，"
+                   f"當日已確認正分潤、庫存待查的候補商品 {pending} 件。")
+        if payload.get("pending") and not pending:
+            message += "前一日庫存待查的商品已排除。"
         if ready:
             save_json(path, payload)
         else:

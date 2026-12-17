@@ -126,6 +126,15 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertEqual(writes[3][1]["creation_id"], ["600"])
         self.assertIn("分潤", writes[2][1]["text"][0])
 
+    def test_summary_only_accepts_public_threads_links_and_handles_failed_lookup(self):
+        link = "https://www.threads.com/@tester/post/Ab-1_2"
+        with patch.object(publisher_run, "get_json", side_effect=[
+            {"permalink": link}, {"permalink": link + "?key=private"}, ThreadsPublishError("timeout")
+        ]):
+            self.assertEqual(publisher_run.published_link("主文", "501"), f"[主文]({link})")
+            self.assertEqual(publisher_run.published_link("主文", "501"), "主文（501）")
+            self.assertEqual(publisher_run.published_link("留言", "601"), "留言（601）")
+
     def test_duplicate_or_bad_link_stops_before_writing(self):
         with patch.object(publisher_run, "already_posted", return_value=True):
             with self.assertRaisesRegex(ThreadsPublishError, "already exists"):

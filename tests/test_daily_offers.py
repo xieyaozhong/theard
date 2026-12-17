@@ -23,8 +23,41 @@ class DailyOffersTests(unittest.TestCase):
         self.enterContext(patch.object(offers, "load_json", return_value={"products": products}))
         self.path = root / "shopee-2026-12-13.json"
 
-    def submit(self, *items, at=NOW, now=NOW, sync=False):
-        return offers.process({"checked_at": at.isoformat(), "items": list(items)}, now, sync=sync)
+    def submit(self, *items, at=NOW, now=NOW, sync=False, allow=False):
+        return offers.process({"checked_at": at.isoformat(), "items": list(items)}, now,
+                              sync=sync, allow_unverified_stock=allow)
+
+    def test_pending_is_opt_in_positive_separate_and_sorted(self):
+        rows = [["1", "unknown", "9%"], ["2", "unknown", "13.5%"], ["3", "unknown", None],
+                ["4", "unknown", "0%"], ["5", "in", "1%"], ["6", 0, "19%"], ["7", "out", "21%"]]
+        self.assertNotIn("pending", self.submit(*rows))
+        payload = self.submit(allow=True, sync=True)
+        self.assertEqual(payload, {"date": "2026-12-13", "eligible": ["5"], "pending": ["2", "1"]})
+        self.assertEqual(json.loads(self.sync.call_args.kwargs["input"]), payload)
+        report = self.path.with_name("shopee-latest.csv").read_text(encoding="utf-8-sig")
+        self.assertIn("待確認,,13.5%,候補（庫存待查）", report)
+        self.assertEqual(json.loads(self.path.read_text())["items"]["2"]["stock"], "unknown")
+        self.assertNotIn("pending", self.submit())
+        midnight = NOW + timedelta(days=1)
+        self.assertNotIn("pending", self.submit(at=midnight, now=midnight, allow=True))
+
+    def test_commission_refresh_retains_today_stock_and_never_revives_out(self):
+        self.submit(["1", 0, "20%"], ["2", "out", "35%"], ["3", 9, "10%"],
+                    at=NOW - timedelta(minutes=3))
+        updated = self.submit(*[[key, "unknown", "21%"] for key in ("1", "2", "3")], allow=True)
+        self.assertEqual(updated, {"date": "2026-12-13", "eligible": ["3"]})
+        saved = json.loads(self.path.read_text())["items"]
+        self.assertEqual([saved[k]["stock"] for k in ("1", "2", "3")], [0, "out", 9])
+        self.assertEqual(saved["3"]["rate"], "21%")
+
+    def test_unresolved_historical_stockouts_block_until_restock(self):
+        self.submit(["1", "out", "11%"], ["2", 0, "4%"], ["3", "out", "9%"])
+        tomorrow = NOW + timedelta(days=1)
+        self.submit(["1", "unknown", "15%"], ["3", 2, "1%"], at=tomorrow, now=tomorrow)
+        then = NOW + timedelta(days=2)
+        result = self.submit(*[[k, "unknown", "10%"] for k in ("1", "2", "3")],
+                             at=then, now=then, allow=True)
+        self.assertEqual(result, {"date": "2026-12-15", "eligible": [], "pending": ["3"]})
 
     def test_only_eligible_ids_in_numeric_order_leave_machine(self):
         self.submit(["1", 0, "20%"], ["2", 2, "9%"], ["3", "in", "10.1%"],

@@ -55,7 +55,7 @@ jobs:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
-      - name: Check today's in-stock Shopee offers with positive social commission
+      - name: Check today's Shopee commissions and stock status
         id: offers
         env:
           SHOPEE_DAILY_OFFERS: ${{ secrets.SHOPEE_DAILY_OFFERS }}
@@ -106,3 +106,16 @@ jobs:
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: python scripts/publisher_run.py --publish --confirm PUBLISH_THREADS_NOW
+
+      - name: Record skipped run or preview
+        if: success() && (steps.plan.outputs.ready != 'true' || inputs.dry_run || inputs.probe_reply)
+        env:
+          PLAN_READY: ${{ steps.plan.outputs.ready }}
+        run: |
+          if [ "$PLAN_READY" = "true" ]; then
+            result="預演完成，未公開發文。"
+          else
+            result="本次跳過，未公開發文。請查看選品與發文紀錄。"
+          fi
+          echo "::notice::$result"
+          echo "## $result" >> "$GITHUB_STEP_SUMMARY"

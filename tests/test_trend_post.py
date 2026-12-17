@@ -59,6 +59,25 @@ class PlanningTests(unittest.TestCase):
         older = Signal("trends", NBA.title, NOW - timedelta(hours=20), NBA.traffic)
         self.assertIn("演唱會", choose(older, CONCERT)["caption"])
 
+    def test_pending_stock_disclosure_and_no_claims_in_any_scene(self):
+        for caption, scene in CAPTION_SCENES.items():
+            with self.subTest(caption=caption):
+                products = match_products(scene, CATALOG, TODAY)
+                post = {"caption_source": "taiwan-trend", "caption": caption, "products": products}
+                self.assertNotIn("庫存", build_reply(post))
+                products[-1]["stock_status"] = "unknown"
+                self.assertFalse(validate_content([post]))
+                reply = build_reply(post)
+                self.assertIn("庫存與規格請以商品頁為準", reply)
+                self.assertIn("分潤", reply)
+                self.assertEqual(reply.count("https://s.shopee.tw/"), 4)
+                self.assertLessEqual(len(reply), 500)
+
+    def test_stock_claim_on_unverified_offer_blocks_publication(self):
+        post = choose(NBA)
+        post["products"][0].update(stock_status="unknown", reason="現貨立即出貨")
+        self.assertTrue(validate_content([post]))
+
     def test_two_distinct_headlines_required_without_search_trend(self):
         one = Signal("news", "冷氣團來了", NOW)
         two = Signal("news", "週末降溫", NOW)

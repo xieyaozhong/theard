@@ -180,18 +180,22 @@ the offer page's 社群媒體 row (including shared percentage cells that span t
 and the matching marketplace page's 商品數量 or explicit sold-out status. Sales counts,
 seller copy and promotion eligibility cannot establish stock. No purchase is needed.
 
-Feed a UTF-8 JSON batch on stdin to `python -m affiliate.daily_offers --sync`.
+Feed a UTF-8 JSON batch on stdin to
+`python -m affiliate.daily_offers --sync --allow-unverified-stock`.
 The expected shape is `{"checked_at":"YYYY-MM-DDTHH:MM:SS+08:00","items":[["ID","in","2.5%"]]}`.
 Stock accepts "in", "out", "unknown" or a nonnegative integer. Unknown rates are null.
 The tool merges newer observations on the same Taipei date. Rates and inventory are
 kept in ignored `preview/shopee-YYYY-MM-DD.json` and `preview/shopee-latest.csv`.
-Only the date and ordered eligible IDs go to the `SHOPEE_DAILY_OFFERS` Actions
-secret via GitHub CLI. The workflow accepts today's or yesterday's verified
-list (a cron run delayed past Taipei midnight would otherwise skip a whole
-day), skips
-missing, zero-rate or unknown-stock items and prefers the higher social rate
-within a matching category. If the computer is offline or Shopee requires
-verification and four relevant items cannot be confirmed, publication is skipped.
+Only the date and two ordered ID lists go to the `SHOPEE_DAILY_OFFERS` Actions
+secret via GitHub CLI. Within each category the workflow first picks from
+`eligible` (confirmed in stock with positive commission, today or yesterday
+for delayed cron runs). The optional `pending` list covers unknown stock only
+when a positive social commission was checked on the current Taipei day.
+Omit `--allow-unverified-stock` to disable this fallback. Each group is sorted
+by commission. A known stockout or delisting blocks an item until a confirmed
+restock. Missing and zero commissions never qualify. The reply discloses
+commission and directs readers to check the product page for pending stock.
+The workflow skips publication if four relevant items cannot be matched.
 
 After reviewing changes, disable unavailable
 items (`active: false`) and run `python affiliate/refresh_catalog.py PATH_TO_CSV`
