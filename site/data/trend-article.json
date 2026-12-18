@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-18T08:41:23+08:00",
+  "generated_at": "2026-12-18T17:44:07+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Bill C-22's passage is a generational mistake",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1223 pts / 345 comments",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Internet Friends",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1742 pts / 349 comments",
+      "score": 96,
+      "traffic": "2805 pts / 580 comments",
       "url": "https://xkcd.com/3338/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "791 pts / 455 comments",
-      "url": "https://opencode.ai/changelog/v2.6.0",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Mistral 5 Nano and Flash",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "892 pts / 242 comments",
+      "score": 94,
+      "traffic": "1353 pts / 338 comments",
       "url": "https://mistral.ai/news/mistral-5/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Claude Conjectures",
+      "title": "Bill C-22's passage is a generational mistake",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "457 pts / 266 comments",
-      "url": "https://www.anthropic.com/conjectures",
+      "score": 94,
+      "traffic": "1488 pts / 414 comments",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Google Search now forcing login after 30 results",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "source": "HACKER NEWS",
+      "score": 94,
+      "traffic": "925 pts / 541 comments",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "普發一萬",
+      "source": "GOOGLE TRENDS / TW",
       "score": 90,
-      "traffic": "340 pts / 200 comments",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "context": "High-engagement technology discussion"
+      "traffic": "10000+",
+      "url": "https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC%E4%B8%80%E8%90%AC%E7%AB%8B%E9%99%A2%E9%80%9A%E9%81%8E-%E8%BE%B2%E6%9B%86%E5%B9%B4%E5%89%8D%E6%9C%89%E6%9C%9B%E6%8B%BF%E5%88%B0%E3%80%8Cai%E7%B4%85%E5%88%A9%E7%B4%85%E5%8C%85%E3%80%8D%E8%97%8D45%E5%B8%AD%E8%B4%8A%E6%88%90%E3%80%81%E7%99%BD8%E5%B8%AD%E5%85%A8%E5%8F%8D%E5%B0%8D%E3%80%81%E7%B6%A0%E5%85%A8%E6%A3%84%E6%AC%8A-085522687.html",
+      "context": "普發一萬立院通過 農曆年前有望拿到「AI紅利紅包」藍45席贊成、白8席全反對、綠全棄權"
     },
     {
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "248 pts / 257 comments",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
+      "title": "The Hacker News community in your city",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "292 pts / 147 comments",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "traffic": "347 pts / 96 comments",
+      "url": "https://meet.hn",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Unshredding the Epstein Files",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "380 pts / 125 comments",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "traffic": "304 pts / 129 comments",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "249 pts / 56 comments",
+      "score": 89,
+      "traffic": "374 pts / 110 comments",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "gemini",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "200 pts / 60 comments",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "興 富 發",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "context": "Advancing frontier cyber defense with Gemini Titanium"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "76人 對 獨行俠",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/%E5%8F%B0%E7%81%A3%E9%81%8B%E5%BD%A9ai%E5%88%86%E6%9E%90-%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83%E8%B2%BB%E5%9F%8E76%E4%BA%BAvs%E9%81%94%E6%8B%89%E6%96%AF%E7%8D%A8%E8%A1%8C%E4%BF%A0-ai%E9%A0%90%E6%B8%AC-76%E4%BA%BA%E4%B8%BB%E5%A0%B4%E5%BE%88%E7%A1%AC-%E4%BB%96%E5%80%91%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%8B%9D%E5%88%A9-094216556.html",
-      "context": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利"
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "101 pts / 46 comments",
+      "url": "https://github.com/web-casa/divemakeup",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "89 pts / 22 comments",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Bill C-22's passage is a generational mistake",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Bill C-22's passage is a generational mistake」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Bill C-22's passage is a generational mistake」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Bill C-22's passage is a generational mistake",
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
-        }
-      ]
-    },
-    {
       "topic": "Internet Friends",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Internet Friends」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "Goodbye Electron: Native desktop and web on Rune",
+      "topic": "Mistral 5 Nano and Flash",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Goodbye Electron: Native desktop and web on Rune」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Mistral 5 Nano and Flash」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Goodbye Electron: Native desktop and web on Rune」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Mistral 5 Nano and Flash」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Goodbye Electron: Native desktop and web on Rune",
-          "url": "https://opencode.ai/changelog/v2.6.0"
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/"
+        }
+      ]
+    },
+    {
+      "topic": "Bill C-22's passage is a generational mistake",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Bill C-22's passage is a generational mistake」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Bill C-22's passage is a generational mistake」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
         }
       ]
     }
