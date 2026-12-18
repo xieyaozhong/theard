@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-19T01:44:05+08:00",
+  "generated_at": "2026-12-19T06:05:29+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "The Hacker News community in your city",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "704 pts / 249 comments",
-      "url": "https://meet.hn",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Long Live Anna's Archive",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "717 pts / 203 comments",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "377 pts / 282 comments",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "526 pts / 146 comments",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Gemini Helium",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "214 pts / 166 comments",
+      "score": 92,
+      "traffic": "505 pts / 428 comments",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "344 pts / 141 comments",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "股利",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 88,
-      "traffic": "5000+",
-      "url": "https://tw.stock.yahoo.com/news/%E5%83%85%E8%8A%B13%E5%A4%A9%EF%BC%8100919%E5%A1%AB%E6%81%AF%E9%81%94%E9%99%A3-162%E8%90%AC%E6%8A%95%E8%B3%87%E4%BA%BA%E6%81%AF%E5%88%A9%E9%9B%99%E6%94%B6-014525301.html",
-      "context": "僅花3天！00919填息達陣 162萬投資人息利雙收"
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "194 pts / 134 comments",
-      "url": "https://github.com/anthropics/rattle",
+      "score": 91,
+      "traffic": "659 pts / 208 comments",
+      "url": "https://project-elyx.github.io/ATor/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "179 pts / 59 comments",
+      "score": 89,
+      "traffic": "346 pts / 157 comments",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "201 pts / 44 comments",
-      "url": "https://chalmovsky.com/posts/contabo",
+      "score": 87,
+      "traffic": "254 pts / 55 comments",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "12月18日大樂透第115000115期及今彩539開獎號碼與派彩結果",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "2000+",
-      "url": "https://www.nownews.com/news/6901994",
-      "context": "大樂透12/18頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一次對 | 生活消費 | 生活"
+      "traffic": "71 pts / 61 comments",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "The Future of Libjpeg-Turbo",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "136 pts / 34 comments",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "那斯達克指數",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://news.cnyes.com/news/id/6698921",
+      "context": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "84 pts / 45 comments",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "traffic": "108 pts / 38 comments",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "138 pts / 7 comments",
+      "url": "https://github.com/emberian/swarmholler",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "盟立股價",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://udn.com/news/story/7255/9949282",
+      "context": "盟立 兩檔閃金光"
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "67 pts / 13 comments",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "57 pts / 2 comments",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "The Hacker News community in your city",
+      "topic": "Gemini Helium",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「The Hacker News community in your city」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Gemini Helium」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「The Hacker News community in your city」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Gemini Helium」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "The Hacker News community in your city",
-          "url": "https://meet.hn"
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
         }
       ]
     },
     {
-      "topic": "Long Live Anna's Archive",
+      "topic": "Anna's Archive Torrent Swarm Triage",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Long Live Anna's Archive」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Anna's Archive Torrent Swarm Triage」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Long Live Anna's Archive」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Anna's Archive Torrent Swarm Triage」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Long Live Anna's Archive",
-          "url": "https://murugappan.com/long-live-annas-archive/"
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor/"
         }
       ]
     },
     {
-      "topic": "IP address retention by ISPs approved in Germany",
+      "topic": "GPT‑Live‑1.2 with full-duplex video",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「IP address retention by ISPs approved in Germany」開始升溫，我們真正該看的不是熱度",
+      "title": "當「GPT‑Live‑1.2 with full-duplex video」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「IP address retention by ISPs approved in Germany」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「GPT‑Live‑1.2 with full-duplex video」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "IP address retention by ISPs approved in Germany",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
         }
       ]
     }
