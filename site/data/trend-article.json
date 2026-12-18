@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-18T03:46:05+08:00",
+  "generated_at": "2026-12-18T08:41:23+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Bill C-22's passage is a generational mistake",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "911 pts / 248 comments",
+      "score": 94,
+      "traffic": "1223 pts / 345 comments",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Internet Friends",
+      "source": "HACKER NEWS",
+      "score": 94,
+      "traffic": "1742 pts / 349 comments",
+      "url": "https://xkcd.com/3338/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "613 pts / 321 comments",
+      "score": 93,
+      "traffic": "791 pts / 455 comments",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "480 pts / 179 comments",
-      "url": "https://news.ycombinator.com/item?id=50936177",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Mistral 5 Nano and Flash",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "234 pts / 125 comments",
+      "score": 92,
+      "traffic": "892 pts / 242 comments",
       "url": "https://mistral.ai/news/mistral-5/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Claude Conjectures",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "255 pts / 126 comments",
+      "score": 91,
+      "traffic": "457 pts / 266 comments",
       "url": "https://www.anthropic.com/conjectures",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "title": "Google Search now forcing login after 30 results",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "190 pts / 67 comments",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "score": 90,
+      "traffic": "340 pts / 200 comments",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "248 pts / 257 comments",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "1Password autofill leaked name, email and partial card numbers",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "88 pts / 52 comments",
+      "score": 89,
+      "traffic": "292 pts / 147 comments",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
+      "title": "Unshredding the Epstein Files",
       "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "380 pts / 125 comments",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "249 pts / 56 comments",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "gemini",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "context": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+      "title": "76人 對 獨行俠",
+      "source": "GOOGLE TRENDS / TW",
       "score": 84,
-      "traffic": "74 pts / 42 comments",
-      "url": "https://go.dev/doc/go1.28",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "A newly discovered material superconducts at a record-breaking 0°C",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "63 pts / 31 comments",
-      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "美光",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E9%87%8D%E8%BF%94%E6%A6%AE%E8%80%80-%E5%A4%A7%E6%91%A9%E6%8F%AD%E7%BE%8E%E5%85%89-%E6%A5%AD%E7%B8%BE%E5%A4%A7%E5%88%A9%E5%A4%9A-%E7%A9%A9%E5%AE%9A%E5%87%BA%E8%B2%A8%E5%B0%B1%E5%A5%BD-090300574.html",
-      "context": "記憶體重返榮耀？ 大摩揭美光「業績大利多」：穩定出貨就好"
-    },
-    {
-      "title": "高鐵訂票",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "土地銀行紓困貸款",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.cna.com.tw/news/ahel/202612170035.aspx",
-      "context": "勞保紓困貸款12/18起開辦每人最高可貸10萬元| 生活"
+      "traffic": "1000+",
+      "url": "https://tw.sports.yahoo.com/news/%E5%8F%B0%E7%81%A3%E9%81%8B%E5%BD%A9ai%E5%88%86%E6%9E%90-%E7%BE%8E%E5%9C%8B%E8%81%B7%E7%B1%83%E8%B2%BB%E5%9F%8E76%E4%BA%BAvs%E9%81%94%E6%8B%89%E6%96%AF%E7%8D%A8%E8%A1%8C%E4%BF%A0-ai%E9%A0%90%E6%B8%AC-76%E4%BA%BA%E4%B8%BB%E5%A0%B4%E5%BE%88%E7%A1%AC-%E4%BB%96%E5%80%91%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%8B%9D%E5%88%A9-094216556.html",
+      "context": "台灣運彩AI分析》美國職籃費城76人vs達拉斯獨行俠 AI預測：76人主場很硬，他們能拿下勝利"
     }
   ],
   "articles": [
@@ -137,9 +137,45 @@
       ]
     },
     {
-      "topic": "Goodbye Electron: Native desktop and web on Rune",
+      "topic": "Internet Friends",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
+      "title": "當「Internet Friends」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Internet Friends」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/"
+        }
+      ]
+    },
+    {
+      "topic": "Goodbye Electron: Native desktop and web on Rune",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
       "title": "當「Goodbye Electron: Native desktop and web on Rune」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -169,42 +205,6 @@
           "source": "HACKER NEWS",
           "title": "Goodbye Electron: Native desktop and web on Rune",
           "url": "https://opencode.ai/changelog/v2.6.0"
-        }
-      ]
-    },
-    {
-      "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Ask HN: Google disabled my company's billing mail out of the blue」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: Google disabled my company's billing mail out of the blue」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-          "url": "https://news.ycombinator.com/item?id=50936177"
         }
       ]
     }
