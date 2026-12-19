@@ -1,109 +1,145 @@
 {
-  "generated_at": "2026-12-20T03:08:01+08:00",
+  "generated_at": "2026-12-20T07:54:06+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
+      "title": "天氣",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 96,
+      "traffic": "100000+",
+      "url": "https://news.ebc.net.tw/news/living/586479",
+      "context": "台灣周邊偏暖！鄭明典曝關鍵：冷空氣路徑變了"
+    },
+    {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1105 pts / 445 comments",
+      "score": 96,
+      "traffic": "1860 pts / 679 comments",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "810 pts / 243 comments",
+      "score": 94,
+      "traffic": "1582 pts / 395 comments",
       "url": "https://github.com/the-shop/mitnc",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "866 pts / 267 comments",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "The Wastefulness of Tech",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "351 pts / 228 comments",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "242 pts / 127 comments",
-      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "162 pts / 46 comments",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "請告訴我北海道規模7.4強震後,日本發布後續大地震警戒的最新消息與防災區域。",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "普 發 兩 萬",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tw.news.yahoo.com/%E5%85%8C%E7%8F%BE%E6%89%BF%E8%AB%BE-%E6%B8%B8%E6%B7%91%E8%B2%9E%E6%9B%9D%E6%9C%80%E5%BF%AB3%E6%9C%88-%E8%8A%B1%E8%93%AE%E6%99%AE%E7%99%BC2%E8%90%AC-090506742.html",
-      "context": "兌現承諾！游淑貞曝最快3月「花蓮普發2萬」"
-    },
-    {
-      "title": "鍾欣凌",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://stars.udn.com/star/story/10091/9950433",
-      "context": "賈永婕風波不斷遭罵爆！好友鍾欣凌吐心聲：她是個堅強的女人"
-    },
-    {
-      "title": "台指期夜盤大漲842點,法人看好的14檔台股反攻個股與最新大盤走勢分析",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "79 pts / 25 comments",
+      "score": 93,
+      "traffic": "948 pts / 329 comments",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "泡麵",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "228 pts / 217 comments",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Don't Pay Claude API Rates",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "202 pts / 76 comments",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "139 pts / 68 comments",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "thời tiết",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.chinatimes.com/realtimenews/20261219002973-260405",
-      "context": "老師台上講課學生台下煮泡麵 網嘆「教育沉淪」校方回應了"
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://tienphong.vn/thong-tin-moi-ve-khong-khi-lanh-manh-nhat-tu-dau-mua-post1904615.tpo",
+      "context": "Thông tin mới về không khí lạnh mạnh nhất từ đầu mùa"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "149 pts / 21 comments",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "121 pts / 37 comments",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "weather",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://www.wmtv15news.com/2026/12/19/warm-start-week-then-wet-weather-returns-before-christmas/",
+      "context": "A warm start to the week, then wet weather returns before Christmas"
+    },
+    {
+      "title": "สภาพอากาศ",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://today.line.me/th/v3/article/9mw0qWV",
+      "context": "พร้อมหรือยัง? วันที่ 20-24 ธ.ค. 69 เตรียมรับลมหนาวระลอกใหม่ ช่วงแรกบางพื้นที่อาจมีฝน ก่อนอากาศจะเย็นลงและมีลมแรง"
     }
   ],
   "articles": [
     {
-      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "topic": "天氣",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
+      "title": "當「天氣」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「天氣」推到更高的注意力位置。台灣周邊偏暖！鄭明典曝關鍵：冷空氣路徑變了。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "GOOGLE TRENDS / TW",
+          "title": "天氣",
+          "url": "https://news.ebc.net.tw/news/living/586479"
+        }
+      ]
+    },
+    {
+      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "TECH × ECONOMICS",
       "title": "當「Anthropic is becoming one of the greatest threats to scientific freedom」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -137,51 +173,15 @@
       ]
     },
     {
-      "topic": "Mitnc – MIT for everyone except Anthropic license",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「Mitnc – MIT for everyone except Anthropic license」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Mitnc – MIT for everyone except Anthropic license」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Mitnc – MIT for everyone except Anthropic license",
-          "url": "https://github.com/the-shop/mitnc"
-        }
-      ]
-    },
-    {
-      "topic": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Wix refunded my com domain transfer, locked my account, and now claims ownership」開始升溫，我們真正該看的不是熱度",
+      "title": "當「MIT + NO CLAUDE License (MITNC-1.0)」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Wix refunded my com domain transfer, locked my account, and now claims ownership」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「MIT + NO CLAUDE License (MITNC-1.0)」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-          "url": "https://news.ycombinator.com/item?id=50962809"
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc"
         }
       ]
     }
