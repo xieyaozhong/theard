@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-19T20:20:54+08:00",
+  "generated_at": "2026-12-20T03:08:01+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Anna's Archive Torrent Swarm Triage",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "source": "HACKER NEWS",
       "score": 94,
-      "traffic": "1234 pts / 335 comments",
-      "url": "https://project-elyx.github.io/ATor/",
+      "traffic": "1105 pts / 445 comments",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Gemini Helium",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "728 pts / 593 comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "499 pts / 434 comments",
-      "url": "https://portwatch-vi.xyz/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Muse Glimmer 1.5",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "587 pts / 178 comments",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "285 pts / 155 comments",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "286 pts / 93 comments",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "293 pts / 115 comments",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "traffic": "810 pts / 243 comments",
+      "url": "https://github.com/the-shop/mitnc",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "277 pts / 38 comments",
+      "score": 92,
+      "traffic": "866 pts / 267 comments",
       "url": "https://news.ycombinator.com/item?id=50962809",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "油價",
+      "title": "The Wastefulness of Tech",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "351 pts / 228 comments",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "242 pts / 127 comments",
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "162 pts / 46 comments",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "請告訴我北海道規模7.4強震後,日本發布後續大地震警戒的最新消息與防災區域。",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
-      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%85%A7%E4%B8%8B%E9%80%B1%E6%B2%B9%E5%83%B9%E5%87%BA%E7%88%90%E4%BA%86-%E6%B1%BD%E6%A9%9F%E8%BB%8A%E6%97%8F%E6%B3%A8%E6%84%8F-%E4%B8%AD%E6%B2%B9%E9%A9%9A%E7%88%86-%E5%B8%82%E5%A0%B4%E6%86%82%E5%8E%9F%E6%B2%B9%E4%BE%9B%E6%87%89%E4%B8%AD%E6%96%B7-095809688.html",
-      "context": "國內下週油價出爐了！汽機車族注意 中油驚爆「市場憂原油供應中斷」"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "華倫·巴菲特",
+      "title": "普 發 兩 萬",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://tw.news.yahoo.com/%E5%85%8C%E7%8F%BE%E6%89%BF%E8%AB%BE-%E6%B8%B8%E6%B7%91%E8%B2%9E%E6%9B%9D%E6%9C%80%E5%BF%AB3%E6%9C%88-%E8%8A%B1%E8%93%AE%E6%99%AE%E7%99%BC2%E8%90%AC-090506742.html",
+      "context": "兌現承諾！游淑貞曝最快3月「花蓮普發2萬」"
+    },
+    {
+      "title": "鍾欣凌",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5678045",
-      "context": "股神最後的警告！巴菲特生前看見1危險訊號 2027年美股恐變天"
+      "url": "https://stars.udn.com/star/story/10091/9950433",
+      "context": "賈永婕風波不斷遭罵爆！好友鍾欣凌吐心聲：她是個堅強的女人"
     },
     {
-      "title": "沙丘",
+      "title": "台指期夜盤大漲842點,法人看好的14檔台股反攻個股與最新大盤走勢分析",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://www.cna.com.tw/news/acn/202612180346.aspx",
-      "context": "沙丘3電影服裝靈感來自達賴喇嘛中國試映場取消| 兩岸"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "123 pts / 12 comments",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "score": 83,
+      "traffic": "79 pts / 25 comments",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "泡麵",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002973-260405",
+      "context": "老師台上講課學生台下煮泡麵 網嘆「教育沉淪」校方回應了"
     }
   ],
   "articles": [
     {
-      "topic": "Anna's Archive Torrent Swarm Triage",
+      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Anna's Archive Torrent Swarm Triage」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Anthropic is becoming one of the greatest threats to scientific freedom」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Anna's Archive Torrent Swarm Triage」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Anthropic is becoming one of the greatest threats to scientific freedom」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Anna's Archive Torrent Swarm Triage",
-          "url": "https://project-elyx.github.io/ATor/"
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
         }
       ]
     },
     {
-      "topic": "Gemini Helium",
+      "topic": "Mitnc – MIT for everyone except Anthropic license",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Gemini Helium」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Mitnc – MIT for everyone except Anthropic license」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Gemini Helium」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Mitnc – MIT for everyone except Anthropic license」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "url": "https://github.com/the-shop/mitnc"
         }
       ]
     },
     {
-      "topic": "GTA VI Now Playable at 30 FPS on Linux",
+      "topic": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「GTA VI Now Playable at 30 FPS on Linux」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Wix refunded my com domain transfer, locked my account, and now claims ownership」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「GTA VI Now Playable at 30 FPS on Linux」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Wix refunded my com domain transfer, locked my account, and now claims ownership」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "GTA VI Now Playable at 30 FPS on Linux",
-          "url": "https://portwatch-vi.xyz/"
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809"
         }
       ]
     }
