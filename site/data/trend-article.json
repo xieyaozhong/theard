@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-19T06:05:29+08:00",
+  "generated_at": "2026-12-19T13:21:20+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Gemini Helium",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "505 pts / 428 comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Anna's Archive Torrent Swarm Triage",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "659 pts / 208 comments",
+      "score": 93,
+      "traffic": "983 pts / 291 comments",
       "url": "https://project-elyx.github.io/ATor/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "title": "Muse Glimmer 1.5",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "346 pts / 157 comments",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "score": 90,
+      "traffic": "422 pts / 131 comments",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "title": "Expanding our safeguards on AI research",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "254 pts / 55 comments",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "score": 89,
+      "traffic": "238 pts / 184 comments",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "387 pts / 91 comments",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "71 pts / 61 comments",
+      "score": 89,
+      "traffic": "281 pts / 183 comments",
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "title": "拓元",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612160079/",
+      "context": "2027 IU演唱會12/25拓元開搶！臺北大巨蛋、高雄世運開唱時間、票價座位、會員優先購、拓元售票資訊一次看"
+    },
+    {
+      "title": "黃敏珊",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9B%9E%E6%AD%B8%E5%BE%8C%E5%A5%B3%E5%85%92%E4%B9%9F%E8%AE%8A%E4%BA%86-%E5%BD%AD%E5%8D%9A%E6%8F%AD%E9%BB%83%E6%95%8F%E7%8F%8A%E6%94%B6%E8%B5%B7%E5%BC%B7%E5%8B%A2%E4%BD%9C%E9%A2%A8-%E9%96%8B%E5%A7%8B%E8%AE%8A%E5%92%8C%E5%96%84%E4%BA%86-044000879.html",
+      "context": "黃仁勳回歸後女兒也變了！彭博揭黃敏珊收起強勢作風：開始變和善了"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "136 pts / 34 comments",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "score": 88,
+      "traffic": "256 pts / 82 comments",
+      "url": "https://github.com/V3sr/chonk.cpp",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "那斯達克指數",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://news.cnyes.com/news/id/6698921",
-      "context": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？"
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "221 pts / 85 comments",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "108 pts / 38 comments",
-      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 86,
+      "traffic": "120 pts / 74 comments",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "138 pts / 7 comments",
+      "score": 86,
+      "traffic": "253 pts / 18 comments",
       "url": "https://github.com/emberian/swarmholler",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "盟立股價",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://udn.com/news/story/7255/9949282",
-      "context": "盟立 兩檔閃金光"
-    },
-    {
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Bongo Cat",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "67 pts / 13 comments",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "57 pts / 2 comments",
-      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "score": 86,
+      "traffic": "216 pts / 33 comments",
+      "url": "https://bongo.cat/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Gemini Helium",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Gemini Helium」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Gemini Helium」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        }
-      ]
-    },
-    {
       "topic": "Anna's Archive Torrent Swarm Triage",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Anna's Archive Torrent Swarm Triage」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "GPT‑Live‑1.2 with full-duplex video",
+      "topic": "Muse Glimmer 1.5",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「GPT‑Live‑1.2 with full-duplex video」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Muse Glimmer 1.5」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「GPT‑Live‑1.2 with full-duplex video」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Muse Glimmer 1.5」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+          "title": "Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
+        }
+      ]
+    },
+    {
+      "topic": "Expanding our safeguards on AI research",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Expanding our safeguards on AI research」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Expanding our safeguards on AI research」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
       ]
     }
