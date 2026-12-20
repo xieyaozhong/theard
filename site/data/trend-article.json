@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-20T07:54:06+08:00",
+  "generated_at": "2026-12-20T13:11:05+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "天氣",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 96,
-      "traffic": "100000+",
-      "url": "https://news.ebc.net.tw/news/living/586479",
-      "context": "台灣周邊偏暖！鄭明典曝關鍵：冷空氣路徑變了"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1860 pts / 679 comments",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1582 pts / 395 comments",
-      "url": "https://github.com/the-shop/mitnc",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "948 pts / 329 comments",
+      "score": 94,
+      "traffic": "1258 pts / 409 comments",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "title": "Don't pay Claude API rates",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "228 pts / 217 comments",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "score": 92,
+      "traffic": "589 pts / 277 comments",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Don't Pay Claude API Rates",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "202 pts / 76 comments",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 88,
+      "traffic": "158 pts / 132 comments",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "139 pts / 68 comments",
+      "score": 88,
+      "traffic": "249 pts / 125 comments",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "thời tiết",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tienphong.vn/thong-tin-moi-ve-khong-khi-lanh-manh-nhat-tu-dau-mua-post1904615.tpo",
-      "context": "Thông tin mới về không khí lạnh mạnh nhất từ đầu mùa"
+      "title": "Notes from atop the A.I. summit",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "212 pts / 115 comments",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "context": "High-engagement technology discussion"
     },
     {
       "title": "What code looks like when you're blind",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "149 pts / 21 comments",
+      "score": 87,
+      "traffic": "279 pts / 38 comments",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "City Wikis could make the internet kinda fun again",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "121 pts / 37 comments",
+      "score": 87,
+      "traffic": "227 pts / 67 comments",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "weather",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://www.wmtv15news.com/2026/12/19/warm-start-week-then-wet-weather-returns-before-christmas/",
-      "context": "A warm start to the week, then wet weather returns before Christmas"
+      "title": "Claudnt: A chatbot that refuses every request",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "193 pts / 35 comments",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "สภาพอากาศ",
+      "title": "唐 華",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://www.storm.mg/article/11192493",
+      "context": "幕後》賴清德你誤會了！兩位軍官不是笑是在⋯⋯ 唐華只能背鍋 | 張曜麟 | VIP"
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "119 pts / 51 comments",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "普發一萬",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://today.line.me/th/v3/article/9mw0qWV",
-      "context": "พร้อมหรือยัง? วันที่ 20-24 ธ.ค. 69 เตรียมรับลมหนาวระลอกใหม่ ช่วงแรกบางพื้นที่อาจมีฝน ก่อนอากาศจะเย็นลงและมีลมแรง"
+      "url": "https://www.cardu.com.tw/news/detail.php?67327",
+      "context": "普發1萬預算動支過關 最快1/26春節前入帳"
+    },
+    {
+      "title": "吳克群",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.news.yahoo.com/%E5%90%B3%E5%85%8B%E7%BE%A4%E8%B7%AA%E4%BA%86-%E8%88%87%E9%AB%98%E9%9B%84%E9%87%8C%E9%95%B7%E7%8F%BE%E8%BA%AB%E4%B8%AD%E5%9C%8B%E6%AD%A6%E6%BC%A2%E6%A9%9F%E5%A0%B4-%E5%81%9A%E9%80%991%E4%BA%8B%E5%86%8D%E7%99%BB%E7%86%B1%E6%90%9C-033628967.html",
+      "context": "吳克群跪了！與高雄里長現身中國武漢機場 做這1事再登熱搜"
     }
   ],
   "articles": [
     {
-      "topic": "天氣",
+      "topic": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「天氣」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「天氣」推到更高的注意力位置。台灣周邊偏暖！鄭明典曝關鍵：冷空氣路徑變了。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "天氣",
-          "url": "https://news.ebc.net.tw/news/living/586479"
+          "source": "HACKER NEWS",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ]
     },
     {
-      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "topic": "Don't pay Claude API rates",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Anthropic is becoming one of the greatest threats to scientific freedom」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Don't pay Claude API rates」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Anthropic is becoming one of the greatest threats to scientific freedom」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Don't pay Claude API rates」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ]
     },
     {
-      "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "topic": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「MIT + NO CLAUDE License (MITNC-1.0)」開始升溫，我們真正該看的不是熱度",
+      "title": "當「The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「MIT + NO CLAUDE License (MITNC-1.0)」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "url": "https://github.com/the-shop/mitnc"
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
         }
       ]
     }
