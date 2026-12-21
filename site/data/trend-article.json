@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-21T08:26:57+08:00",
+  "generated_at": "2026-12-21T18:44:07+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Ask HN: What are your predictions for 2027?",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "345 pts / 816 comments",
+      "score": 95,
+      "traffic": "598 pts / 1244 comments",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "403 pts / 181 comments",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "534 pts / 138 comments",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "364 pts / 111 comments",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Mistral 5 Architecture Notes",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "314 pts / 42 comments",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "239 pts / 51 comments",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "暫停 交易",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "輝達",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "115 pts / 36 comments",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "129 pts / 17 comments",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Unexpected goal drift during use of an internal model",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "59 pts / 35 comments",
+      "score": 91,
+      "traffic": "335 pts / 322 comments",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "title": "Mistral 5 Architecture Notes",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "482 pts / 53 comments",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "213 pts / 77 comments",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "122 pts / 36 comments",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "黄仁勋",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://news.mydrivers.com/1/1174/1174749.htm",
+      "context": "英伟达揭黄仁勋复职内幕：因为别无选择 符合公司和股东最大利益"
+    },
+    {
+      "title": "Formal Methods Theater",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "110 pts / 32 comments",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "104 pts / 39 comments",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "103 pts / 17 comments",
-      "url": "https://luxir.org/",
+      "traffic": "80 pts / 18 comments",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "117 pts / 6 comments",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "台股大漲逾千點收39520點,外資加碼買超金融股及年底作帳行情的最新市場分析",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "孟耿如帶女兒搭商務艙返台引發的經濟與黃子佼案賠償討論最新進展",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     }
   ],
   "articles": [
@@ -137,15 +137,15 @@
       ]
     },
     {
-      "topic": "Show HN: A web browser for going down rabbit holes",
+      "topic": "Unexpected goal drift during use of an internal model",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Show HN: A web browser for going down rabbit holes」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Unexpected goal drift during use of an internal model」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Show HN: A web browser for going down rabbit holes」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Unexpected goal drift during use of an internal model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Show HN: A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131"
+          "title": "Unexpected goal drift during use of an internal model",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
         }
       ]
     },
     {
-      "topic": "TypeScript's new Content Mapper API is a big deal",
+      "topic": "Mistral 5 Architecture Notes",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「TypeScript's new Content Mapper API is a big deal」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Mistral 5 Architecture Notes」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「TypeScript's new Content Mapper API is a big deal」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Mistral 5 Architecture Notes」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers"
+          "title": "Mistral 5 Architecture Notes",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
         }
       ]
     }
