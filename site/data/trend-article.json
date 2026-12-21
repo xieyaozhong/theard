@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-21T18:44:07+08:00",
+  "generated_at": "2026-12-22T05:06:47+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "source": "HACKER NEWS",
+      "title": "寒流",
+      "source": "GOOGLE TRENDS / TW",
       "score": 95,
-      "traffic": "598 pts / 1244 comments",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "traffic": "50000+",
+      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%9B%9E%E6%BA%AB%E8%87%B3%E5%91%A8%E5%9B%9B-%E8%81%96%E8%AA%95%E7%AF%80%E5%BC%B7%E7%83%88%E5%A4%A7%E9%99%B8%E5%86%B7%E6%B0%A3%E5%9C%98%E5%8D%97%E4%B8%8B-%E5%91%A8%E6%9C%AB%E4%B8%AD%E9%83%A8%E4%BB%A5%E5%8C%97%E6%8E%A210%E2%84%83-102337730.html",
+      "context": "明天天氣回溫至周四 聖誕節強烈大陸冷氣團南下 周末中部以北探10℃"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "518 pts / 457 comments",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "335 pts / 322 comments",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "traffic": "482 pts / 265 comments",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
+      "title": "交通部中央氣象局",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10007&T=202612211700",
+      "context": "縣市預報 - 彰化縣"
+    },
+    {
+      "title": "Pi Roam",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "482 pts / 53 comments",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 90,
+      "traffic": "508 pts / 145 comments",
+      "url": "https://pi.dev/roam",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "288 pts / 117 comments",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "213 pts / 77 comments",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "traffic": "212 pts / 83 comments",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "It took me 13 years to build a successor to Excel VBA",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "122 pts / 36 comments",
-      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "score": 87,
+      "traffic": "162 pts / 80 comments",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "黄仁勋",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "215 pts / 69 comments",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Darktable 5.8.0",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "218 pts / 58 comments",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "環球晶圓",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://news.mydrivers.com/1/1174/1174749.htm",
-      "context": "英伟达揭黄仁勋复职内幕：因为别无选择 符合公司和股东最大利益"
-    },
-    {
-      "title": "Formal Methods Theater",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "110 pts / 32 comments",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "104 pts / 39 comments",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "80 pts / 18 comments",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "117 pts / 6 comments",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "台股大漲逾千點收39520點,外資加碼買超金融股及年底作帳行情的最新市場分析",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "孟耿如帶女兒搭商務艙返台引發的經濟與黃子佼案賠償討論最新進展",
+      "title": "錢 幽 蘭",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://stars.udn.com/star/story/10092/9954282",
+      "context": "首公開密會劉文正！絕美玉女爆全為伊能靜 揭開私下真面目"
     }
   ],
   "articles": [
     {
-      "topic": "Ask HN: What are your predictions for 2027?",
+      "topic": "寒流",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Ask HN: What are your predictions for 2027?」開始升溫，我們真正該看的不是熱度",
+      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: What are your predictions for 2027?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。明天天氣回溫至周四 聖誕節強烈大陸冷氣團南下 周末中部以北探10℃。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "HACKER NEWS",
-          "title": "Ask HN: What are your predictions for 2027?",
-          "url": "https://news.ycombinator.com/item?id=50977627"
+          "source": "GOOGLE TRENDS / TW",
+          "title": "寒流",
+          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%9B%9E%E6%BA%AB%E8%87%B3%E5%91%A8%E5%9B%9B-%E8%81%96%E8%AA%95%E7%AF%80%E5%BC%B7%E7%83%88%E5%A4%A7%E9%99%B8%E5%86%B7%E6%B0%A3%E5%9C%98%E5%8D%97%E4%B8%8B-%E5%91%A8%E6%9C%AB%E4%B8%AD%E9%83%A8%E4%BB%A5%E5%8C%97%E6%8E%A210%E2%84%83-102337730.html"
         }
       ]
     },
     {
-      "topic": "Unexpected goal drift during use of an internal model",
+      "topic": "Opus 5.6 and Sonnet 5.6",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Unexpected goal drift during use of an internal model」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Opus 5.6 and Sonnet 5.6」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Unexpected goal drift during use of an internal model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Opus 5.6 and Sonnet 5.6」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Unexpected goal drift during use of an internal model",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ]
     },
     {
-      "topic": "Mistral 5 Architecture Notes",
+      "topic": "There's currently no reason to use Fable 5.2 or Opus 5.5",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Mistral 5 Architecture Notes」開始升溫，我們真正該看的不是熱度",
+      "title": "當「There's currently no reason to use Fable 5.2 or Opus 5.5」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Mistral 5 Architecture Notes」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「There's currently no reason to use Fable 5.2 or Opus 5.5」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Mistral 5 Architecture Notes",
-          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
         }
       ]
     }
