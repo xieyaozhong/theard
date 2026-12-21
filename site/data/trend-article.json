@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-21T03:22:03+08:00",
+  "generated_at": "2026-12-21T08:26:57+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Block Anthropic traffic from your websites",
+      "title": "Ask HN: What are your predictions for 2027?",
       "source": "HACKER NEWS",
       "score": 94,
-      "traffic": "1179 pts / 481 comments",
-      "url": "https://github.com/LEXUGE/robotic",
+      "traffic": "345 pts / 816 comments",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "403 pts / 181 comments",
+      "url": "https://news.ycombinator.com/item?id=50975131",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "453 pts / 116 comments",
+      "traffic": "534 pts / 138 comments",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "337 pts / 159 comments",
-      "url": "https://news.ycombinator.com/item?id=50975131",
+      "traffic": "364 pts / 111 comments",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
+      "title": "Mistral 5 Architecture Notes",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "90 pts / 146 comments",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "施崇棠說明華碩主動暫停東南亞ai伺服器出貨、優先供貨歐美雲端客戶及未遭輝達斷供的最新消息",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%995%E3%80%8B%E5%93%A1%E5%B7%A5%E5%97%A8%E7%BF%BB%EF%BC%81%E6%96%BD%E5%B4%87%E6%A3%A0%E5%AE%A3%E5%B8%83%E5%A2%9E%E7%99%BC2%E5%80%8B%E6%9C%88%E7%8D%8E%E9%87%91%E3%80%81%E7%B8%BD%E9%A1%8D%E9%80%BE17%E5%84%84%E5%85%83-%E5%96%8A%E8%A9%B1%E3%80%8C%E5%85%A8%E5%8A%9B%E6%93%81%E6%8A%B1ai%E3%80%8D-155223807.html",
-      "context": "華碩尾牙5》員工嗨翻！施崇棠宣布增發2個月獎金、總額逾17億元 喊話「全力擁抱AI」"
-    },
-    {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "123 pts / 40 comments",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "兵工廠 對 曼聯",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/%E8%8B%B1%E8%B6%85-2%E6%AF%943%E8%B2%A0%E6%96%BC%E5%B7%A5%E5%BB%A0-%E6%9B%BC%E8%81%AF%E6%B7%AA%E7%82%BA%E8%8B%B1%E8%B6%85%E5%A2%8A%E7%90%83%E9%9A%8A-185705795.html",
-      "context": "英超》2比3負於工廠 曼聯淪為英超墊球隊"
-    },
-    {
-      "title": "arsenal vs man utd",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-      "context": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head"
-    },
-    {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "80 pts / 38 comments",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "traffic": "314 pts / 42 comments",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "3FS: High Performance Distributed Filesystem",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "82 pts / 20 comments",
+      "score": 87,
+      "traffic": "239 pts / 51 comments",
       "url": "https://github.com/deepseek-ai/3fs",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "英超",
+      "title": "暫停 交易",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://m.hupu.com/bbs/644804854",
-      "context": "[流言板]阿森纳后卫本赛季英超合计参与13球，排名英超第一"
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "arsenal đấu với man utd",
+      "title": "輝達",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
-      "context": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal"
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "115 pts / 36 comments",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "129 pts / 17 comments",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "59 pts / 35 comments",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "103 pts / 17 comments",
+      "url": "https://luxir.org/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Block Anthropic traffic from your websites",
+      "topic": "Ask HN: What are your predictions for 2027?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Block Anthropic traffic from your websites」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ask HN: What are your predictions for 2027?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Block Anthropic traffic from your websites」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ask HN: What are your predictions for 2027?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,51 +131,15 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic"
-        }
-      ]
-    },
-    {
-      "topic": "TypeScript's new Content Mapper API is a big deal",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「TypeScript's new Content Mapper API is a big deal」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「TypeScript's new Content Mapper API is a big deal」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers"
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627"
         }
       ]
     },
     {
       "topic": "Show HN: A web browser for going down rabbit holes",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
+      "angle": "TECH × ECONOMICS",
       "title": "當「Show HN: A web browser for going down rabbit holes」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -205,6 +169,42 @@
           "source": "HACKER NEWS",
           "title": "Show HN: A web browser for going down rabbit holes",
           "url": "https://news.ycombinator.com/item?id=50975131"
+        }
+      ]
+    },
+    {
+      "topic": "TypeScript's new Content Mapper API is a big deal",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「TypeScript's new Content Mapper API is a big deal」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「TypeScript's new Content Mapper API is a big deal」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers"
         }
       ]
     }
