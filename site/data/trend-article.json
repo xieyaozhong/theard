@@ -1,109 +1,145 @@
 {
-  "generated_at": "2026-12-22T10:42:00+08:00",
+  "generated_at": "2026-12-22T18:22:33+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
+      "title": "\"I can't give you that tokenizer\"",
       "source": "HACKER NEWS",
       "score": 96,
-      "traffic": "1004 pts / 1165 comments",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "895 pts / 305 comments",
+      "traffic": "2095 pts / 603 comments",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "OpenAI Voyager",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "HACKER NEWS",
+      "score": 96,
+      "traffic": "1184 pts / 1281 comments",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "555 pts / 398 comments",
-      "url": "https://openai.com/index/voyager/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "679 pts / 146 comments",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Pi Roam",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "715 pts / 209 comments",
-      "url": "https://pi.dev/roam",
+      "traffic": "689 pts / 289 comments",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "480 pts / 53 comments",
+      "score": 92,
+      "traffic": "750 pts / 249 comments",
       "url": "https://commontraces.org/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Google Antigravity on Android and iOS",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "387 pts / 137 comments",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "116 pts / 67 comments",
-      "url": "https://support.apple.com/en-us/150285",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "114 pts / 25 comments",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Apple Container (2025)",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "126 pts / 19 comments",
-      "url": "https://github.com/apple/container",
+      "score": 91,
+      "traffic": "613 pts / 154 comments",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Kimi K3.2 Flash",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "80 pts / 18 comments",
+      "score": 90,
+      "traffic": "611 pts / 117 comments",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "湖人 對 溜馬",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "343 pts / 165 comments",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "462 pts / 72 comments",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "450 pts / 68 comments",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "329 pts / 50 comments",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "99 pts / 77 comments",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "庫藏股",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://news.cnyes.com/news/id/6701626",
+      "context": "欣興以3000張庫藏股護盤10個交易日結案 執行以來股價下跌13%"
     }
   ],
   "articles": [
     {
-      "topic": "Opus 5.6 and Sonnet 5.6",
+      "topic": "\"I can't give you that tokenizer\"",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
+      "title": "當「\"I can't give you that tokenizer\"」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「\"I can't give you that tokenizer\"」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "\"I can't give you that tokenizer\"",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        }
+      ]
+    },
+    {
+      "topic": "Opus 5.6 and Sonnet 5.6",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "TECH × ECONOMICS",
       "title": "當「Opus 5.6 and Sonnet 5.6」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -137,51 +173,15 @@
       ]
     },
     {
-      "topic": "Opus 5.6 can't write a tokenizer",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「Opus 5.6 can't write a tokenizer」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Opus 5.6 can't write a tokenizer」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Opus 5.6 can't write a tokenizer",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-        }
-      ]
-    },
-    {
-      "topic": "OpenAI Voyager",
+      "topic": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「OpenAI Voyager」開始升溫，我們真正該看的不是熱度",
+      "title": "當「DeepSeek prices may be causing Anthropic to influence government regulations」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「OpenAI Voyager」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「DeepSeek prices may be causing Anthropic to influence government regulations」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "OpenAI Voyager",
-          "url": "https://openai.com/index/voyager/"
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
         }
       ]
     }
