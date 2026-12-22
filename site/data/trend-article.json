@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-22T05:06:47+08:00",
+  "generated_at": "2026-12-22T10:42:00+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "寒流",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 95,
-      "traffic": "50000+",
-      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%9B%9E%E6%BA%AB%E8%87%B3%E5%91%A8%E5%9B%9B-%E8%81%96%E8%AA%95%E7%AF%80%E5%BC%B7%E7%83%88%E5%A4%A7%E9%99%B8%E5%86%B7%E6%B0%A3%E5%9C%98%E5%8D%97%E4%B8%8B-%E5%91%A8%E6%9C%AB%E4%B8%AD%E9%83%A8%E4%BB%A5%E5%8C%97%E6%8E%A210%E2%84%83-102337730.html",
-      "context": "明天天氣回溫至周四 聖誕節強烈大陸冷氣團南下 周末中部以北探10℃"
-    },
-    {
       "title": "Opus 5.6 and Sonnet 5.6",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "518 pts / 457 comments",
+      "score": 96,
+      "traffic": "1004 pts / 1165 comments",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "title": "Opus 5.6 can't write a tokenizer",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "482 pts / 265 comments",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "score": 93,
+      "traffic": "895 pts / 305 comments",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "交通部中央氣象局",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10007&T=202612211700",
-      "context": "縣市預報 - 彰化縣"
+      "title": "OpenAI Voyager",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "555 pts / 398 comments",
+      "url": "https://openai.com/index/voyager/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "679 pts / 146 comments",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "context": "High-engagement technology discussion"
     },
     {
       "title": "Pi Roam",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "508 pts / 145 comments",
+      "score": 91,
+      "traffic": "715 pts / 209 comments",
       "url": "https://pi.dev/roam",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "288 pts / 117 comments",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 89,
+      "traffic": "480 pts / 53 comments",
+      "url": "https://commontraces.org/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Google Antigravity on Android and iOS",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "212 pts / 83 comments",
+      "score": 89,
+      "traffic": "387 pts / 137 comments",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "title": "macOS Golden Gate 27.3.1 Released",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "162 pts / 80 comments",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "score": 86,
+      "traffic": "116 pts / 67 comments",
+      "url": "https://support.apple.com/en-us/150285",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "215 pts / 69 comments",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Darktable 5.8.0",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "218 pts / 58 comments",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "環球晶圓",
-      "source": "GOOGLE TRENDS / TW",
       "score": 84,
-      "traffic": "1000+",
+      "traffic": "114 pts / 25 comments",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "126 pts / 19 comments",
+      "url": "https://github.com/apple/container",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "80 pts / 18 comments",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "湖人 對 溜馬",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
-    },
-    {
-      "title": "錢 幽 蘭",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://stars.udn.com/star/story/10092/9954282",
-      "context": "首公開密會劉文正！絕美玉女爆全為伊能靜 揭開私下真面目"
     }
   ],
   "articles": [
     {
-      "topic": "寒流",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。明天天氣回溫至周四 聖誕節強烈大陸冷氣團南下 周末中部以北探10℃。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "寒流",
-          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%9B%9E%E6%BA%AB%E8%87%B3%E5%91%A8%E5%9B%9B-%E8%81%96%E8%AA%95%E7%AF%80%E5%BC%B7%E7%83%88%E5%A4%A7%E9%99%B8%E5%86%B7%E6%B0%A3%E5%9C%98%E5%8D%97%E4%B8%8B-%E5%91%A8%E6%9C%AB%E4%B8%AD%E9%83%A8%E4%BB%A5%E5%8C%97%E6%8E%A210%E2%84%83-102337730.html"
-        }
-      ]
-    },
-    {
       "topic": "Opus 5.6 and Sonnet 5.6",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Opus 5.6 and Sonnet 5.6」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "topic": "Opus 5.6 can't write a tokenizer",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「There's currently no reason to use Fable 5.2 or Opus 5.5」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Opus 5.6 can't write a tokenizer」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「There's currently no reason to use Fable 5.2 or Opus 5.5」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Opus 5.6 can't write a tokenizer」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
+          "title": "Opus 5.6 can't write a tokenizer",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        }
+      ]
+    },
+    {
+      "topic": "OpenAI Voyager",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「OpenAI Voyager」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「OpenAI Voyager」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/"
         }
       ]
     }
