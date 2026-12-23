@@ -94,6 +94,18 @@ class PlanningTests(unittest.TestCase):
             self.assertIsNone(choose(s))
         self.assertIsNone(choose())
 
+    def test_light_captions_never_follow_bad_news(self):
+        for title, context in (
+            ("演唱會", "知名歌手過世 演唱會取消"), ("演唱會", "樂迷緬懷 歌手辭世一週年"),
+            ("北捷", "北捷列車故障 通勤族受困"), ("北捷", "男子持刀砍人 傷者送醫"),
+            ("高鐵", "高鐵沿線停電 旅客驚魂"), ("馬拉松", "跑者倒地 OHCA 搶救"),
+        ):
+            with self.subTest(title=title, context=context):
+                self.assertIsNone(choose(Signal("trends", title, NOW, 5000, context)))
+        for title in ("北捷跨年不收班", "總冠軍賽太刺激 NBA"):
+            with self.subTest(title=title):
+                self.assertIsNotNone(choose(Signal("trends", title, NOW, 5000)))
+
     def test_never_copy_raw_feed_into_post_or_reply(self):
         post = choose(Signal("trends", "NBA 秘密內容 https://bad.example", NOW))
         self.assertNotIn("秘密內容", str(post))
