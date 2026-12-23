@@ -9,7 +9,7 @@ from datetime import date, datetime
 from math import log10
 from zoneinfo import ZoneInfo
 
-from scripts.affiliate_scenes import CAPTION_SCENES, SCENES, Scene
+from scripts.affiliate_scenes import CAPTION_SCENES, SCENES, Scene, topic_tag
 from scripts.taiwan_signals import FEEDS, MAX_AGE, Signal
 
 TAIPEI = ZoneInfo("Asia/Taipei")
@@ -107,6 +107,7 @@ def plan(choices: list[Candidate], catalog: dict, now: datetime) -> dict | None:
             return {
                 "id": f"daily-{today}", "topic": choice.scene.name,
                 "caption": choice.caption, "caption_source": "taiwan-trend",
+                "topic_tag": topic_tag(choice.scene, choice.keyword),
                 "similarity_hash": hashlib.sha256(choice.caption.encode()).hexdigest()[:16],
                 "source": choice.evidence.source, "keyword": choice.keyword,
                 "published": choice.evidence.published.isoformat(), "hits": choice.hits,
@@ -128,6 +129,8 @@ def valid_plan(post: dict, catalog: dict, now: datetime) -> bool:
         if not (now - MAX_AGE <= stamp <= now and post["hits"] >= minimum):
             return False
         if not re.fullmatch(scene.pattern, post["keyword"], re.I):
+            return False
+        if post["topic_tag"] != topic_tag(scene, post["keyword"]):
             return False
     except (ValueError, TypeError, KeyError):
         return False

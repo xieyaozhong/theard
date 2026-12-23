@@ -31,6 +31,9 @@ class DailyGateTests(unittest.TestCase):
         self.enterContext(redirect_stdout(StringIO()))
         for mod in (check_offers, publisher_pipeline, trend_post):
             self.enterContext(patch.object(mod, "PREVIEW", root))
+        # An outdated review leaves the daily list as the only source unless a test says otherwise.
+        self.reviewed = self.enterContext(patch.object(check_offers, "load_catalog", return_value={
+            **CATALOG, "verified_on": (NOW.date() - timedelta(days=8)).isoformat()}))
         self.enterContext(patch("affiliate.daily_offers.PREVIEW", root))
         self.enterContext(patch.object(trend_post, "fetch_signals", return_value=(
             [Signal("trends", "NBA", NOW, 1000)], [])))
@@ -161,6 +164,58 @@ class DailyGateTests(unittest.TestCase):
         stale = (NOW - timedelta(days=2)).date().isoformat()
         self.assertFalse(check_offers.prepare(
             NOW, json.dumps({"date": stale, "eligible": self.ids})))
+
+    def review(self, days_ago, products=None):
+        self.reviewed.return_value = {
+            "verified_on": (NOW.date() - timedelta(days=days_ago)).isoformat(),
+            "products": CATALOG["products"] if products is None else products,
+        }
+
+    def test_failed_daily_check_uses_recent_catalog_review(self):
+        yesterday = (NOW - timedelta(days=1)).date().isoformat()
+        for raw in ("", "bad", json.dumps({"date": TODAY, "eligible": []}),
+                    json.dumps({"date": TODAY, "eligible": self.ids[:1]}),
+                    json.dumps({"date": yesterday, "eligible": [], "pending": self.ids}),
+                    json.dumps({"date": TODAY, "eligible": ["999999999999999"]})):
+            for age in (0, 7):
+                with self.subTest(raw=raw, age=age):
+                    self.review(age)
+                    self.assertTrue(check_offers.prepare(NOW, raw))
+                    trend_post.prepare(NOW, {}, preview=False)
+                    self.assertEqual(publisher_pipeline.run_pipeline()["status"], "READY_TO_PUBLISH")
+                    post, = load_json(trend_post.PREVIEW / "daily.json")
+                    self.assertTrue(all(p["stock_status"] == "unknown" for p in post["products"]))
+                    self.assertIn("庫存與規格請以商品頁為準", trend_post.build_reply(post))
+
+    def test_valid_daily_list_wins_over_catalog_review(self):
+        self.review(0)
+        self.assertTrue(self.check(self.ids))
+        self.assertEqual({p["id"] for p in check_offers.current_catalog(NOW)["products"]}, set(self.ids))
+
+    def test_old_or_future_review_stops_and_reports_an_error(self):
+        for age in (8, -1):
+            with self.subTest(age=age), redirect_stdout(StringIO()) as log:
+                self.review(age)
+                self.assertFalse(check_offers.prepare(NOW, ""))
+                self.assertTrue(log.getvalue().startswith("::error::"))
+                self.assertEqual(publisher_pipeline.run_pipeline()["status"], "BLOCKED")
+
+    def test_review_expires_between_steps_and_cannot_be_forged(self):
+        self.review(7)
+        self.assertTrue(check_offers.prepare(NOW, ""))
+        trend_post.prepare(NOW, {}, preview=False)
+        with self.assertRaises(ValueError):
+            check_offers.current_catalog(NOW + timedelta(days=1))
+        (check_offers.PREVIEW / "eligible.json").write_text(json.dumps({"catalog": TODAY}), encoding="utf-8")
+        self.assertEqual(publisher_pipeline.run_pipeline()["status"], "BLOCKED")
+
+    def test_closed_offers_stay_out_of_the_fallback(self):
+        self.review(1, [{**p, "active": p["category"] != "power"} for p in CATALOG["products"]])
+        self.assertTrue(check_offers.prepare(NOW, ""))
+        trend_post.prepare(NOW, {}, preview=False)
+        self.assertEqual(load_json(trend_post.PREVIEW / "daily.json"), [])
+        self.review(1, [p for p in CATALOG["products"] if p["category"] in {"fan", "cable", "stand"}])
+        self.assertFalse(check_offers.prepare(NOW, ""))
 
     def test_unrelated_products_do_not_replace_missing_need(self):
         self.assertTrue(self.check([p["id"] for p in CATALOG["products"] if p["category"] != "earbuds"]))

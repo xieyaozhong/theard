@@ -2,8 +2,13 @@ name: Daily affiliate Threads post
 
 on:
   schedule:
-    # 12:30 Asia/Taipei = 04:30 UTC
-    - cron: '30 4 * * *'
+    # The target is the Taipei evening (17:30-23:45), when the audience is most active.
+    # GitHub usually starts these runs 6-8 hours late and drops some, so four are queued.
+    # The planner skips runs outside the window and never posts twice on one Taipei date.
+    - cron: '30 4 * * *'   # 12:30 Taipei, normally begins around 18:00-20:00
+    - cron: '11 9 * * *'   # 17:11 Taipei
+    - cron: '23 12 * * *'  # 20:23 Taipei
+    - cron: '41 13 * * *'  # 21:41 Taipei
   workflow_dispatch:
     inputs:
       dry_run:
@@ -55,7 +60,7 @@ jobs:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
-      - name: Check today's Shopee commissions and stock status
+      - name: Choose offers from the daily list or the recent catalog review
         id: offers
         env:
           SHOPEE_DAILY_OFFERS: ${{ secrets.SHOPEE_DAILY_OFFERS }}
@@ -78,11 +83,14 @@ jobs:
         env:
           PREVIEW: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.probe_reply) }}
           PROBE: ${{ inputs.probe_reply }}
+          SCHEDULED: ${{ github.event_name == 'schedule' }}
         run: |
           if [ "$PROBE" = "true" ]; then
             python -m scripts.trend_post --history
           elif [ "$PREVIEW" = "true" ]; then
             python -m scripts.trend_post
+          elif [ "$SCHEDULED" = "true" ]; then
+            python -m scripts.trend_post --history --live --scheduled
           else
             python -m scripts.trend_post --history --live
           fi

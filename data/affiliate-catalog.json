@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-13",
+  "verified_on": "2026-12-24",
   "products": [
     {
       "id": "26335487281",
@@ -38,15 +38,6 @@
       "offer_url": "https://affiliate.shopee.tw/offer/product_offer/26454980153"
     },
     {
-      "id": "26918149411",
-      "title": "直插式行動電源",
-      "category": "power",
-      "reply_url": "https://s.shopee.tw/1W1UCsSGNw",
-      "active": true,
-      "product_url": "https://shopee.tw/product/50662979/26918149411",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/26918149411"
-    },
-    {
       "id": "26477577356",
       "title": "三模無線滑鼠",
       "category": "mouse",
@@ -65,33 +56,6 @@
       "offer_url": "https://affiliate.shopee.tw/offer/product_offer/16580748104"
     },
     {
-      "id": "26736628646",
-      "title": "桌上伸縮手機架",
-      "category": "stand",
-      "reply_url": "https://s.shopee.tw/1gKuPBRd31",
-      "active": true,
-      "product_url": "https://shopee.tw/product/112808452/26736628646",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/26736628646"
-    },
-    {
-      "id": "24553563575",
-      "title": "手機平板支架",
-      "category": "stand",
-      "reply_url": "https://s.shopee.tw/3VmYaYKeKO",
-      "active": true,
-      "product_url": "https://shopee.tw/product/1068654890/24553563575",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/24553563575"
-    },
-    {
-      "id": "50804683640",
-      "title": "迷你摺疊傘",
-      "category": "umbrella",
-      "reply_url": "https://s.shopee.tw/3LT8OFLHfN",
-      "active": true,
-      "product_url": "https://shopee.tw/product/50662979/50804683640",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/50804683640"
-    },
-    {
       "id": "42629621330",
       "title": "背包防雨罩",
       "category": "cover",
@@ -99,24 +63,6 @@
       "active": true,
       "product_url": "https://shopee.tw/product/21118175/42629621330",
       "offer_url": "https://affiliate.shopee.tw/offer/product_offer/42629621330"
-    },
-    {
-      "id": "50164364325",
-      "title": "吸水傘套",
-      "category": "sleeve",
-      "reply_url": "https://s.shopee.tw/3g5ymrK0zT",
-      "active": true,
-      "product_url": "https://shopee.tw/product/67386392/50164364325",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/50164364325"
-    },
-    {
-      "id": "49508155310",
-      "title": "防雨鞋套",
-      "category": "overshoes",
-      "reply_url": "https://s.shopee.tw/2qWrnKNBgK",
-      "active": true,
-      "product_url": "https://shopee.tw/product/62317485/49508155310",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/49508155310"
     },
     {
       "id": "23139519002",
@@ -128,78 +74,6 @@
       "offer_url": "https://affiliate.shopee.tw/offer/product_offer/23139519002"
     },
     {
-      "id": "27545455986",
-      "title": "隨身斜背小包",
-      "category": "bag",
-      "reply_url": "https://s.shopee.tw/3B9iBwLv0Q",
-      "active": true,
-      "product_url": "https://shopee.tw/product/1713516633/27545455986",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/27545455986"
-    },
-    {
-      "id": "55871380699",
-      "title": "不鏽鋼保溫杯",
-      "category": "thermos",
-      "reply_url": "https://s.shopee.tw/30qHzdMYLP",
-      "active": true,
-      "product_url": "https://shopee.tw/product/8378768/55871380699",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/55871380699"
-    },
-    {
-      "id": "46571300494",
-      "title": "針織圍巾",
-      "category": "scarf",
-      "reply_url": "https://s.shopee.tw/4qHwB0FZcm",
-      "active": true,
-      "product_url": "https://shopee.tw/product/1418214447/46571300494",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/46571300494"
-    },
-    {
-      "id": "10374520536",
-      "title": "刷毛觸控手套",
-      "category": "gloves",
-      "reply_url": "https://s.shopee.tw/4fyVyhGCxl",
-      "active": true,
-      "product_url": "https://shopee.tw/product/19272657/10374520536",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/10374520536"
-    },
-    {
-      "id": "43674995700",
-      "title": "針織毛帽",
-      "category": "hat",
-      "reply_url": "https://s.shopee.tw/5AumZcEIws",
-      "active": true,
-      "product_url": "https://shopee.tw/product/3210810/43674995700",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/43674995700"
-    },
-    {
-      "id": "26284049121",
-      "title": "透明隨身水壺",
-      "category": "bottle",
-      "reply_url": "https://s.shopee.tw/50bMNJEwHr",
-      "active": true,
-      "product_url": "https://shopee.tw/product/160810968/26284049121",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/26284049121"
-    },
-    {
-      "id": "44909919681",
-      "title": "運動毛巾",
-      "category": "towel",
-      "reply_url": "https://s.shopee.tw/4B2FNmI6yi",
-      "active": true,
-      "product_url": "https://shopee.tw/product/44176799/44909919681",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/44909919681"
-    },
-    {
-      "id": "54902156789",
-      "title": "旅行壓縮收納袋",
-      "category": "packing",
-      "reply_url": "https://s.shopee.tw/40ipBTIkJh",
-      "active": true,
-      "product_url": "https://shopee.tw/product/239006871/54902156789",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/54902156789"
-    },
-    {
       "id": "23330648703",
       "title": "吊掛式盥洗包",
       "category": "toiletry",
@@ -209,85 +83,211 @@
       "offer_url": "https://affiliate.shopee.tw/offer/product_offer/23330648703"
     },
     {
-      "id": "54171171954",
-      "title": "行李吊牌",
+      "id": "44117406698",
+      "title": "iWALK 直插式行動電源",
+      "category": "power",
+      "reply_url": "https://s.shopee.tw/A00JTekINg",
+      "active": true,
+      "product_url": "https://shopee.tw/product/620366802/44117406698",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/44117406698"
+    },
+    {
+      "id": "53956349533",
+      "title": "旋轉摺疊手機平板架",
+      "category": "stand",
+      "reply_url": "https://s.shopee.tw/70Mhu8PkWJ",
+      "active": true,
+      "product_url": "https://shopee.tw/product/126619837/53956349533",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/53956349533"
+    },
+    {
+      "id": "57950108255",
+      "title": "升降磁吸手機支架",
+      "category": "stand",
+      "reply_url": "https://s.shopee.tw/4VfMvp20g7",
+      "active": true,
+      "product_url": "https://shopee.tw/product/1283116410/57950108255",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/57950108255"
+    },
+    {
+      "id": "26753895229",
+      "title": "迷你防曬口袋傘",
+      "category": "umbrella",
+      "reply_url": "https://s.shopee.tw/6q3HhqR0nF",
+      "active": true,
+      "product_url": "https://shopee.tw/product/785372470/26753895229",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/26753895229"
+    },
+    {
+      "id": "8998085883",
+      "title": "吸水雨傘套",
+      "category": "sleeve",
+      "reply_url": "https://s.shopee.tw/3B9zKtjbRv",
+      "active": true,
+      "product_url": "https://shopee.tw/product/2478934/8998085883",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/8998085883"
+    },
+    {
+      "id": "28968150532",
+      "title": "拋棄式防雨鞋套",
+      "category": "overshoes",
+      "reply_url": "https://s.shopee.tw/5frKJV4g4F",
+      "active": true,
+      "product_url": "https://shopee.tw/product/4343976/28968150532",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/28968150532"
+    },
+    {
+      "id": "43805172416",
+      "title": "斜背手機小包",
+      "category": "bag",
+      "reply_url": "https://s.shopee.tw/2BHS9CgGf4",
+      "active": true,
+      "product_url": "https://shopee.tw/product/12063842/43805172416",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/43805172416"
+    },
+    {
+      "id": "25089102017",
+      "title": "陶瓷內膽保溫杯",
+      "category": "thermos",
+      "reply_url": "https://s.shopee.tw/6AnauP3rib",
+      "active": true,
+      "product_url": "https://shopee.tw/product/2867750/25089102017",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/25089102017"
+    },
+    {
+      "id": "23611198946",
+      "title": "加大款保暖圍巾",
+      "category": "scarf",
+      "reply_url": "https://s.shopee.tw/1BOux4m3Iv",
+      "active": true,
+      "product_url": "https://shopee.tw/product/193200439/23611198946",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/23611198946"
+    },
+    {
+      "id": "19286764557",
+      "title": "保暖觸控手套",
+      "category": "gloves",
+      "reply_url": "https://s.shopee.tw/40j6KKvi1R",
+      "active": true,
+      "product_url": "https://shopee.tw/product/1238436/19286764557",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/19286764557"
+    },
+    {
+      "id": "28373887437",
+      "title": "針織保暖堆堆帽",
+      "category": "hat",
+      "reply_url": "https://s.shopee.tw/1qebkLUthK",
+      "active": true,
+      "product_url": "https://shopee.tw/product/2439823/28373887437",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/28373887437"
+    },
+    {
+      "id": "28180492369",
+      "title": "隨身運動水壺",
+      "category": "bottle",
+      "reply_url": "https://s.shopee.tw/40j6Kf5EG3",
+      "active": true,
+      "product_url": "https://shopee.tw/product/2373173/28180492369",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/28180492369"
+    },
+    {
+      "id": "5768439648",
+      "title": "長版純棉運動毛巾",
+      "category": "towel",
+      "reply_url": "https://s.shopee.tw/3LTPXDjFeM",
+      "active": true,
+      "product_url": "https://shopee.tw/product/62850908/5768439648",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/5768439648"
+    },
+    {
+      "id": "25981384234",
+      "title": "旅行壓縮收納包",
+      "category": "packing",
+      "reply_url": "https://s.shopee.tw/6AnauWwZqj",
+      "active": true,
+      "product_url": "https://shopee.tw/product/561810776/25981384234",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/25981384234"
+    },
+    {
+      "id": "22956085823",
+      "title": "皮革行李吊牌",
       "category": "tag",
-      "reply_url": "https://s.shopee.tw/4LLfa5HTdn",
+      "reply_url": "https://s.shopee.tw/3B9zKwITPq",
       "active": true,
-      "product_url": "https://shopee.tw/product/384124845/54171171954",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/54171171954"
+      "product_url": "https://shopee.tw/product/17498189/22956085823",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/22956085823"
     },
     {
-      "id": "25320337338",
-      "title": "旅行分裝瓶",
+      "id": "27042704907",
+      "title": "旅行分裝盒",
       "category": "bottles",
-      "reply_url": "https://s.shopee.tw/6AnJlSAUvA",
+      "reply_url": "https://s.shopee.tw/70MhuAQ2e9",
       "active": true,
-      "product_url": "https://shopee.tw/product/40269829/25320337338",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/25320337338"
+      "product_url": "https://shopee.tw/product/3504691/27042704907",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/27042704907"
     },
     {
-      "id": "21558375866",
-      "title": "充電線收納包",
+      "id": "22841339817",
+      "title": "3C 配件收納包",
       "category": "pouch",
-      "reply_url": "https://s.shopee.tw/60TtZ9B8G9",
+      "reply_url": "https://s.shopee.tw/1gLBYMFkkz",
       "active": true,
-      "product_url": "https://shopee.tw/product/3034787/21558375866",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/21558375866"
+      "product_url": "https://shopee.tw/product/9550504/22841339817",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/22841339817"
     },
     {
-      "id": "55669693969",
-      "title": "螢幕清潔布",
+      "id": "22712509118",
+      "title": "手機螢幕清潔器",
       "category": "cloth",
-      "reply_url": "https://s.shopee.tw/6VQAA49EFG",
+      "reply_url": "https://s.shopee.tw/BWNlUoHEi",
       "active": true,
-      "product_url": "https://shopee.tw/product/12869483/55669693969",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/55669693969"
+      "product_url": "https://shopee.tw/product/41921299/22712509118",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/22712509118"
     },
     {
-      "id": "57714342092",
-      "title": "跑步腰包",
+      "id": "40360754950",
+      "title": "迪卡儂跑步腰包",
       "category": "belt",
-      "reply_url": "https://s.shopee.tw/6L6jxl9raF",
+      "reply_url": "https://s.shopee.tw/8poM5KtJki",
       "active": true,
-      "product_url": "https://shopee.tw/product/374829868/57714342092",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/57714342092"
+      "product_url": "https://shopee.tw/product/453283526/40360754950",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/40360754950"
     },
     {
-      "id": "47559923768",
-      "title": "短筒運動襪",
+      "id": "20392017781",
+      "title": "運動短襪",
       "category": "socks",
-      "reply_url": "https://s.shopee.tw/5VXcyED2H6",
+      "reply_url": "https://s.shopee.tw/1qebkToUOl",
       "active": true,
-      "product_url": "https://shopee.tw/product/44176799/47559923768",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/47559923768"
+      "product_url": "https://shopee.tw/product/976996932/20392017781",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/20392017781"
     },
     {
-      "id": "55969474915",
-      "title": "桌面理線夾",
+      "id": "42504804340",
+      "title": "桌面磁吸理線器",
       "category": "clip",
-      "reply_url": "https://s.shopee.tw/5LEClvDfc5",
+      "reply_url": "https://s.shopee.tw/BWNlH6Rct",
       "active": true,
-      "product_url": "https://shopee.tw/product/5835774/55969474915",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/55969474915"
+      "product_url": "https://shopee.tw/product/8776550/42504804340",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/42504804340"
     },
     {
-      "id": "53212042952",
-      "title": "折疊筆電支架",
+      "id": "22665135803",
+      "title": "鋁合金筆電支架",
       "category": "laptop",
-      "reply_url": "https://s.shopee.tw/5qATMqBlbC",
+      "reply_url": "https://s.shopee.tw/1W1lLxj4XF",
       "active": true,
-      "product_url": "https://shopee.tw/product/37483796/53212042952",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/53212042952"
+      "product_url": "https://shopee.tw/product/1427064088/22665135803",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/22665135803"
     },
     {
-      "id": "46419145345",
-      "title": "桌面滑鼠墊",
+      "id": "48017766387",
+      "title": "皮革桌墊滑鼠墊",
       "category": "mat",
-      "reply_url": "https://s.shopee.tw/5fr3AXCOwB",
+      "reply_url": "https://s.shopee.tw/6L716quN0e",
       "active": true,
-      "product_url": "https://shopee.tw/product/165618237/46419145345",
-      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/46419145345"
+      "product_url": "https://shopee.tw/product/417995719/48017766387",
+      "offer_url": "https://affiliate.shopee.tw/offer/product_offer/48017766387"
     }
   ]
 }

@@ -48,15 +48,19 @@ def _validate(pid: str, stock: str | int, rate: str | None) -> None:
         raise ValueError("Expected a social media commission percentage or null.")
 
 
-def _save(path: Path, data: dict) -> None:
+def _save_text(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
         scratch = Path(tmp.name)
     try:
-        scratch.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+        scratch.write_text(text, encoding="utf-8", newline="\n")
         scratch.replace(path)
     finally:
         scratch.unlink(missing_ok=True)
+
+
+def _save(path: Path, data: dict) -> None:
+    _save_text(path, json.dumps(data, indent=2) + "\n")
 
 
 def _previously_out(day: str, candidates: set[str]) -> set[str]:
@@ -162,6 +166,9 @@ def process(batch: dict, now: datetime, *, sync: bool = False,
             if previous_time == stamp and previous != item:
                 raise ValueError("Conflicting observations for the same timestamp.")
         observations[pid] = item
+    if sync and not observations:
+        # An unreadable page is not a sold-out catalog. Keep the last uploaded list.
+        raise ValueError("No product was read today. Nothing to sync.")
 
     eligible = {}
     pending = {}

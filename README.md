@@ -157,51 +157,64 @@ Performance automation and publishing authorization remain separate. A product r
 
 ### Daily Threads publishing
 
-The GitHub Actions workflow `daily-affiliate-post.yml` targets 12:30 Asia/Taipei.
-GitHub may start cron runs many hours late; the planner skips when a daily
-post already exists that Taipei day, keeping it to one post per day. Each
-run uses the actual Taipei date. It ranks
-Taiwan Google Trends and Google News items from the last 24 hours, then matches
-a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
-The reply explains each choice and discloses commission. The job summary records
-the evidence, catalog date, caption and reply. No news or seller copy is posted.
+The GitHub Actions workflow `daily-affiliate-post.yml` publishes at most one post per
+Taipei date, between 17:30 and 23:45 Asia/Taipei. Account insights show the audience is
+most active 20:00–23:00. GitHub often starts cron runs 6–8 hours late or drops them, so
+four runs are queued each day. The planner skips a run that starts outside the window or
+finds that a daily post already exists that Taipei day. Manual runs ignore the window.
+
+Each run ranks Taiwan Google Trends and Google News items from the last 24 hours, then
+matches a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
+The main post carries one Threads topic (`tag` in `scripts/affiliate_scenes.py`), chosen
+from communities and topics that exist on Threads. If Threads refuses the topic, the post
+goes out without it. The reply explains each choice and discloses commission. The job
+summary records the evidence, catalog date, topic, caption and reply. No news or seller
+copy is posted.
 
 One direct search trend or at least two relevant headlines qualify. The planner
 weighs freshness, search volume, corroboration and recent use. It skips a day if
-there is no eligible fit or the account already posted a daily caption. If all
-feeds fail, it reports an error. It never fills a missing slot with an unrelated
-link. Live runs and probes use the latest 100 account posts to avoid repeating
-a caption within 14 days and to favor less recently featured categories.
+there is no eligible fit. It never fills a missing slot with an unrelated link. Live
+runs and probes use the latest 100 account posts to avoid repeating a caption within
+14 days and to favor less recently featured categories.
 
-The reviewed links come from the Taiwan [Shopee product offers](https://affiliate.shopee.tw/offer/product_offer)
-export tagged `THEARDThreads`. A separate daily Codex task on the local computer
-uses signed-in Chrome before the scheduled run. For each reviewed ID, it checks
-the offer page's 社群媒體 row (including shared percentage cells that span that row)
-and the matching marketplace page's 商品數量 or explicit sold-out status. Sales counts,
-seller copy and promotion eligibility cannot establish stock. No purchase is needed.
+A run turns red, so GitHub notifies the owner, when all feeds fail, when no usable offer
+list exists, or when three days have passed without a daily post.
 
-Feed a UTF-8 JSON batch on stdin to
-`python -m affiliate.daily_offers --sync --allow-unverified-stock`.
-The expected shape is `{"checked_at":"YYYY-MM-DDTHH:MM:SS+08:00","items":[["ID","in","2.5%"]]}`.
-Stock accepts "in", "out", "unknown" or a nonnegative integer. Unknown rates are null.
-The tool merges newer observations on the same Taipei date. Rates and inventory are
-kept in ignored `preview/shopee-YYYY-MM-DD.json` and `preview/shopee-latest.csv`.
-Only the date and two ordered ID lists go to the `SHOPEE_DAILY_OFFERS` Actions
-secret via GitHub CLI. Within each category the workflow first picks from
-`eligible` (confirmed in stock with positive commission, today or yesterday
-for delayed cron runs). The optional `pending` list covers unknown stock only
-when a positive social commission was checked on the current Taipei day.
-Omit `--allow-unverified-stock` to disable this fallback. Each group is sorted
-by commission. A known stockout or delisting blocks an item until a confirmed
-restock. Missing and zero commissions never qualify. The reply discloses
-commission and directs readers to check the product page for pending stock.
-The workflow skips publication if four relevant items cannot be matched.
+#### Offers: catalog review and optional daily list
 
-After reviewing changes, disable unavailable
-items (`active: false`) and run `python affiliate/refresh_catalog.py PATH_TO_CSV`
-with a complete new export of active products. Commit only the updated
-`data/affiliate-catalog.json`. Keep raw exports outside the repository.
-Edit `scripts/affiliate_scenes.py` to extend topic patterns, hooks or needs.
+`data/affiliate-catalog.json` holds the reviewed products. Each link comes from 商品推廣 in
+the Taiwan [Shopee affiliate portal](https://affiliate.shopee.tw/offer/product_offer) with
+Sub_id1 `THEARDThreads` and Sub_id2 set to the category, so the click report shows which
+category works. Choose products with a bonus commission (分潤加碼), a rating of at least 4.8
+and a solid sales count.
+
+Review the whole catalog at least once a week. For every active product open `offer_url`,
+read the 社群媒體 row (a shared percentage cell that spans the row counts too) and feed one
+UTF-8 JSON batch on stdin to `python -m affiliate.verify_catalog`:
+
+`{"checked_at":"YYYY-MM-DDTHH:MM:SS+08:00","items":[["ID","unknown","18%"],["ID","unknown",null]]}`
+
+Stock accepts "in", "out", "unknown" or a nonnegative integer. Use null when the page shows
+no rate. The tool refuses an incomplete review or one where most offers look closed, which
+usually means the portal is signed out. Otherwise it disables closed offers, moves
+`verified_on` and lists the categories that need a replacement. Rates are never stored.
+Commit only the updated catalog.
+
+The workflow uses the reviewed catalog for seven days after `verified_on`. Stock counts as
+unverified, so the reply directs readers to the product page. Social commissions did not
+change between 2026-12-13 and 2026-12-24, while two of 32 offers closed.
+
+A same-day list still takes priority when present. `python -m affiliate.daily_offers --sync
+--allow-unverified-stock` reads the same batch format, may cover part of the catalog, and
+stores only a date and two ordered ID lists in the `SHOPEE_DAILY_OFFERS` Actions secret via
+GitHub CLI. `eligible` (in stock, positive commission) is valid today and tomorrow, `pending`
+(unknown stock) only today. A day on which nothing could be read is not uploaded. If the
+list is missing, stale or cannot fill four needs, the workflow uses the reviewed catalog.
+Rates and inventory stay in the ignored `preview/` folder.
+
+To refresh all links from a complete export, run
+`python affiliate/refresh_catalog.py PATH_TO_CSV`. Keep raw exports outside the repository.
+Edit `scripts/affiliate_scenes.py` to extend topic patterns, hooks, needs or topics.
 
 Set `THREADS_EXPECTED_USERNAME` to the intended account and store the tester token
 in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires

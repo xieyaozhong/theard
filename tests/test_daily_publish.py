@@ -135,6 +135,36 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertEqual(writes[3][1]["creation_id"], ["600"])
         self.assertIn("分潤", writes[2][1]["text"][0])
 
+    def test_topic_tag_is_sent_with_the_main_post_only(self):
+        self.preview["topic_tag"] = "旅遊"
+        self.send.side_effect = [
+            {"id": "500"}, {"status": "FINISHED"}, {"id": "501"},
+            {"id": "600"}, {"status": "FINISHED"}, {"id": "601"},
+            ThreadsPublishError("timeout"), ThreadsPublishError("timeout"),
+        ]
+        self.invoke(*self.real_args)
+        self.assertEqual([w[1].get("topic_tag") for w in self.writes()], [["旅遊"], None, None, None])
+
+    def test_refused_tag_falls_back_once_but_other_errors_do_not_retry(self):
+        self.send.side_effect = [ThreadsPublishError("HTTP 400 code=100"),
+                                 {"id": "500"}, {"status": "FINISHED"}, {"id": "501"}]
+        self.assertEqual(threads_publisher.publish_text("測試", topic_tag="旅遊"), {"id": "501"})
+        self.assertEqual([w[0] for w in self.writes()], ["threads", "threads", "threads_publish"])
+        self.assertNotIn("topic_tag", self.writes()[1][1])
+        for tag, error in (("旅遊", "HTTP 500"), ("旅遊", "Network failure"), (None, "HTTP 400")):
+            with self.subTest(tag=tag, error=error):
+                self.send.reset_mock()
+                self.send.side_effect = [ThreadsPublishError(error)]
+                with self.assertRaises(ThreadsPublishError):
+                    threads_publisher.publish_text("測試", topic_tag=tag)
+                self.assertEqual(self.send.call_count, 1)
+
+    def test_malformed_tag_never_leaves_the_machine(self):
+        for tag in ("", "a.b", "a&b", "#旅遊", "長" * 51, "a\nb"):
+            with self.subTest(tag=tag), self.assertRaises(ThreadsPublishError):
+                threads_publisher.create_text_container("測試", topic_tag=tag)
+        self.send.assert_not_called()
+
     def test_summary_only_accepts_public_threads_links_and_handles_failed_lookup(self):
         link = "https://www.threads.com/@tester/post/Ab-1_2"
         with patch.object(publisher_run, "get_json", side_effect=[

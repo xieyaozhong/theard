@@ -12,7 +12,7 @@ from unittest.mock import patch
 from core.io import DATA, load_json
 from scripts import publisher_pipeline, trend_post
 from scripts.affiliate_preflight import already_posted, daily_history
-from scripts.affiliate_scenes import CAPTION_SCENES, SCENES
+from scripts.affiliate_scenes import CAPTION_SCENES, KEYWORD_TAGS, SCENES, topic_tag
 from scripts.daily_production import LINK_POOL_CAPTIONS
 from scripts.publisher_pipeline import validate_content
 from scripts.publisher_run import build_reply
@@ -130,6 +130,17 @@ class PlanningTests(unittest.TestCase):
             self.assertTrue(already_posted(rows, TODAY))
             self.assertEqual(daily_history(rows), {text: TODAY.isoformat()})
 
+    def test_topic_tags_follow_threads_rules_and_the_matched_word(self):
+        for tag in [s.tag for s in SCENES] + [tag for _, tag in KEYWORD_TAGS]:
+            self.assertRegex(tag, r"^[^.&#]{1,50}$")
+        self.assertEqual(choose(NBA)["topic_tag"], "NBA Threads")
+        scenes = {s.name: s for s in SCENES}
+        for name, keyword, tag in (("外出用手機看球", "中職", "棒球"), ("外出用手機看球", "英超", "日常"),
+                                   ("晚上逛燈會拍照", "耶誕城", "聖誕節"), ("晚上逛燈會拍照", "燈會", "旅遊"),
+                                   ("換手機整理舊配件", "iphone", "Apple"), ("搭捷運換車", "捷運", "日常")):
+            self.assertEqual(topic_tag(scenes[name], keyword), tag)
+        self.assertFalse(valid_plan({**choose(NBA), "topic_tag": "其他"}, CATALOG, NOW))
+
     def test_substitution_stale_and_previous_day_rejected(self):
         post = choose(NBA)
         self.assertFalse(valid_plan(post, CATALOG, NOW + timedelta(hours=16)))
@@ -166,6 +177,31 @@ class WorkflowTests(unittest.TestCase):
         post, = json.loads((self.root / "daily.json").read_text(encoding="utf-8"))
         self.assertTrue(valid_plan(post, CATALOG, NOW))
         self.assertIn(post["caption"], self.summary.read_text(encoding="utf-8"))
+
+    def test_scheduled_runs_post_only_in_the_evening(self):
+        for clock, expected in (("17:29", False), ("17:30", True), ("20:23", True),
+                                ("23:45", True), ("23:46", False), ("03:10", False)):
+            with self.subTest(clock=clock):
+                self.out.unlink(missing_ok=True)
+                hour, minute = map(int, clock.split(":"))
+                now = NOW.replace(hour=hour, minute=minute)
+                self.fetch.return_value = ([Signal("trends", "NBA", now, 1000)], [])
+                trend_post.prepare(now, {}, preview=False, scheduled=True)
+                self.assertIn(f"ready={str(expected).lower()}", self.out.read_text())
+        # A reviewed manual run may still publish at any hour.
+        self.out.unlink()
+        self.fetch.return_value = ([NBA], [])
+        trend_post.prepare(NOW, {}, preview=False)
+        self.assertIn("ready=true", self.out.read_text())
+
+    def test_several_quiet_days_fail_visibly(self):
+        self.fetch.return_value = ([Signal("trends", "無關話題", NOW)], [])
+        caption = LINK_POOL_CAPTIONS[0]
+        trend_post.prepare(NOW, {caption: "2026-12-11"}, preview=False)
+        with self.assertRaises(SystemExit):
+            trend_post.prepare(NOW, {caption: "2026-12-10"}, preview=False)
+        trend_post.prepare(NOW, {caption: "2026-12-10"}, preview=True)
+        self.assertNotIn("ready=true", self.out.read_text())
 
     def test_network_failure_vs_no_match(self):
         self.fetch.return_value = ([Signal("trends", "無關話題", NOW)], [])

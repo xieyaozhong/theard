@@ -61,7 +61,7 @@ def _post(endpoint: str, fields: dict) -> dict:
     return result
 
 
-def create_text_container(text: str, *, reply_to: str | None = None) -> str:
+def create_text_container(text: str, *, reply_to: str | None = None, topic_tag: str | None = None) -> str:
     if not text.strip() or len(text) > 500:
         raise ThreadsPublishError("Expected 1–500 characters.")
     fields = {"media_type": "TEXT", "text": text, "auto_publish_text": "false"}
@@ -69,6 +69,10 @@ def create_text_container(text: str, *, reply_to: str | None = None) -> str:
         if not re.fullmatch(r"[0-9]+", reply_to):
             raise ThreadsPublishError("Invalid reply target.")
         fields["reply_to_id"] = reply_to
+    if topic_tag is not None:
+        if not re.fullmatch(r"[^.&#\r\n\t]{1,50}", topic_tag):
+            raise ThreadsPublishError("Invalid topic tag.")
+        fields["topic_tag"] = topic_tag
     cid = str(_post("threads", fields)["id"])
     # No write retries. A timeout may mean the server already accepted the request.
     for attempt in range(5):
@@ -82,6 +86,13 @@ def create_text_container(text: str, *, reply_to: str | None = None) -> str:
     raise ThreadsPublishError("Threads processing timed out.")
 
 
-def publish_text(text: str, *, reply_to: str | None = None) -> dict:
-    cid = create_text_container(text, reply_to=reply_to)
+def publish_text(text: str, *, reply_to: str | None = None, topic_tag: str | None = None) -> dict:
+    try:
+        cid = create_text_container(text, reply_to=reply_to, topic_tag=topic_tag)
+    except ThreadsPublishError as exc:
+        # A refused container is never public, so a tag problem must not cost the day's post.
+        if topic_tag is None or not str(exc).startswith("HTTP 400"):
+            raise
+        print("::warning::Threads refused the topic tag. Continuing without it.")
+        cid = create_text_container(text, reply_to=reply_to)
     return _post("threads_publish", {"creation_id": cid})

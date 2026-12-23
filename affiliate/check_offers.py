@@ -1,14 +1,21 @@
-"""Apply the private, Taipei-day availability list to reviewed offers only."""
+"""Choose sellable offers: the private daily list first, then the recently reviewed catalog."""
 from __future__ import annotations
 
 import json
 import os
 import re
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from affiliate.daily_offers import TAIPEI, _unique_keys
 from core.io import DATA, PREVIEW, load_json, save_json
+
+# Social commissions did not move once between 2026-12-13 and 2026-12-24; two offers of 32 closed.
+MAX_REVIEW_AGE = timedelta(days=7)
+
+
+def load_catalog() -> dict:
+    return load_json(DATA / "affiliate-catalog.json")
 
 
 def filter_catalog(catalog: dict, payload: dict, now: datetime) -> dict:
@@ -34,35 +41,68 @@ def filter_catalog(catalog: dict, payload: dict, now: datetime) -> dict:
     return {**catalog, "products": selected, "checked_on": payload["date"]}
 
 
+def reviewed_catalog(catalog: dict, now: datetime) -> dict:
+    """Use every active offer while the last complete review is recent. Stock stays unverified."""
+    age = now.astimezone(TAIPEI).date() - date.fromisoformat(catalog["verified_on"])
+    if not timedelta(0) <= age <= MAX_REVIEW_AGE:
+        raise ValueError("The catalog review is outdated or dated in the future.")
+    return {**catalog, "products": [dict(p, stock_status="unknown")
+                                    for p in catalog["products"] if p["active"] is True]}
+
+
 def current_catalog(now: datetime) -> dict:
-    catalog = load_json(DATA / "affiliate-catalog.json")
+    catalog = load_catalog()
     if os.getenv("THEARD_REQUIRE_DAILY_OFFERS") == "1":
-        return filter_catalog(catalog, load_json(PREVIEW / "eligible.json"), now)
+        payload = load_json(PREVIEW / "eligible.json")
+        if payload == {"catalog": catalog["verified_on"]}:
+            return reviewed_catalog(catalog, now)
+        return filter_catalog(catalog, payload, now)
     return catalog
+
+
+def _fills_a_scene(catalog: dict) -> bool:
+    return len({p["category"] for p in catalog["products"]}) >= 4
 
 
 def prepare(now: datetime, raw: str) -> bool:
     path = PREVIEW / "eligible.json"
     save_json(path, {})
+    reviewed = load_catalog()
+    choice = None
     try:
         payload = json.loads(raw, object_pairs_hook=_unique_keys)
-        catalog = filter_catalog(load_json(DATA / "affiliate-catalog.json"), payload, now)
+        catalog = filter_catalog(reviewed, payload, now)
     except (ValueError, KeyError, TypeError):
-        message = "未取得台北當日或前一日有效的蝦皮核對結果，暫停這次選品及發文。"
-        ready = False
+        message = "沒有台北當日或前一日的每日核對清單。"
     else:
         confirmed = len(payload["eligible"])
         pending = len(catalog["products"]) - confirmed
-        ready = len({p["category"] for p in catalog["products"]}) >= 4
         message = (f"蝦皮 {catalog['checked_on']} 已確認正分潤且有貨 {confirmed} 件，"
                    f"當日已確認正分潤、庫存待查的候補商品 {pending} 件。")
         if payload.get("pending") and not pending:
             message += "前一日庫存待查的商品已排除。"
-        if ready:
-            save_json(path, payload)
+        if _fills_a_scene(catalog):
+            choice = payload
         else:
-            message += "未滿四種可搭配的品項，略過本次發文。"
-    print(("" if ready else "::warning::") + message)
+            message += "每日清單未滿四種可搭配的品項。"
+    if choice is None:
+        # A failed daily check used to look like "nothing to sell" and silently stopped the posts.
+        verified = reviewed["verified_on"]
+        try:
+            catalog = reviewed_catalog(reviewed, now)
+        except ValueError:
+            message += f"商品總表上次核對日是 {verified}，超過 7 天，已停止發文。請重新核對分潤。"
+        else:
+            if _fills_a_scene(catalog):
+                choice = {"catalog": verified}
+                message += (f"改用 {verified} 核對過的商品總表共 {len(catalog['products'])} 件，"
+                            "留言會提醒讀者以商品頁為準。")
+            else:
+                message += "商品總表也未滿四種可搭配的品項，已停止發文。"
+    ready = choice is not None
+    if ready:
+        save_json(path, choice)
+    print(("" if ready else "::error::") + message)
     if summary := os.getenv("GITHUB_STEP_SUMMARY"):
         with Path(summary).open("a", encoding="utf-8") as fh:
             fh.write(message + "\n\n")
@@ -73,4 +113,5 @@ def prepare(now: datetime, raw: str) -> bool:
 
 
 if __name__ == "__main__":
-    prepare(datetime.now(TAIPEI), os.environ.get("SHOPEE_DAILY_OFFERS", ""))
+    # A red run makes GitHub notify the owner. A green "skipped" run went unnoticed for days.
+    raise SystemExit(0 if prepare(datetime.now(TAIPEI), os.environ.get("SHOPEE_DAILY_OFFERS", "")) else 1)

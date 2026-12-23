@@ -79,7 +79,7 @@ def published_link(label: str, media_id: str) -> str:
 
 
 def send_pair(post: dict) -> dict:
-    main_result = publish_text(post["caption"])
+    main_result = publish_text(post["caption"], topic_tag=post.get("topic_tag"))
     parent_id = str(main_result["id"])
     print(f"Published parent {parent_id}. Do not repeat this post.", flush=True)
     try:
