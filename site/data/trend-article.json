@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-23T18:14:46+08:00",
+  "generated_at": "2026-12-24T03:03:13+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Starship Caught",
-      "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1507 pts / 785 comments",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "840 pts / 95 comments",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Verified ZDR",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "481 pts / 212 comments",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "140 pts / 98 comments",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "受美國晶片出口管制法案衝擊,台股大跌1396點以及外資逆勢買超金融股的最新情況為何?",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%A1%80%E5%B4%A91396%E9%BB%9E-%E5%85%87%E6%89%8B%E7%AB%9F%E4%B8%8D%E6%98%AF%E5%A4%96%E8%B3%87-%E8%91%89%E8%82%B2%E7%A2%A9%E6%8F%AD-%E8%87%AA%E5%B7%B1%E4%BA%BA-%E7%8B%82%E5%80%92%E8%B2%A8-083300367.html",
-      "context": "台股血崩1396點！兇手竟不是外資 葉育碩揭「自己人」狂倒貨"
-    },
-    {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "196 pts / 16 comments",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "台湾 大专 院 校 退场",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://www.storm.mg/lifestyle/11193502",
-      "context": "台灣3所知名大學宣告停辦！併入國立學校，創校61年撐不住退場、11 億校產全捐政府"
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "137 pts / 24 comments",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Baldur's Gate II",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "80 pts / 35 comments",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Tell HN: Claude Is Stopping My Everything",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "95 pts / 21 comments",
+      "score": 95,
+      "traffic": "1513 pts / 656 comments",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "46 pts / 25 comments",
-      "url": "https://news.ycombinator.com/item?id=51020354",
+      "score": 90,
+      "traffic": "530 pts / 157 comments",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Using GitHub from IPv6-only hosts",
+      "title": "Undocumented Hacker News Features",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "419 pts / 130 comments",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "401 pts / 132 comments",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Shellvetica",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "359 pts / 72 comments",
+      "url": "https://eieio.games/shellvetica/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Anthropic doesn't need you forever",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "155 pts / 172 comments",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "242 pts / 61 comments",
+      "url": "https://github.com/erfanzar/inferrex",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "155 pts / 69 comments",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "請告訴我台股暴跌1396點、台積電重挫以及12檔千金股跌停的最新原因與市場分析。",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "source": "HACKER NEWS",
       "score": 82,
-      "traffic": "55 pts / 20 comments",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "traffic": "63 pts / 23 comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Starship Caught",
+      "topic": "Tell HN: Claude Is Stopping My Everything",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Starship Caught」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: Claude Is Stopping My Everything」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Starship Caught」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: Claude Is Stopping My Everything」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Starship Caught",
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "url": "https://news.ycombinator.com/item?id=51019938"
         }
       ]
     },
     {
-      "topic": "Tell HN: Upvote interesting stories on /newest",
+      "topic": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Tell HN: Upvote interesting stories on /newest」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: Upvote interesting stories on /newest」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Tell HN: Upvote interesting stories on /newest",
-          "url": "https://news.ycombinator.com/item?id=51008888"
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
         }
       ]
     },
     {
-      "topic": "Verified ZDR",
+      "topic": "Undocumented Hacker News Features",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Verified ZDR」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Undocumented Hacker News Features」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Verified ZDR」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Undocumented Hacker News Features」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Verified ZDR",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+          "title": "Undocumented Hacker News Features",
+          "url": "https://github.com/minimaxir/hacker-news-undocumented"
         }
       ]
     }
