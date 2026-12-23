@@ -158,9 +158,8 @@ Performance automation and publishing authorization remain separate. A product r
 ### Daily Threads publishing
 
 The GitHub Actions workflow `daily-affiliate-post.yml` publishes at most one post per
-Taipei date, between 17:30 and 23:45 Asia/Taipei. Account insights show the audience is
-most active 20:00–23:00. GitHub often starts cron runs 6–8 hours late or drops them, so
-four runs are queued each day. The planner skips a run that starts outside the window or
+Taipei date, between 17:30 and 23:45 Asia/Taipei. GitHub often starts cron runs 6–8 hours
+late or drops them, so four runs are queued each day. The planner skips a run that starts outside the window or
 finds that a daily post already exists that Taipei day. Manual runs ignore the window.
 
 Each run ranks Taiwan Google Trends and Google News items from the last 24 hours, then

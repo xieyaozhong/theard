@@ -13,8 +13,8 @@ from scripts.publisher_run import build_reply
 from scripts.taiwan_signals import FEEDS, fetch_signals
 from scripts.trend_planner import TAIPEI, plan, ranked_scenes, valid_plan
 
-# Account insights show the audience is most active 20:00-23:00. GitHub starts cron runs hours late,
-# so several are queued a day and only those that begin inside this window may post.
+# Daily posts target the evening. GitHub starts cron runs hours late, so several are queued
+# a day and only those that begin inside this window may post.
 POSTING_HOURS = (time(17, 30), time(23, 45))
 QUIET_DAYS_ALERT = 3
 

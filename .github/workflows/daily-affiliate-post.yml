@@ -2,7 +2,7 @@ name: Daily affiliate Threads post
 
 on:
   schedule:
-    # The target is the Taipei evening (17:30-23:45), when the audience is most active.
+    # The target is the Taipei evening (17:30-23:45).
     # GitHub usually starts these runs 6-8 hours late and drops some, so four are queued.
     # The planner skips runs outside the window and never posts twice on one Taipei date.
     - cron: '30 4 * * *'   # 12:30 Taipei, normally begins around 18:00-20:00
