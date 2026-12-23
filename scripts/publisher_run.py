@@ -57,8 +57,9 @@ def guard_daily(post: dict, *, probe: bool) -> None:
     if probe:
         if not posts:
             raise ThreadsPublishError("No existing post available to test a reply.")
+        create_text_container(post["caption"], topic_tag=post.get("topic_tag"))
         create_text_container(reply, reply_to=str(posts[0]["id"]))
-        print("Reply container FINISHED. No publishing endpoint called.")
+        print("Main and reply containers FINISHED. No publishing endpoint called.")
         print(f"Existing daily post detected today: {duplicate}")
         return
     if duplicate:

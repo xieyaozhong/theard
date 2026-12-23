@@ -223,8 +223,9 @@ in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires
 * Run with `dry_run=true` for a preview using live feeds without contacting Threads.
   Locally, run `python -m scripts.trend_post` from the project root.
   Additionally enable `probe_reply` in the workflow
-  to verify the account, expiry, scopes and an unpublished reply container on a
-  recent post. Probe mode never calls the publication endpoint.
+  to verify the account, expiry, scopes, the topic tag on an unpublished main
+  container and an unpublished reply container on a recent post. Probe mode never
+  calls the publication endpoint.
 * Set the Actions variable `THREADS_AUTO_PUBLISH=true` to enable scheduled runs.
   Set it to `false` to pause. Renew the token before the expiry shown in the logs.
 * Use `threads-connect.yml` with `action=check-daily` for a read-only check of

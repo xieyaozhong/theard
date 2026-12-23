@@ -110,12 +110,16 @@ class DailyWorkflowTests(unittest.TestCase):
         self.send.assert_not_called()
 
     def test_probe_never_publishes(self):
-        self.send.side_effect = [{"id": "750"}, {"status": "FINISHED"}]
+        self.preview["topic_tag"] = "旅遊"
+        self.send.side_effect = [{"id": "749"}, {"status": "FINISHED"}, {"id": "750"}, {"status": "FINISHED"}]
         self.invoke("--probe-reply")
-        [(endpoint, fields)] = self.writes()
-        self.assertEqual(endpoint, "threads")
-        self.assertEqual(fields["reply_to_id"], ["456"])
-        self.assertEqual(fields["auto_publish_text"], ["false"])
+        (_, main), (_, reply) = self.writes()
+        self.assertEqual([endpoint for endpoint, _ in self.writes()], ["threads", "threads"])
+        self.assertEqual(main["topic_tag"], ["旅遊"])
+        self.assertNotIn("reply_to_id", main)
+        self.assertEqual(reply["reply_to_id"], ["456"])
+        self.assertNotIn("topic_tag", reply)
+        self.assertEqual({f["auto_publish_text"][0] for f in (main, reply)}, {"false"})
 
     def test_two_distinct_containers_and_two_publish_calls(self):
         self.send.side_effect = [

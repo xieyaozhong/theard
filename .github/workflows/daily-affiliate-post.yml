@@ -17,7 +17,7 @@ on:
         default: true
         type: boolean
       probe_reply:
-        description: 'Test permissions and create an unpublished reply container only'
+        description: 'Test permissions with unpublished main and reply containers only'
         required: false
         default: false
         type: boolean
@@ -103,7 +103,7 @@ jobs:
         if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run
         run: python scripts/publisher_run.py
 
-      - name: Probe reply permissions without publishing
+      - name: Probe topic tag and reply permissions without publishing
         if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.probe_reply
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
