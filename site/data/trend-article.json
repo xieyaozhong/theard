@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-23T03:23:45+08:00",
+  "generated_at": "2026-12-23T09:26:40+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "title": "Starship Caught",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1549 pts / 469 comments",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Linux on Apple Silicon M1-M6",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "556 pts / 441 comments",
-      "url": "https://aurorasilicon.org/",
+      "score": 94,
+      "traffic": "970 pts / 551 comments",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "773 pts / 154 comments",
+      "score": 93,
+      "traffic": "1285 pts / 260 comments",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "374 pts / 200 comments",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "413 pts / 203 comments",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Endometriosis: A cancer-like phenomenon",
+      "title": "Tell HN: Upvote interesting stories on /newest",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "393 pts / 111 comments",
-      "url": "https://www.intechopen.com/chapters/1241764",
+      "traffic": "447 pts / 53 comments",
+      "url": "https://news.ycombinator.com/item?id=51008888",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "169 pts / 64 comments",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "score": 89,
+      "traffic": "332 pts / 149 comments",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "title": "The Blood programming language",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "127 pts / 79 comments",
-      "url": "https://news.ycombinator.com/item?id=51010756",
+      "score": 89,
+      "traffic": "309 pts / 154 comments",
+      "url": "https://github.com/anomalyco/blood",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "title": "New York governor vetoes threat to the open web",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "144 pts / 76 comments",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "score": 88,
+      "traffic": "281 pts / 66 comments",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "股市",
+      "title": "Google got Gemini back to the frontier",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "237 pts / 89 comments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "135 pts / 33 comments",
+      "url": "https://mistral.ai/pricing/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "李 天龍",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://newtalk.tw/news/view/2026-12-21/1078121",
-      "context": "外資單週狂買台股、印度！台股反彈稱霸亞股 印度連9週吸金"
+      "url": "https://www.storm.mg/article/11193550",
+      "context": "國軍上將人事重大異動！李天龍晉任陸軍司令 李慶然晉任副總長執行官 | 張曜麟 | 新聞"
     },
     {
-      "title": "etf 不配 息",
+      "title": "雷霆 對 活塞",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://fnc.ebc.net.tw/fncnews/stock/224866",
-      "context": "「買下全台股」ETF要來了！ 最快明年Q1掛牌 專家揭2大隱憂"
+      "url": "https://tw.sports.yahoo.com/news/nba-%E6%B4%BB%E5%A1%9E%E5%B0%84%E6%89%8Bjoe%E6%98%8E%E9%A6%96%E8%BF%94%E9%9B%B7%E9%9C%86%E4%B8%BB%E5%A0%B4%E6%88%B0%E8%80%81%E6%9D%B1%E5%AE%B6-%E7%9B%BC%E5%8A%A9%E7%90%83%E9%9A%8A%E7%B5%82%E6%AD%A24%E5%B9%B4%E5%A4%9A%E9%AD%94%E5%92%92-082209577.html",
+      "context": "NBA》活塞射手Joe明首返雷霆主場戰老東家 盼助球隊終止4年多魔咒"
     },
     {
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
       "source": "HACKER NEWS",
       "score": 82,
-      "traffic": "60 pts / 14 comments",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "traffic": "67 pts / 23 comments",
+      "url": "https://tellviolet.com/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "69 pts / 6 comments",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "topic": "Starship Caught",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Claude won't finish an XSS audit on my own website without “Defense Access”」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Starship Caught」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Claude won't finish an XSS audit on my own website without “Defense Access”」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Starship Caught」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,51 +131,15 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-        }
-      ]
-    },
-    {
-      "topic": "Linux on Apple Silicon M1-M6",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「Linux on Apple Silicon M1-M6」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Linux on Apple Silicon M1-M6」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Linux on Apple Silicon M1-M6",
-          "url": "https://aurorasilicon.org/"
+          "title": "Starship Caught",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
         }
       ]
     },
     {
       "topic": "Mistral Discovery: Frontier AI in the hands of scientists",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
+      "angle": "TECH × ECONOMICS",
       "title": "當「Mistral Discovery: Frontier AI in the hands of scientists」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -205,6 +169,42 @@
           "source": "HACKER NEWS",
           "title": "Mistral Discovery: Frontier AI in the hands of scientists",
           "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ]
+    },
+    {
+      "topic": "Tell HN: Upvote interesting stories on /newest",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Tell HN: Upvote interesting stories on /newest」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Tell HN: Upvote interesting stories on /newest」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Tell HN: Upvote interesting stories on /newest",
+          "url": "https://news.ycombinator.com/item?id=51008888"
         }
       ]
     }
