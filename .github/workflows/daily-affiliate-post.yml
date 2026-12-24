@@ -2,8 +2,13 @@ name: Daily affiliate Threads post
 
 on:
   schedule:
-    # 12:30 Asia/Taipei = 04:30 UTC
-    - cron: '30 4 * * *'
+    # Posts go out at 20:30 Taipei. GitHub usually starts these runs 6-8 hours late and drops some,
+    # so four are queued. Early ones wait for 20:30 and late ones post at once, until 23:45.
+    # The planner never posts twice on one Taipei date.
+    - cron: '30 4 * * *'   # 12:30 Taipei, normally begins around 18:00-20:00
+    - cron: '7 6 * * *'    # 14:07 Taipei
+    - cron: '11 9 * * *'   # 17:11 Taipei
+    - cron: '23 12 * * *'  # 20:23 Taipei
   workflow_dispatch:
     inputs:
       dry_run:
@@ -12,7 +17,12 @@ on:
         default: true
         type: boolean
       probe_reply:
-        description: 'Test permissions and create an unpublished reply container only'
+        description: 'Check today and every upcoming post with unpublished containers only'
+        required: false
+        default: false
+        type: boolean
+      publish_now:
+        description: 'Real publishing only: post immediately instead of at 20:30 Taipei'
         required: false
         default: false
         type: boolean
@@ -24,38 +34,57 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: theard-threads-publish
-  cancel-in-progress: false
-
 jobs:
-  prepare-and-publish:
+  # A separate job, so waiting never blocks other runs that use the Threads account.
+  wait-for-evening:
     # Scheduled publishing is opt-in; adding an access token alone cannot activate it.
     if: github.event_name != 'schedule' || vars.THREADS_AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env:
-      THEARD_TREND_MODE: '1'
-      THEARD_REQUIRE_DAILY_OFFERS: '1'
-
+    timeout-minutes: 345
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-
       - name: Require manual publish confirmation
         if: github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply
         env:
           CONFIRMATION: ${{ inputs.confirm }}
         run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
 
-      - name: Check today's Shopee commissions and stock status
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Hold early publishing runs until 20:30 Taipei
+        if: github.event_name == 'schedule' || (!inputs.dry_run && !inputs.probe_reply && !inputs.publish_now)
+        run: python3 -m scripts.evening_slot
+
+  prepare-and-publish:
+    needs: wait-for-evening
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: theard-threads-publish
+      cancel-in-progress: false
+    env:
+      THEARD_TREND_MODE: '1'
+      THEARD_REQUIRE_DAILY_OFFERS: '1'
+
+    steps:
+      - name: Checkout the newest reviewed posts
+        uses: actions/checkout@v6
+        with:
+          # The run may have waited for hours since it was triggered.
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
+
+      - name: Use the card images of this commit
+        run: echo "THEARD_CARD_BASE=https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$(git rev-parse HEAD)/site/cards/" >> "$GITHUB_ENV"
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Choose offers from the daily list or the recent catalog review
         id: offers
         env:
           SHOPEE_DAILY_OFFERS: ${{ secrets.SHOPEE_DAILY_OFFERS }}
@@ -72,19 +101,22 @@ jobs:
           python scripts/threads_connection.py
           python -m scripts.affiliate_preflight
 
-      - name: Rank fresh Taiwan trends and match four Shopee offers
+      - name: Prepare today's reviewed post, or a trend post on unplanned days
         if: steps.offers.outputs.ready == 'true'
         id: plan
         env:
           PREVIEW: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.probe_reply) }}
           PROBE: ${{ inputs.probe_reply }}
+          PUBLISH_NOW: ${{ inputs.publish_now }}
         run: |
           if [ "$PROBE" = "true" ]; then
             python -m scripts.trend_post --history
           elif [ "$PREVIEW" = "true" ]; then
             python -m scripts.trend_post
-          else
+          elif [ "$PUBLISH_NOW" = "true" ]; then
             python -m scripts.trend_post --history --live
+          else
+            python -m scripts.trend_post --history --live --evening-only
           fi
 
       - name: Validate publisher payload
@@ -95,13 +127,15 @@ jobs:
         if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run
         run: python scripts/publisher_run.py
 
-      - name: Probe reply permissions without publishing
+      - name: Probe today and every upcoming post without publishing
         if: steps.plan.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.probe_reply
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-        run: python scripts/publisher_run.py --probe-reply
+        run: |
+          python scripts/publisher_run.py --probe-reply
+          python -m scripts.post_queue --probe
 
-      - name: Publish one Threads post and affiliate reply
+      - name: Publish one Threads post with its disclosed offers
         if: steps.plan.outputs.ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply))
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}

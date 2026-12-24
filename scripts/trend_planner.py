@@ -9,7 +9,7 @@ from datetime import date, datetime
 from math import log10
 from zoneinfo import ZoneInfo
 
-from scripts.affiliate_scenes import CAPTION_SCENES, SCENES, Scene
+from scripts.affiliate_scenes import CAPTION_SCENES, SCENES, Scene, topic_tag
 from scripts.taiwan_signals import FEEDS, MAX_AGE, Signal
 
 TAIPEI = ZoneInfo("Asia/Taipei")
@@ -20,6 +20,8 @@ EXCLUDE = re.compile(
     r"停駛|延誤|取消|停班|停課|選舉|政黨|立委|議員|政治|總統|股價|投資|賭|運彩|下注|"
     r"開箱|業配|折扣碼|贊助內容|裸照|走光|醜聞|外遇|身亡|重病|疫情|解褲|"
     r"房市|樓市|房價|買氣|景氣|股市|股息|台股|臺股|通膨|通脹|政局|經濟|局長|市長|"
+    r"砍|刺傷|遭刺|傷人|傷者|傷勢|恐嚇|嫌犯|通緝|霸凌|性騷|猥褻|偷拍|送醫|命危|搶救|昏迷|倒地|OHCA|輕生|"
+    r"逝|過世|離世|辭世|悼|癌|脫軌|出軌|跳軌|追撞|翻車|驚魂|故障|停電|罷工|癱瘓|撤離|"
     r"\b(death|killed|injury|injured|arrest|attack|war|tragedy|betting|shooting|odds)\b", re.I,
 )
 
@@ -107,6 +109,7 @@ def plan(choices: list[Candidate], catalog: dict, now: datetime) -> dict | None:
             return {
                 "id": f"daily-{today}", "topic": choice.scene.name,
                 "caption": choice.caption, "caption_source": "taiwan-trend",
+                "topic_tag": topic_tag(choice.scene, choice.keyword),
                 "similarity_hash": hashlib.sha256(choice.caption.encode()).hexdigest()[:16],
                 "source": choice.evidence.source, "keyword": choice.keyword,
                 "published": choice.evidence.published.isoformat(), "hits": choice.hits,
@@ -128,6 +131,8 @@ def valid_plan(post: dict, catalog: dict, now: datetime) -> bool:
         if not (now - MAX_AGE <= stamp <= now and post["hits"] >= minimum):
             return False
         if not re.fullmatch(scene.pattern, post["keyword"], re.I):
+            return False
+        if post["topic_tag"] != topic_tag(scene, post["keyword"]):
             return False
     except (ValueError, TypeError, KeyError):
         return False

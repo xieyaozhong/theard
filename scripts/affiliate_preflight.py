@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 from core.io import PREVIEW, save_json
 from scripts.affiliate_scenes import CAPTION_SCENES
 from scripts.daily_production import LINK_POOL_CAPTIONS
+from scripts.post_queue import headline, load_queue, normalize
 from scripts.threads_publisher import ThreadsPublishError, get_json
 
 TAIPEI = ZoneInfo("Asia/Taipei")
@@ -49,10 +50,12 @@ def recent_posts() -> list[dict]:
 
 def daily_history(posts: list[dict]) -> dict[str, str]:
     """Keep only recognized captions and their most recent Taipei date."""
+    known = {normalize(text) for text in (*LINK_POOL_CAPTIONS, *CAPTION_SCENES)}
+    planned = {headline(entry["text"]) for entry in load_queue()}
     history = {}
     for post in posts:
-        text = (post.get("text") or "").strip()
-        if text not in LINK_POOL_CAPTIONS and text not in CAPTION_SCENES:
+        text = normalize(post.get("text") or "")
+        if text not in known and headline(post.get("text") or "") not in planned:
             continue
         stamp = datetime.fromisoformat(post["timestamp"])
         if stamp.utcoffset() is None:

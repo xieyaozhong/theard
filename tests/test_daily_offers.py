@@ -105,6 +105,12 @@ class DailyOffersTests(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), saved)
         self.sync.assert_not_called()
 
+    def test_unread_day_never_replaces_the_uploaded_list(self):
+        with self.assertRaisesRegex(ValueError, "Nothing to sync"):
+            self.submit(sync=True, allow=True)
+        self.sync.assert_not_called()
+        self.assertFalse(self.path.exists())
+
     def test_strict_taipei_time(self):
         for at in (NOW - timedelta(days=1), NOW + timedelta(seconds=1),
                    NOW.replace(tzinfo=None), NOW.astimezone(offers.ZoneInfo("UTC"))):
