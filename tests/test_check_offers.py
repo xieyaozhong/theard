@@ -35,6 +35,7 @@ class DailyGateTests(unittest.TestCase):
         self.reviewed = self.enterContext(patch.object(check_offers, "load_catalog", return_value={
             **CATALOG, "verified_on": (NOW.date() - timedelta(days=8)).isoformat()}))
         self.enterContext(patch("affiliate.daily_offers.PREVIEW", root))
+        self.enterContext(patch("scripts.post_queue.load_posts", return_value=([], [])))
         self.enterContext(patch.object(trend_post, "fetch_signals", return_value=(
             [Signal("trends", "NBA", NOW, 1000)], [])))
         self.clock = self.enterContext(patch.object(publisher_pipeline, "datetime"))

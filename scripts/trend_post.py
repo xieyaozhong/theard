@@ -9,7 +9,7 @@ from pathlib import Path
 
 from affiliate.check_offers import current_catalog
 from core.io import PREVIEW, load_json, save_json
-from scripts.evening_slot import CLOSES, OPENS, open_now
+from scripts.evening_slot import CLOSES, open_now, opens
 from scripts.post_queue import queued_post
 from scripts.publisher_run import build_reply
 from scripts.taiwan_signals import FEEDS, fetch_signals
@@ -41,24 +41,18 @@ def prepare(now: datetime, history: dict[str, str], preview: bool, evening_only:
         report(lines + ["台北時間今天已發過每日貼文，本次略過。"])
         return
     if evening_only and not open_now(now):
-        report(lines + [f"只在台北 {OPENS:%H:%M} 到 {CLOSES:%H:%M} 發文，本次略過，等下一次排程。"])
+        report(lines + [f"只在台北 {opens():%H:%M} 到 {CLOSES:%H:%M} 發文，本次略過，等下一次排程。"])
         return
-    try:
-        post = queued_post(now)
-        if not post:
-            print("::warning::今天沒有排定貼文，改用趨勢文案。請補充 data/post-queue.json。")
-    except ValueError as exc:
-        print(f"::warning::今天排定的貼文無法使用，改用趨勢文案。{exc}")
-        post = None
-    if post:
+    if post := queued_post(now):
         save_json(PREVIEW / "daily.json", [post])
-        lines += [f"今天排定的{'提問' if post['kind'] == 'question' else '清單'}，主題標籤「{post['topic_tag']}」",
+        lines += [f"今天的貼文，題型「{post['style']}」，主題標籤「{post['topic_tag']}」",
                   "### 主文", post["caption"]]
         lines += [f"投票　{' / '.join(post['poll'])}"] if post.get("poll") else []
         lines += [f"![{post['image']['alt']}]({post['image']['url']})"] if post.get("image") else []
         lines += ["### 留言", build_reply(post).replace("\n", "  \n")] if post["products"] else []
         report(lines, ready=True)
         return
+    print("::warning::排定的貼文和備用題庫都用完了，改用趨勢文案。請補充 data/post-queue.json。")
     signals, warnings = fetch_signals(now)
     for warning in warnings:
         print(f"::warning::{warning}")

@@ -25,28 +25,39 @@ IDS = [p["id"] for p in CATALOG["products"] if p["active"]]
 
 
 def evening(day):
-    return datetime.combine(date.fromisoformat(day), evening_slot.OPENS, TAIPEI)
+    return datetime.fromisoformat(f"{day}T20:30:00+08:00")
+
+
+def spare(text, **extra):
+    return {"kind": "question", "style": "故事", "topic_tag": "日常", "text": text, **extra}
 
 
 def question(offset, text="今天吃什麼？\n\n認真問。", **extra):
-    return {"date": (VERIFIED + timedelta(offset)).isoformat(), "kind": "question", "topic_tag": "日常",
-            "text": text, **extra}
+    return {"date": (VERIFIED + timedelta(offset)).isoformat(), **spare(text, **extra)}
 
 
 def offers(offset, text="我先提名兩樣。\n\n連結放留言。", **extra):
-    return {**question(offset, text), "kind": "list", "facts_checked_on": VERIFIED.isoformat(),
+    return {**question(offset, text), "kind": "list", "style": "清單", "facts_checked_on": VERIFIED.isoformat(),
             "items": [{"id": pid, "reason": "先看尺寸"} for pid in IDS[:2]], **extra}
 
 
 class QueueCase(unittest.TestCase):
-    def use(self, *posts):
-        self.enterContext(patch.object(post_queue, "load_json", return_value={"posts": deepcopy(list(posts))}))
+    def setUp(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(post_queue, "PREVIEW", self.root))
+        self.out = self.enterContext(redirect_stdout(StringIO()))
+
+    def use(self, *posts, reserve=()):
+        """Replace the queue file. History still comes from the temporary preview folder."""
+        content = {"post_at": "20:30", "posts": deepcopy(list(posts)), "reserve": deepcopy(list(reserve))}
+        self.enterContext(patch.object(post_queue, "DATA", self.root))
+        (self.root / "post-queue.json").write_text(json.dumps(content), encoding="utf-8")
         return post_queue.load_queue()
 
 
 class QueueTests(QueueCase):
     def test_planned_posts_are_publishable_on_their_dates(self):
-        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        root = self.root
         self.enterContext(patch.object(publisher_pipeline, "PREVIEW", root))
         clock = self.enterContext(patch.object(publisher_pipeline, "datetime"))
         for entry in post_queue.load_queue():
@@ -70,52 +81,77 @@ class QueueTests(QueueCase):
                     self.assertEqual(header[:8], b"\x89PNG\r\n\x1a\n")
                     self.assertEqual(struct.unpack(">II", header[16:]), (1080, 1350))
 
+    def test_every_reserve_question_passes_the_publisher_checks(self):
+        queue, reserve = post_queue.load_posts()
+        now = evening(VERIFIED.isoformat())
+        for entry in reserve:
+            with self.subTest(text=entry["text"]):
+                post = post_queue.build(entry, queue, now)
+                self.assertEqual(publisher_pipeline.validate_content([post]), [])
+                self.assertEqual(publisher_pipeline.validate_previews([post]), [])
+                self.assertEqual(publisher_run.build_reply(post), "")
+
     def test_mistakes_are_rejected_before_anything_runs(self):
         for posts in (
             [question(1, "看這裡 https://example.com")], [question(1, poll=["好"])], [question(1, topic_tag="#日常")],
             [question(1, poll=["好", "好"])], [question(1, poll=["好", "字" * 26])], [question(1, note="?")],
             [question(1), question(1, "別的")], [question(2), question(1, "別的")], [question(1), question(2)],
+            [question(1, style="其他")], [question(1, style="清單")], [offers(1, style="故事")],
             [question(1, items=[])], [offers(1, items=[])], [offers(1, poll=["好", "不好"])],
             [offers(1, facts_checked_on=(VERIFIED + timedelta(2)).isoformat())],
             [offers(1, image="missing-card.png", alt="貓")], [offers(1, also_under="2026-01-01")],
         ):
             with self.subTest(posts=posts), self.assertRaises(ValueError):
                 self.use(*posts)
+        for reserve in ([question(1)], [{k: v for k, v in offers(1).items() if k != "date"}],
+                        [spare("今天吃什麼？\n第二行不同")], [spare("兩次。"), spare("兩次。")]):
+            with self.subTest(reserve=reserve), self.assertRaises(ValueError):
+                self.use(question(1), reserve=reserve)
 
-    def test_expired_facts_and_closed_offers_stop_only_lists(self):
-        self.use(offers(1), offers(8, "晚了。"), question(9))
+    def test_reserve_fills_open_days_and_replaces_expired_lists(self):
+        self.use(offers(1), offers(8, "晚了。"), question(9), reserve=[spare("備用一。"), spare("備用二。")])
         first, late, last = (evening(p["date"]) for p in post_queue.load_queue())
         self.assertEqual(len(post_queue.queued_post(first)["products"]), 2)
-        with self.assertRaises(ValueError):
-            post_queue.queued_post(late)
-        self.assertEqual(post_queue.queued_post(last)["products"], [])
-        self.assertIsNone(post_queue.queued_post(last + timedelta(1)))
+        self.assertEqual(post_queue.queued_post(late)["caption"], "備用一。")
+        self.assertEqual(post_queue.queued_post(last)["caption"], question(9)["text"])
+        history = self.root / "recent-daily.json"
+        for used, expected in (({}, "備用一。"), ({"備用一。": "2026-12-20"}, "備用二。"),
+                               ({"備用一。": "2026-12-20", "備用二。": "2026-12-21"}, None)):
+            with self.subTest(used=used):
+                history.write_text(json.dumps(used), encoding="utf-8")
+                post = post_queue.queued_post(last + timedelta(1))
+                self.assertEqual(post and post["caption"], expected)
+        history.unlink()
         closed = {**CATALOG, "products": [{**p, "active": p["id"] != IDS[0]} for p in CATALOG["products"]]}
-        with patch.object(post_queue, "load_catalog", return_value=closed), self.assertRaises(ValueError):
-            post_queue.queued_post(first)
+        with patch.object(post_queue, "load_catalog", return_value=closed):
+            self.assertEqual(post_queue.queued_post(first)["caption"], "備用一。")
 
     def test_a_post_edited_on_threads_still_counts_as_published(self):
-        planned = self.use(question(1))[0]
-        stamp = evening(planned["date"]).isoformat()
-        for text, expected in ((planned["text"], True), ("今天吃什麼？\n改過的第二行", True), ("晚餐時間", False)):
+        planned = self.use(question(1), reserve=[spare("備用。\n\n原本的第二行")])[0]
+        day = planned["date"]
+        for text, caption in ((planned["text"], planned["text"]), ("今天吃什麼？\n改過的第二行", planned["text"]),
+                              ("備用。 \n改過", "備用。\n\n原本的第二行"), ("晚餐時間", None)):
             with self.subTest(text=text):
-                posts = [{"id": "1", "text": text, "timestamp": stamp}]
-                self.assertEqual(affiliate_preflight.already_posted(posts, date.fromisoformat(planned["date"])), expected)
+                posts = [{"id": "1", "text": text, "timestamp": evening(day).isoformat()}]
+                expected = {post_queue.normalize(caption): day} if caption else {}
+                self.assertEqual(affiliate_preflight.daily_history(posts), expected)
+                self.assertEqual(affiliate_preflight.already_posted(posts, date.fromisoformat(day)), bool(caption))
 
     def test_questions_go_out_even_when_the_offer_review_is_overdue(self):
-        self.use(question(20), offers(21, "清單。"))
-        self.enterContext(patch.object(check_offers, "PREVIEW", Path(self.enterContext(tempfile.TemporaryDirectory()))))
-        self.enterContext(redirect_stdout(StringIO()))
-        for offset, expected in ((20, True), (21, False), (22, False)):
-            with self.subTest(offset=offset):
-                self.assertEqual(check_offers.prepare(evening((VERIFIED + timedelta(offset)).isoformat()), ""), expected)
+        self.enterContext(patch.object(check_offers, "PREVIEW", self.root))
+        for reserve, days in (([], {20: True, 21: False, 22: False}), ([spare("備用。")], {20: True, 21: True, 22: True})):
+            self.use(question(20), offers(21, "清單。"), reserve=reserve)
+            for offset, expected in days.items():
+                with self.subTest(reserve=len(reserve), offset=offset):
+                    now = evening((VERIFIED + timedelta(offset)).isoformat())
+                    self.assertEqual(check_offers.prepare(now, ""), expected)
 
 
 class PlannerTests(QueueCase):
     def test_reviewed_post_goes_first_and_trends_fill_the_gaps(self):
-        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        root = self.root
         self.enterContext(patch.object(trend_post, "PREVIEW", root))
-        self.enterContext(redirect_stdout(StringIO()))
+        self.enterContext(patch.object(evening_slot, "load_json", return_value={"post_at": "20:30"}))
         fetch = self.enterContext(patch.object(trend_post, "fetch_signals"))
         self.use(question(1), offers(9, "過期清單。"))
         for offset, source in ((1, "queue"), (2, "taiwan-trend"), (9, "taiwan-trend")):
@@ -129,9 +165,9 @@ class PlannerTests(QueueCase):
 
 class SendingTests(QueueCase):
     def setUp(self):
+        super().setUp()
         self.enterContext(patch.dict(os.environ, {"THREADS_ACCESS_TOKEN": "offline-only", "THREADS_USER_ID": "123"}))
         os.environ.pop("GITHUB_STEP_SUMMARY", None)
-        self.enterContext(redirect_stdout(StringIO()))
         self.enterContext(patch.object(threads_publisher.time, "sleep"))
         self.send = self.enterContext(patch.object(threads_publisher, "_send"))
 
@@ -196,12 +232,20 @@ class SendingTests(QueueCase):
 
 
 class EveningTests(unittest.TestCase):
-    def test_early_runs_wait_for_half_past_eight(self):
-        for clock, expected in (("12:40:00", 0), ("14:59:59", 0), ("15:00:00", 19800), ("20:29:30", 30),
-                                ("20:30:00", 0), ("23:50:00", 0)):
-            with self.subTest(clock=clock):
-                now = datetime.fromisoformat(f"2026-12-24T{clock}+08:00")
-                self.assertEqual(evening_slot.seconds_to_wait(now), expected)
+    def test_early_runs_wait_for_the_posting_time(self):
+        for at, times in (("20:30", {"12:40:00": 0, "14:59:59": 0, "15:00:00": 19800, "20:29:30": 30,
+                                     "20:30:00": 0, "23:50:00": 0}),
+                          ("22:00", {"16:29:59": 0, "16:30:00": 19800, "20:30:00": 5400})):
+            for clock, expected in times.items():
+                with self.subTest(at=at, clock=clock), patch.object(
+                        evening_slot, "load_json", return_value={"post_at": at}):
+                    now = datetime.fromisoformat(f"2026-12-24T{clock}+08:00")
+                    self.assertEqual(evening_slot.seconds_to_wait(now), expected)
+        for at in ("17:59", "22:31", "8pm"):
+            with self.subTest(at=at), patch.object(evening_slot, "load_json", return_value={"post_at": at}):
+                with self.assertRaises(ValueError):
+                    evening_slot.opens()
+        self.assertTrue(evening_slot.opens())
 
 
 if __name__ == "__main__":

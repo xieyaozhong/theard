@@ -173,6 +173,8 @@ class WorkflowTests(unittest.TestCase):
         self.enterContext(redirect_stdout(StringIO()))
         self.enterContext(patch.object(trend_post, "PREVIEW", self.root))
         self.enterContext(patch.object(publisher_pipeline, "PREVIEW", self.root))
+        self.enterContext(patch("scripts.post_queue.load_posts", return_value=([], [])))
+        self.enterContext(patch("scripts.evening_slot.load_json", return_value={"post_at": "20:30"}))
         self.fetch = self.enterContext(patch.object(trend_post, "fetch_signals", return_value=([NBA], [])))
         self.history = {LINK_POOL_CAPTIONS[1]: TODAY.isoformat()}
 
