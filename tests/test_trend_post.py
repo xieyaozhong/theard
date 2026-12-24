@@ -190,15 +190,15 @@ class WorkflowTests(unittest.TestCase):
         self.assertTrue(valid_plan(post, CATALOG, NOW))
         self.assertIn(post["caption"], self.summary.read_text(encoding="utf-8"))
 
-    def test_scheduled_runs_post_only_in_the_evening(self):
-        for clock, expected in (("17:29", False), ("17:30", True), ("20:23", True),
+    def test_unattended_runs_post_only_in_the_evening(self):
+        for clock, expected in (("12:40", False), ("20:29", False), ("20:30", True),
                                 ("23:45", True), ("23:46", False), ("03:10", False)):
             with self.subTest(clock=clock):
                 self.out.unlink(missing_ok=True)
                 hour, minute = map(int, clock.split(":"))
                 now = NOW.replace(hour=hour, minute=minute)
                 self.fetch.return_value = ([Signal("trends", "NBA", now, 1000)], [])
-                trend_post.prepare(now, {}, preview=False, scheduled=True)
+                trend_post.prepare(now, {}, preview=False, evening_only=True)
                 self.assertIn(f"ready={str(expected).lower()}", self.out.read_text())
         # A reviewed manual run may still publish at any hour.
         self.out.unlink()

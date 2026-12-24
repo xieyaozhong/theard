@@ -4,18 +4,17 @@ from __future__ import annotations
 import argparse
 import os
 from collections import Counter
-from datetime import date, datetime, time
+from datetime import date, datetime
 from pathlib import Path
 
 from affiliate.check_offers import current_catalog
 from core.io import PREVIEW, load_json, save_json
+from scripts.evening_slot import CLOSES, OPENS, open_now
+from scripts.post_queue import queued_post
 from scripts.publisher_run import build_reply
 from scripts.taiwan_signals import FEEDS, fetch_signals
 from scripts.trend_planner import TAIPEI, plan, ranked_scenes, valid_plan
 
-# Daily posts target the evening. GitHub starts cron runs hours late, so several are queued
-# a day and only those that begin inside this window may post.
-POSTING_HOURS = (time(17, 30), time(23, 45))
 QUIET_DAYS_ALERT = 3
 
 
@@ -34,16 +33,31 @@ def quiet_days(history: dict[str, str], today: date) -> int:
     return (today - date.fromisoformat(max(history.values()))).days if history else 0
 
 
-def prepare(now: datetime, history: dict[str, str], preview: bool, scheduled: bool = False) -> None:
+def prepare(now: datetime, history: dict[str, str], preview: bool, evening_only: bool = False) -> None:
     today = now.astimezone(TAIPEI).date()
-    lines = [f"## 台灣趨勢選品預覽 · {today}"]
+    lines = [f"## 每日貼文預覽 · {today}"]
     save_json(PREVIEW / "daily.json", [])
     if not preview and today.isoformat() in history.values():
         report(lines + ["台北時間今天已發過每日貼文，本次略過。"])
         return
-    if scheduled and not POSTING_HOURS[0] <= now.astimezone(TAIPEI).time() <= POSTING_HOURS[1]:
-        report(lines + [f"排程只在台北 {POSTING_HOURS[0]:%H:%M} 到 {POSTING_HOURS[1]:%H:%M} 發文，"
-                        "本次略過，等下一次排程。"])
+    if evening_only and not open_now(now):
+        report(lines + [f"只在台北 {OPENS:%H:%M} 到 {CLOSES:%H:%M} 發文，本次略過，等下一次排程。"])
+        return
+    try:
+        post = queued_post(now)
+        if not post:
+            print("::warning::今天沒有排定貼文，改用趨勢文案。請補充 data/post-queue.json。")
+    except ValueError as exc:
+        print(f"::warning::今天排定的貼文無法使用，改用趨勢文案。{exc}")
+        post = None
+    if post:
+        save_json(PREVIEW / "daily.json", [post])
+        lines += [f"今天排定的{'提問' if post['kind'] == 'question' else '清單'}，主題標籤「{post['topic_tag']}」",
+                  "### 主文", post["caption"]]
+        lines += [f"投票　{' / '.join(post['poll'])}"] if post.get("poll") else []
+        lines += [f"![{post['image']['alt']}]({post['image']['url']})"] if post.get("image") else []
+        lines += ["### 留言", build_reply(post).replace("\n", "  \n")] if post["products"] else []
+        report(lines, ready=True)
         return
     signals, warnings = fetch_signals(now)
     for warning in warnings:
@@ -93,11 +107,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--history", action="store_true", help="Read verified Threads daily history")
     parser.add_argument("--live", action="store_true", help="Skip preparation if already posted today")
-    parser.add_argument("--scheduled", action="store_true", help="Post only during the evening window")
+    parser.add_argument("--evening-only", action="store_true", help="Post only during the evening window")
     args = parser.parse_args()
     if args.live and not args.history:
         parser.error("--live requires --history")
-    if args.scheduled and not args.live:
-        parser.error("--scheduled requires --live")
+    if args.evening_only and not args.live:
+        parser.error("--evening-only requires --live")
     history = load_json(PREVIEW / "recent-daily.json") if args.history else {}
-    prepare(datetime.now(TAIPEI), history, preview=not args.live, scheduled=args.scheduled)
+    prepare(datetime.now(TAIPEI), history, preview=not args.live, evening_only=args.evening_only)

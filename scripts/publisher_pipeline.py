@@ -13,6 +13,7 @@ if str(ROOT) not in sys.path:
 from affiliate.check_offers import current_catalog
 from core.io import PREVIEW, load_json, save_json
 from scripts.daily_production import build_daily_previews
+from scripts.post_queue import queued_post
 from scripts.reply_url_strategy import validate_previews
 from scripts.trend_planner import TAIPEI, valid_plan
 
@@ -49,14 +50,18 @@ def run_pipeline() -> dict:
     if not previews and not trend_mode:
         previews = build_daily_previews()
     errors = validate_content(previews) + validate_previews(previews)
-    if trend_mode:
+    queued = any(p.get("caption_source") == "queue" for p in previews)
+    if trend_mode or queued:
         now = datetime.now(TAIPEI)
         try:
-            valid = len(previews) == 1 and valid_plan(previews[0], current_catalog(now), now)
+            if queued:
+                valid = len(previews) == 1 and previews[0] == queued_post(now)
+            else:
+                valid = len(previews) == 1 and valid_plan(previews[0], current_catalog(now), now)
         except (FileNotFoundError, ValueError, KeyError, TypeError):
             valid = False
         if not valid:
-            errors.append("Expected one fresh trend and four reviewed, eligible affiliate offers.")
+            errors.append("Expected today's reviewed post, or one fresh trend with four eligible offers.")
     report = {
         "status": "BLOCKED" if errors else "READY_TO_PUBLISH",
         "preview_count": len(previews),

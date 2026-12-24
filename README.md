@@ -158,11 +158,33 @@ Performance automation and publishing authorization remain separate. A product r
 ### Daily Threads publishing
 
 The GitHub Actions workflow `daily-affiliate-post.yml` publishes at most one post per
-Taipei date, between 17:30 and 23:45 Asia/Taipei. GitHub often starts cron runs 6–8 hours
-late or drops them, so four runs are queued each day. The planner skips a run that starts outside the window or
-finds that a daily post already exists that Taipei day. Manual runs ignore the window.
+Taipei date, at 20:30 Asia/Taipei. GitHub often starts cron runs 6–8 hours late or drops
+them, so four runs are queued each day. Runs that start from 15:00 wait for 20:30, and late
+ones publish at once until 23:45. A run stops when a daily post already exists that day.
+Manual publishing follows the same hours unless `publish_now` is enabled.
 
-Each run ranks Taiwan Google Trends and Google News items from the last 24 hours, then
+#### Reviewed posts: questions first, then lists
+
+`data/post-queue.json` holds one reviewed post per date. Its owner approves every text
+before it is merged.
+
+* `question` asks something people want to answer. It has no links, and may have a `poll`
+  with 2–4 options.
+* `list` answers with 2–5 offers. The main text points to the reply, which discloses the
+  commission. An `image` from `site/cards/` is optional and needs an `alt` text. Prices and
+  sales counts come from the product pages on `facts_checked_on` and expire after seven days.
+* `also_under` names an earlier question. Its list is added below that question as well.
+
+Run `python -m scripts.post_queue` to read every upcoming post and reply exactly as
+published. `tools/cards/render.mjs` draws the cards. Keep past entries and their images,
+because the daily check recognizes published posts by their first line.
+
+If Threads refuses an image or a topic, the post goes out without it. If a planned list has a
+closed offer or outdated facts, or no post is planned, the run uses a trend post instead.
+
+#### Fallback: trend posts
+
+A trend run ranks Taiwan Google Trends and Google News items from the last 24 hours, then
 matches a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
 The main post carries one Threads topic (`tag` in `scripts/affiliate_scenes.py`), chosen
 from communities and topics that exist on Threads. If Threads refuses the topic, the post
@@ -176,8 +198,8 @@ there is no eligible fit. It never fills a missing slot with an unrelated link. 
 runs and probes use the latest 100 account posts to avoid repeating a caption within
 14 days and to favor less recently featured categories.
 
-A run turns red, so GitHub notifies the owner, when all feeds fail, when no usable offer
-list exists, or when three days have passed without a daily post.
+A run turns red, so GitHub notifies the owner, when all feeds fail, when a list or a trend
+post has no usable offers, or when three days have passed without a daily post.
 
 #### Offers: catalog review and optional daily list
 
@@ -221,10 +243,9 @@ in the `THREADS_ACCESS_TOKEN` repository secret. The daily flow requires
 
 * Run with `dry_run=true` for a preview using live feeds without contacting Threads.
   Locally, run `python -m scripts.trend_post` from the project root.
-  Additionally enable `probe_reply` in the workflow
-  to verify the account, expiry, scopes, the topic tag on an unpublished main
-  container and an unpublished reply container on a recent post. Probe mode never
-  calls the publication endpoint.
+  Additionally enable `probe_reply` in the workflow to verify the account, expiry and
+  scopes, and to have Threads check today's and every upcoming post (topic, poll, image and
+  reply) as unpublished containers. Probe mode never calls the publication endpoint.
 * Set the Actions variable `THREADS_AUTO_PUBLISH=true` to enable scheduled runs.
   Set it to `false` to pause. Renew the token before the expiry shown in the logs.
 * Use `threads-connect.yml` with `action=check-daily` for a read-only check of

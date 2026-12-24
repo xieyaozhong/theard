@@ -20,8 +20,11 @@ def validate_previews(previews: list[dict]) -> list[str]:
     errors: list[str] = []
     for post in previews:
         products = post.get("products", [])
-        if len(products) != 4:
-            errors.append(f"{post.get('id')}: expected 4 products, got {len(products)}")
+        allowed = {4}
+        if post.get("caption_source") == "queue":
+            allowed = {0} if post.get("kind") == "question" else {2, 3, 4, 5}
+        if len(products) not in allowed:
+            errors.append(f"{post.get('id')}: unexpected number of products ({len(products)})")
         for product in products:
             url = product.get("reply_url", "")
             if not valid_url(url):

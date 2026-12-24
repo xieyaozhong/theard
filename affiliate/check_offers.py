@@ -64,6 +64,14 @@ def _fills_a_scene(catalog: dict) -> bool:
     return len({p["category"] for p in catalog["products"]}) >= 4
 
 
+def _question_today(now: datetime) -> bool:
+    """Lists need offers. Questions do not."""
+    from scripts.post_queue import load_queue
+
+    today = now.astimezone(TAIPEI).date().isoformat()
+    return any(p["date"] == today and p["kind"] == "question" for p in load_queue())
+
+
 def prepare(now: datetime, raw: str) -> bool:
     path = PREVIEW / "eligible.json"
     save_json(path, {})
@@ -91,15 +99,20 @@ def prepare(now: datetime, raw: str) -> bool:
         try:
             catalog = reviewed_catalog(reviewed, now)
         except ValueError:
-            message += f"商品總表上次核對日是 {verified}，超過 7 天，已停止發文。請重新核對分潤。"
+            message += f"商品總表上次核對日是 {verified}，超過 7 天，請重新核對分潤。"
         else:
             if _fills_a_scene(catalog):
                 choice = {"catalog": verified}
                 message += (f"改用 {verified} 核對過的商品總表共 {len(catalog['products'])} 件，"
                             "留言會提醒讀者以商品頁為準。")
             else:
-                message += "商品總表也未滿四種可搭配的品項，已停止發文。"
+                message += "商品總表也未滿四種可搭配的品項。"
+    if choice is None and _question_today(now):
+        choice = {"question": now.astimezone(TAIPEI).date().isoformat()}
+        message += "今天排定的是提問，不需要商品，照常發文。"
     ready = choice is not None
+    if not ready:
+        message += "已停止發文。"
     if ready:
         save_json(path, choice)
     print(("" if ready else "::error::") + message)
