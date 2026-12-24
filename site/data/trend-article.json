@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-24T03:03:13+08:00",
+  "generated_at": "2026-12-24T09:30:16+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
+      "title": "We are entering the software singularity",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1513 pts / 656 comments",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "530 pts / 157 comments",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Undocumented Hacker News Features",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "419 pts / 130 comments",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "401 pts / 132 comments",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 92,
+      "traffic": "385 pts / 527 comments",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Shellvetica",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "359 pts / 72 comments",
+      "score": 92,
+      "traffic": "928 pts / 129 comments",
       "url": "https://eieio.games/shellvetica/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Anthropic doesn't need you forever",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "155 pts / 172 comments",
-      "url": "https://news.ycombinator.com/item?id=51025030",
+      "score": 90,
+      "traffic": "409 pts / 170 comments",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "242 pts / 61 comments",
-      "url": "https://github.com/erfanzar/inferrex",
+      "score": 89,
+      "traffic": "340 pts / 163 comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "155 pts / 69 comments",
+      "score": 89,
+      "traffic": "296 pts / 121 comments",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "請告訴我台股暴跌1396點、台積電重挫以及12檔千金股跌停的最新原因與市場分析。",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "呂文婉透露昔日通告藝人遭詐騙轉當洗碗工的詳細經過為何?",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "請告訴我新北捷運環狀線深夜加開「轉運列車」接駁機捷旅客的隱藏版服務細節。",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "63 pts / 23 comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 86,
+      "traffic": "139 pts / 78 comments",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "99 pts / 50 comments",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "131 pts / 33 comments",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "136 pts / 11 comments",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "I Stand with ASML",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "61 pts / 30 comments",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "70 pts / 26 comments",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "中華資安",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.stock.yahoo.com/news/%E9%8B%92%E7%87%A6%E6%99%B6%E7%AE%97%E5%B8%AB-%E8%B3%87%E5%AE%89%E8%82%A1%E9%80%86%E5%8B%A2%E6%8A%97%E8%B7%8C-%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E9%A3%863%E5%80%8D%E9%82%84%E8%BF%BD-%E5%B0%88%E5%AE%B6%E6%8F%ADpqc-qkd%E5%B7%AE%E7%95%B0-083300267.html",
+      "context": "《鋒燦晶算師》資安股逆勢抗跌！中華資安飆3倍還追？專家揭PQC、QKD差異點名「這2檔」守5日線操作"
     }
   ],
   "articles": [
     {
-      "topic": "Tell HN: Claude Is Stopping My Everything",
+      "topic": "We are entering the software singularity",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Tell HN: Claude Is Stopping My Everything」開始升溫，我們真正該看的不是熱度",
+      "title": "當「We are entering the software singularity」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: Claude Is Stopping My Everything」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「We are entering the software singularity」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "url": "https://news.ycombinator.com/item?id=51019938"
+          "title": "We are entering the software singularity",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
         }
       ]
     },
     {
-      "topic": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "topic": "Shellvetica",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Shellvetica」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Shellvetica」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/"
         }
       ]
     },
     {
-      "topic": "Undocumented Hacker News Features",
+      "topic": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Undocumented Hacker News Features」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: OpenAI is nerfing their models too, even with Daybreak」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Undocumented Hacker News Features」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: OpenAI is nerfing their models too, even with Daybreak」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Undocumented Hacker News Features",
-          "url": "https://github.com/minimaxir/hacker-news-undocumented"
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707"
         }
       ]
     }
