@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T09:30:16+08:00",
+  "generated_at": "2026-12-24T18:31:21+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "We are entering the software singularity",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "385 pts / 527 comments",
+      "score": 95,
+      "traffic": "724 pts / 1034 comments",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "context": "High-engagement technology discussion"
     },
@@ -14,89 +14,89 @@
       "title": "Shellvetica",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "928 pts / 129 comments",
+      "traffic": "1132 pts / 153 comments",
       "url": "https://eieio.games/shellvetica/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "409 pts / 170 comments",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "340 pts / 163 comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "296 pts / 121 comments",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "139 pts / 78 comments",
+      "score": 91,
+      "traffic": "476 pts / 239 comments",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "99 pts / 50 comments",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 90,
+      "traffic": "442 pts / 200 comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "131 pts / 33 comments",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "136 pts / 11 comments",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "I Stand with ASML",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "61 pts / 30 comments",
-      "url": "https://lithowar.com/stand-with-asml/",
+      "score": 89,
+      "traffic": "336 pts / 151 comments",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "70 pts / 26 comments",
+      "score": 89,
+      "traffic": "354 pts / 121 comments",
       "url": "https://devin.ai/blog/neon-vs-opus",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "中華資安",
+      "title": "軍 公教",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 88,
+      "traffic": "5000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "157 pts / 101 comments",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "台股重返38,000點與三大法人最新買賣超動向",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.stock.yahoo.com/news/%E8%81%96%E8%AA%95%E9%80%A3%E5%81%87%E5%89%8D%E4%B8%8D%E6%95%A2%E8%B2%B7%EF%BC%9F-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A93%E8%90%AC8-%E9%87%8F%E7%B8%AE%E4%B8%8D%E5%88%B06%E5%8D%83%E5%84%84%E5%85%83%E3%80%8C1%E5%91%A8%E6%9C%80%E4%BD%8E%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E8%A7%A3%E7%AD%94-071924633.html",
+      "context": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答"
+    },
+    {
+      "title": "胡瓜與承影傳播針對《下面一位》分潤與解約爭議的最新回應",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://tw.stock.yahoo.com/news/%E9%8B%92%E7%87%A6%E6%99%B6%E7%AE%97%E5%B8%AB-%E8%B3%87%E5%AE%89%E8%82%A1%E9%80%86%E5%8B%A2%E6%8A%97%E8%B7%8C-%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E9%A3%863%E5%80%8D%E9%82%84%E8%BF%BD-%E5%B0%88%E5%AE%B6%E6%8F%ADpqc-qkd%E5%B7%AE%E7%95%B0-083300267.html",
-      "context": "《鋒燦晶算師》資安股逆勢抗跌！中華資安飆3倍還追？專家揭PQC、QKD差異點名「這2檔」守5日線操作"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "New Inkling Interaction Model",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "82 pts / 11 comments",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "63 pts / 7 comments",
+      "url": "https://paulirish.github.io/chromatype/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
@@ -173,15 +173,15 @@
       ]
     },
     {
-      "topic": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "topic": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Tell HN: OpenAI is nerfing their models too, even with Daybreak」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Opus 5.6 passes Opus 5.5 as most condescending model」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: OpenAI is nerfing their models too, even with Daybreak」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Opus 5.6 passes Opus 5.5 as most condescending model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "url": "https://news.ycombinator.com/item?id=51027707"
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         }
       ]
     }
