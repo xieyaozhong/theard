@@ -13,7 +13,7 @@ from urllib.parse import parse_qs
 
 from affiliate import check_offers
 from core.io import DATA, load_json
-from scripts import affiliate_preflight, evening_slot, post_queue, publisher_pipeline, publisher_run
+from scripts import affiliate_preflight, evening_slot, follow_up, post_queue, publisher_pipeline, publisher_run
 from scripts import threads_publisher, trend_post
 from scripts.taiwan_signals import Signal
 from scripts.threads_publisher import ThreadsPublishError
@@ -39,6 +39,10 @@ def question(offset, text="今天吃什麼？\n\n認真問。", **extra):
 def offers(offset, text="我先提名兩樣。\n\n連結放留言。", **extra):
     return {**question(offset, text), "kind": "list", "style": "清單", "facts_checked_on": VERIFIED.isoformat(),
             "items": [{"id": pid, "reason": "先看尺寸"} for pid in IDS[:2]], **extra}
+
+
+def later(**extra):
+    return {"facts_checked_on": VERIFIED.isoformat(), "items": offers(0)["items"], **extra}
 
 
 class QueueCase(unittest.TestCase):
@@ -72,6 +76,11 @@ class QueueTests(QueueCase):
                 reply = publisher_run.build_reply(post)
                 self.assertEqual(bool(reply), entry["kind"] == "list")
                 self.assertLessEqual(len(publisher_run.ANSWER_LEAD + reply), 500)
+                if follow := entry.get("follow_up"):
+                    text = publisher_run.build_follow_up(post)
+                    self.assertTrue(text.removeprefix(follow.get("lead", "")).lstrip().startswith("以下是蝦皮分潤連結"))
+                    self.assertEqual(text.count("https://s.shopee.tw/"), len(follow["items"]))
+                    self.assertLessEqual(len(text), 500)
                 if reply:
                     self.assertTrue(reply.startswith("以下是蝦皮分潤連結"))
                     self.assertIn("留言", post["caption"])
@@ -100,13 +109,22 @@ class QueueTests(QueueCase):
             [question(1, items=[])], [offers(1, items=[])], [offers(1, poll=["好", "不好"])],
             [offers(1, facts_checked_on=(VERIFIED + timedelta(2)).isoformat())],
             [offers(1, image="missing-card.png", alt="貓")], [offers(1, also_under="2026-01-01")],
+            [offers(1, follow_up=later())], [question(1, follow_up=later(items=[]))],
+            [question(1, follow_up=later(lead="看 https://example.com"))], [question(1, follow_up=later(note="?"))],
         ):
             with self.subTest(posts=posts), self.assertRaises(ValueError):
                 self.use(*posts)
-        for reserve in ([question(1)], [{k: v for k, v in offers(1).items() if k != "date"}],
+        for reserve in ([question(1)], [spare("會過期。", follow_up=later())],
+                        [{k: v for k, v in offers(1).items() if k != "date"}],
                         [spare("今天吃什麼？\n第二行不同")], [spare("兩次。"), spare("兩次。")]):
             with self.subTest(reserve=reserve), self.assertRaises(ValueError):
                 self.use(question(1), reserve=reserve)
+
+    def test_a_question_goes_out_even_when_its_offers_have_expired(self):
+        self.use(question(1, follow_up=later(lead="先提名兩樣。")), question(8, "晚了。", follow_up=later()))
+        first, late = (post_queue.queued_post(evening(p["date"])) for p in post_queue.load_queue())
+        self.assertTrue(publisher_run.build_follow_up(first).startswith("先提名兩樣。\n\n以下是蝦皮分潤連結"))
+        self.assertEqual((late["caption"], publisher_run.build_follow_up(late)), ("晚了。", ""))
 
     def test_reserve_fills_open_days_and_replaces_expired_lists(self):
         self.use(offers(1), offers(8, "晚了。"), question(9), reserve=[spare("備用一。"), spare("備用二。")])
@@ -183,6 +201,37 @@ class SendingTests(QueueCase):
         self.assertEqual(endpoint, "threads_publish")
         self.assertEqual(json.loads(main["poll_attachment"]), {"option_a": "去現場", "option_b": "在家看"})
         self.assertIsNone(result["reply"])
+
+    def test_offers_follow_a_question_one_hour_later_and_only_below_it(self):
+        self.use(question(1, follow_up=later()), question(2, "沒有商品。"))
+        day = question(1)["date"]
+        output = self.root / "output"
+        os.environ["GITHUB_OUTPUT"] = str(output)
+        ready = [{"id": "1"}, {"status": "FINISHED"}, {"id": "2"}]
+        for offset, expected in ((2, False), (1, True)):
+            self.send.side_effect = ready
+            publisher_run.send_pair(post_queue.queued_post(evening(question(offset)["date"])), [])
+            self.assertEqual(output.exists(), expected)
+        self.assertEqual(output.read_text(), "follow_up=true\n")
+
+        live = {"id": "77", "text": "今天吃什麼？\n改過", "timestamp": f"{day}T12:30:00+0000"}
+        others = [{"id": "5", "text": "別的", "timestamp": f"{day}T12:40:00+0000"},
+                  {"id": "6", "text": live["text"], "timestamp": "2026-01-01T12:30:00+0000"}]
+        for minutes, wait in ((0, 3600), (45, 900), (80, None)):
+            with self.subTest(minutes=minutes), patch.object(follow_up, "recent_posts", return_value=[*others, live]), \
+                    patch.object(follow_up.time, "sleep") as sleep:
+                self.send.reset_mock()
+                self.send.side_effect = ready
+                self.assertEqual(follow_up.add_offers(evening(day) + timedelta(minutes=minutes)), "2")
+                self.assertEqual([c.args[0] for c in sleep.call_args_list if c.args[0]], [wait] if wait else [])
+                (_, reply), _ = self.writes()
+                self.assertEqual(reply["reply_to_id"], "77")
+        self.send.reset_mock()
+        with patch.object(follow_up, "recent_posts", return_value=others):
+            with self.assertRaisesRegex(ThreadsPublishError, "not on Threads"):
+                follow_up.add_offers(evening(day))
+        self.assertIsNone(follow_up.add_offers(evening(question(2)["date"])))
+        self.send.assert_not_called()
 
     def test_list_goes_under_the_question_it_answers(self):
         asked = question(1)

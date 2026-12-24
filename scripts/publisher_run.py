@@ -50,6 +50,14 @@ def build_reply(post: dict) -> str:
     return f"{disclosure}\n\n{links}"
 
 
+def build_follow_up(post: dict) -> str:
+    """Return the offers that go below a question one hour later, or an empty string."""
+    if not (follow := post.get("follow_up")):
+        return ""
+    lead = follow["lead"] + "\n\n" if follow["lead"] else ""
+    return lead + build_reply({**post, "products": follow["products"]})
+
+
 def extras(post: dict) -> dict:
     return {name: post.get(name) for name in ("topic_tag", "poll", "image")}
 
@@ -62,7 +70,8 @@ def guard_daily(post: dict, *, probe: bool) -> list[dict]:
     ):
         raise ThreadsPublishError("Expected unique Taiwan Shopee short links.")
     reply = build_reply(post)
-    if len(reply) > 500 - len(ANSWER_LEAD) * ("also_under" in post) or len(post["caption"]) > 500:
+    if (len(reply) > 500 - len(ANSWER_LEAD) * ("also_under" in post) or len(post["caption"]) > 500
+            or len(build_follow_up(post)) > 500):
         raise ThreadsPublishError("Daily post or reply is too long.")
     check_permissions(os.environ.get("THREADS_USER_ID", ""))
     posts = recent_posts()
@@ -123,6 +132,10 @@ def send_pair(post: dict, posts: list[dict]) -> dict:
         print(f"Published reply {reply_result['id']}.")
     if post.get("also_under"):
         answer_question(post, posts)
+    if post.get("follow_up") and (output := os.getenv("GITHUB_OUTPUT")):
+        # A separate job adds the offers later (scripts/follow_up.py).
+        with Path(output).open("a", encoding="utf-8") as handle:
+            handle.write("follow_up=true\n")
     if summary := os.getenv("GITHUB_STEP_SUMMARY"):
         message = f"已發布 {published_link('主文', parent_id)}"
         if reply_result:

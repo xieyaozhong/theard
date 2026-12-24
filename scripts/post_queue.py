@@ -1,7 +1,8 @@
 """Reviewed posts in data/post-queue.json. Its owner has approved every text in that file.
 
 `posts` have fixed Taipei dates. `reserve` holds questions for the other days, used in order and only once.
-Questions earn replies and never carry links. Lists answer them with disclosed offers in the reply.
+Lists carry disclosed offers in their reply. A question starts without links, and a dated one may have a
+`follow_up`: disclosed offers that are added below it one hour later (scripts/follow_up.py).
 Run `python -m scripts.post_queue` to read every upcoming post exactly as it will appear.
 """
 from __future__ import annotations
@@ -20,7 +21,7 @@ TAIPEI = ZoneInfo("Asia/Taipei")
 # Prices and sales counts in a list come from product pages, so they expire.
 FACTS_MAX_AGE = timedelta(days=7)
 NEEDED = {"kind", "style", "text", "topic_tag"}
-KEYS = NEEDED | {"date", "poll", "image", "alt", "items", "facts_checked_on", "also_under"}
+KEYS = NEEDED | {"date", "poll", "image", "alt", "items", "facts_checked_on", "also_under", "follow_up"}
 # The tracker compares styles, so every post belongs to one.
 STYLES = {"故事", "推薦", "投票", "比賽", "報到", "笑話", "清單"}
 CARDS = ROOT / "site" / "cards"
@@ -79,16 +80,24 @@ def check_entry(post: dict, earlier: dict[str, dict]) -> None:
         need(2 <= len(options) <= 4 and len(set(options)) == len(options), "polls need 2-4 different options")
         need(all(1 <= len(o) <= 25 for o in options), "poll options need 1-25 characters")
         need(not image, "a poll cannot carry an image")
+
+    def check_items(source: dict) -> None:
+        items = source.get("items", [])
+        need(2 <= len(items) <= 5, "use 2-5 offers")
+        need(all(set(i) == {"id", "reason"} and i["reason"].strip() for i in items), "every offer needs a reason")
+        need(len({i["id"] for i in items}) == len(items), "repeated offer")
+        need(date.fromisoformat(source["facts_checked_on"]).isoformat() <= post["date"], "facts checked too late")
+
     if post["kind"] == "question":
-        need(not {"items", "facts_checked_on", "also_under"} & set(post), "questions carry no offers")
+        need(not {"items", "facts_checked_on", "also_under"} & set(post), "offers belong in follow_up")
+        if follow := post.get("follow_up"):
+            need("date" in post and set(follow) <= {"lead", "items", "facts_checked_on"}, "invalid follow_up")
+            need(re.fullmatch(r"(?!.*https?:)\S.{0,118}\S", follow.get("lead", "開頭")), "invalid follow_up lead")
+            check_items(follow)
         return
     need(post["kind"] == "list", "kind must be question or list")
-    need("poll" not in post, "lists carry no poll")
-    items = post.get("items", [])
-    need(2 <= len(items) <= 5, "lists need 2-5 offers")
-    need(all(set(i) == {"id", "reason"} and i["reason"].strip() for i in items), "every offer needs a reason")
-    need(len({i["id"] for i in items}) == len(items), "repeated offer")
-    need(date.fromisoformat(post["facts_checked_on"]).isoformat() <= post["date"], "facts checked too late")
+    need(not {"poll", "follow_up"} & set(post), "lists carry no poll or follow_up")
+    check_items(post)
     if under := post.get("also_under"):
         need(earlier.get(under, {}).get("kind") == "question", "also_under must name an earlier question")
 
@@ -117,20 +126,23 @@ def queued_post(now: datetime) -> dict | None:
     return None
 
 
-def build(entry: dict, queue: list[dict], now: datetime) -> dict:
+def pick_offers(source: dict, now: datetime) -> list[dict]:
     """Raise if an offer or a fact has expired.
 
-    Lists use the last complete catalog review, because a private daily list may cover only some offers.
+    This uses the last complete catalog review, because a private daily list may cover only some offers.
     """
+    if now.astimezone(TAIPEI).date() - date.fromisoformat(source["facts_checked_on"]) > FACTS_MAX_AGE:
+        raise ValueError("Recheck the prices and sales counts.")
+    offers = {p["id"]: p for p in reviewed_catalog(load_catalog(), now)["products"]}
+    if closed := [i["id"] for i in source["items"] if i["id"] not in offers]:
+        raise ValueError(f"{len(closed)} offers are closed or unknown.")
+    return [{**offers[i["id"]], "reason": i["reason"]} for i in source["items"]]
+
+
+def build(entry: dict, queue: list[dict], now: datetime) -> dict:
+    """Raise if a list has expired. A question still goes out without an expired product reply."""
     today = now.astimezone(TAIPEI).date()
-    products = []
-    if entry["kind"] == "list":
-        if today - date.fromisoformat(entry["facts_checked_on"]) > FACTS_MAX_AGE:
-            raise ValueError("Recheck the prices and sales counts in today's list.")
-        offers = {p["id"]: p for p in reviewed_catalog(load_catalog(), now)["products"]}
-        if closed := [i["id"] for i in entry["items"] if i["id"] not in offers]:
-            raise ValueError(f"{len(closed)} offers in today's list are closed or unknown.")
-        products = [{**offers[i["id"]], "reason": i["reason"]} for i in entry["items"]]
+    products = pick_offers(entry, now) if entry["kind"] == "list" else []
     post = {
         "id": f"daily-{today}", "caption_source": "queue", "kind": entry["kind"], "style": entry["style"],
         "caption": entry["text"],
@@ -143,6 +155,11 @@ def build(entry: dict, queue: list[dict], now: datetime) -> dict:
         post["image"] = {"url": image_url(entry["image"]), "alt": entry["alt"]}
     if "also_under" in entry:
         post["also_under"] = next(p["text"] for p in queue if p["date"] == entry["also_under"])
+    if follow := entry.get("follow_up"):
+        try:
+            post["follow_up"] = {"lead": follow.get("lead", ""), "products": pick_offers(follow, now)}
+        except ValueError as exc:
+            print(f"::warning::{entry['date']} 的商品留言無法使用，只發提問。{exc}")
     return post
 
 
@@ -165,7 +182,7 @@ def upcoming(today: date) -> list[dict]:
 def probe(posts: list[dict]) -> bool:
     """Ask Threads to accept every upcoming post privately. Nothing is published."""
     from scripts.affiliate_preflight import recent_posts
-    from scripts.publisher_run import build_reply, extras
+    from scripts.publisher_run import build_follow_up, build_reply, extras
     from scripts.threads_publisher import ThreadsPublishError, create_container
 
     parent = str(recent_posts()[0]["id"])
@@ -173,7 +190,7 @@ def probe(posts: list[dict]) -> bool:
     for post in posts:
         try:
             create_container(post["caption"], **extras(post))
-            if reply := build_reply(post):
+            for reply in filter(None, (build_reply(post), build_follow_up(post))):
                 create_container(reply, reply_to=parent)
         except ThreadsPublishError as exc:
             accepted = False
@@ -184,7 +201,7 @@ def probe(posts: list[dict]) -> bool:
 
 
 def main() -> None:
-    from scripts.publisher_run import build_reply
+    from scripts.publisher_run import build_follow_up, build_reply
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--probe", action="store_true", help="Create unpublished containers for each post")
@@ -200,6 +217,8 @@ def main() -> None:
             print(f"[{post['image']['url']}]")
         if reply := build_reply(post):
             print(f"--- reply ({len(reply)} characters)\n{reply}")
+        if reply := build_follow_up(post):
+            print(f"--- one hour later ({len(reply)} characters)\n{reply}")
         print()
 
 

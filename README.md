@@ -172,8 +172,11 @@ in order, only once, and also replace a list that has expired. Reordering approv
 moving them between dates and changing `post_at` is how the plan follows the results. Every
 post has a `style`, so results can be compared.
 
-* `question` asks something people want to answer. It has no links, and may have a `poll`
-  with 2–4 options.
+* `question` asks something people want to answer. It starts without links, and may have a
+  `poll` with 2–4 options. A dated question may have a `follow_up` with 2–5 offers and an
+  optional `lead`. A separate job adds them below the question one hour later, with the same
+  disclosure as a list. If its offers or facts have expired, only the question goes out.
+  To add them by hand once, run the workflow with `product_reply` and the confirmation.
 * `list` answers with 2–5 offers. The main text points to the reply, which discloses the
   commission. An `image` from `site/cards/` is optional and needs an `alt` text. Prices and
   sales counts come from the product pages on `facts_checked_on` and expire after seven days.
