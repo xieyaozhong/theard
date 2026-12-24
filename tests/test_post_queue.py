@@ -173,6 +173,19 @@ class SendingTests(QueueCase):
             with self.assertRaises(ThreadsPublishError):
                 threads_publisher.create_container("測試", image=bad)
 
+    def test_refused_reply_is_tried_again_without_a_second_main_post(self):
+        self.use(offers(1))
+        ready = [{"id": "1"}, {"status": "FINISHED"}, {"id": "2"}]
+        self.send.side_effect = ready + [ThreadsPublishError("HTTP 400")] * 2 + ready
+        self.assertEqual(publisher_run.send_pair(post_queue.queued_post(evening(offers(1)["date"])), [])["reply"], {"id": "2"})
+        self.assertEqual([endpoint for endpoint, _ in self.writes()],
+                         ["threads", "threads_publish", "threads", "threads", "threads", "threads_publish"])
+        for error in (["HTTP 400"] * 3, ["Network failure"]):
+            with self.subTest(error=error):
+                self.send.side_effect = ready + [ThreadsPublishError(e) for e in error]
+                with self.assertRaisesRegex(ThreadsPublishError, "is live"):
+                    publisher_run.send_pair(post_queue.queued_post(evening(offers(1)["date"])), [])
+
     def test_probe_reports_each_refused_post_and_never_publishes(self):
         self.use(question(1), offers(2))
         self.enterContext(patch.object(affiliate_preflight, "recent_posts", return_value=[{"id": "9"}]))

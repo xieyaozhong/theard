@@ -93,9 +93,9 @@ def create_container(text: str, *, reply_to: str | None = None, topic_tag: str |
             raise ContainerRefused(str(exc)) from None
         raise
     # No write retries. A timeout may mean the server already accepted the request.
-    for attempt in range(5):
-        if attempt:
-            time.sleep(60)
+    # Text is usually ready within seconds, and a quick reply keeps the offers next to a new post.
+    for pause in (0, 10, 20, 30, 60, 60, 60):
+        time.sleep(pause)
         status = get_json(cid, {"fields": "status"}).get("status")
         if status == "FINISHED":
             return cid
