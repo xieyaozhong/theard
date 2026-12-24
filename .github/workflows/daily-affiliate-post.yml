@@ -2,8 +2,8 @@ name: Daily affiliate Threads post
 
 on:
   schedule:
-    # Posts go out at 20:30 Taipei. GitHub usually starts these runs 6-8 hours late and drops some,
-    # so four are queued. Early ones wait for 20:30 and late ones post at once, until 23:45.
+    # Posts go out at `post_at` in data/post-queue.json. GitHub usually starts these runs 6-8 hours
+    # late and drops some, so four are queued. Early ones wait and late ones post at once, until 23:45.
     # The planner never posts twice on one Taipei date.
     - cron: '30 4 * * *'   # 12:30 Taipei, normally begins around 18:00-20:00
     - cron: '7 6 * * *'    # 14:07 Taipei
@@ -22,7 +22,12 @@ on:
         default: false
         type: boolean
       publish_now:
-        description: 'Real publishing only: post immediately instead of at 20:30 Taipei'
+        description: 'Real publishing only: post immediately instead of at the evening time'
+        required: false
+        default: false
+        type: boolean
+      product_reply:
+        description: 'Only add the reviewed offers below today''s published question'
         required: false
         default: false
         type: boolean
@@ -38,7 +43,7 @@ jobs:
   # A separate job, so waiting never blocks other runs that use the Threads account.
   wait-for-evening:
     # Scheduled publishing is opt-in; adding an access token alone cannot activate it.
-    if: github.event_name != 'schedule' || vars.THREADS_AUTO_PUBLISH == 'true'
+    if: (github.event_name != 'schedule' || vars.THREADS_AUTO_PUBLISH == 'true') && !inputs.product_reply
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
@@ -53,7 +58,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Hold early publishing runs until 20:30 Taipei
+      - name: Hold early publishing runs until the evening posting time
         if: github.event_name == 'schedule' || (!inputs.dry_run && !inputs.probe_reply && !inputs.publish_now)
         run: python3 -m scripts.evening_slot
 
@@ -64,6 +69,8 @@ jobs:
     concurrency:
       group: theard-threads-publish
       cancel-in-progress: false
+    outputs:
+      follow_up: ${{ steps.publish.outputs.follow_up }}
     env:
       THEARD_TREND_MODE: '1'
       THEARD_REQUIRE_DAILY_OFFERS: '1'
@@ -136,6 +143,7 @@ jobs:
           python -m scripts.post_queue --probe
 
       - name: Publish one Threads post with its disclosed offers
+        id: publish
         if: steps.plan.outputs.ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run && !inputs.probe_reply))
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
@@ -153,3 +161,41 @@ jobs:
           fi
           echo "::notice::$result"
           echo "## $result" >> "$GITHUB_STEP_SUMMARY"
+
+  # A question gets its first hour without links. This job then adds the reviewed offers, once.
+  product-reply:
+    needs: prepare-and-publish
+    if: ${{ !cancelled() && (needs.prepare-and-publish.outputs.follow_up == 'true' || inputs.product_reply) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - name: Require manual publish confirmation
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          CONFIRMATION: ${{ inputs.confirm }}
+        run: test "$CONFIRMATION" = "PUBLISH_THREADS_NOW"
+
+      - name: Checkout the newest reviewed posts
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Verify Threads account
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_EXPECTED_USERNAME: ${{ vars.THREADS_EXPECTED_USERNAME }}
+        run: |
+          test -n "$THREADS_EXPECTED_USERNAME" || { echo "Configure THREADS_EXPECTED_USERNAME before publishing"; exit 1; }
+          python scripts/threads_connection.py
+
+      - name: Add the offers one hour after the question
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python -m scripts.follow_up

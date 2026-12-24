@@ -64,12 +64,13 @@ def _fills_a_scene(catalog: dict) -> bool:
     return len({p["category"] for p in catalog["products"]}) >= 4
 
 
-def _question_today(now: datetime) -> bool:
-    """Lists need offers. Questions do not."""
-    from scripts.post_queue import load_queue
+def _question_ready(now: datetime) -> bool:
+    """Lists need offers. Questions, which also stand in for lists and unplanned days, do not."""
+    from scripts.post_queue import load_posts
 
     today = now.astimezone(TAIPEI).date().isoformat()
-    return any(p["date"] == today and p["kind"] == "question" for p in load_queue())
+    dated, reserve = load_posts()
+    return bool(reserve) or any(p["date"] == today and p["kind"] == "question" for p in dated)
 
 
 def prepare(now: datetime, raw: str) -> bool:
@@ -107,9 +108,9 @@ def prepare(now: datetime, raw: str) -> bool:
                             "留言會提醒讀者以商品頁為準。")
             else:
                 message += "商品總表也未滿四種可搭配的品項。"
-    if choice is None and _question_today(now):
+    if choice is None and _question_ready(now):
         choice = {"question": now.astimezone(TAIPEI).date().isoformat()}
-        message += "今天排定的是提問，不需要商品，照常發文。"
+        message = "::warning::" + message + "今天改發不需要商品的提問。"
     ready = choice is not None
     if not ready:
         message += "已停止發文。"

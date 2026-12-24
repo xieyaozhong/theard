@@ -158,18 +158,25 @@ Performance automation and publishing authorization remain separate. A product r
 ### Daily Threads publishing
 
 The GitHub Actions workflow `daily-affiliate-post.yml` publishes at most one post per
-Taipei date, at 20:30 Asia/Taipei. GitHub often starts cron runs 6–8 hours late or drops
-them, so four runs are queued each day. Runs that start from 15:00 wait for 20:30, and late
-ones publish at once until 23:45. A run stops when a daily post already exists that day.
-Manual publishing follows the same hours unless `publish_now` is enabled.
+Taipei date, at the time in `post_at` of `data/post-queue.json` (20:30 Asia/Taipei). GitHub
+often starts cron runs 6–8 hours late or drops them, so four runs are queued each day. Runs
+that start up to five and a half hours early wait, and late ones publish at once until 23:45.
+A run stops when a daily post already exists that day. Manual publishing follows the same
+hours unless `publish_now` is enabled.
 
 #### Reviewed posts: questions first, then lists
 
-`data/post-queue.json` holds one reviewed post per date. Its owner approves every text
-before it is merged.
+`data/post-queue.json` holds the reviewed posts. Its owner approves every text before it is
+merged. `posts` have fixed dates. `reserve` holds questions for the other days: they are used
+in order, only once, and also replace a list that has expired. Reordering approved posts,
+moving them between dates and changing `post_at` is how the plan follows the results. Every
+post has a `style`, so results can be compared.
 
-* `question` asks something people want to answer. It has no links, and may have a `poll`
-  with 2–4 options.
+* `question` asks something people want to answer. It starts without links, and may have a
+  `poll` with 2–4 options. A dated question may have a `follow_up` with 2–5 offers and an
+  optional `lead`. A separate job adds them below the question one hour later, with the same
+  disclosure as a list. If its offers or facts have expired, only the question goes out.
+  To add them by hand once, run the workflow with `product_reply` and the confirmation.
 * `list` answers with 2–5 offers. The main text points to the reply, which discloses the
   commission. An `image` from `site/cards/` is optional and needs an `alt` text. Prices and
   sales counts come from the product pages on `facts_checked_on` and expire after seven days.
@@ -179,18 +186,18 @@ Run `python -m scripts.post_queue` to read every upcoming post and reply exactly
 published. `tools/cards/render.mjs` draws the cards. Keep past entries and their images,
 because the daily check recognizes published posts by their first line.
 
-If Threads refuses an image or a topic, the post goes out without it. If a planned list has a
-closed offer or outdated facts, or no post is planned, the run uses a trend post instead.
+If Threads refuses an image or a topic, the post goes out without it. Results are never
+stored in this public repository.
 
 #### Fallback: trend posts
 
-A trend run ranks Taiwan Google Trends and Google News items from the last 24 hours, then
-matches a reviewed Traditional Chinese scene to four distinct needs in the Shopee catalog.
-The main post carries one Threads topic (`tag` in `scripts/affiliate_scenes.py`), chosen
-from communities and topics that exist on Threads. If Threads refuses the topic, the post
-goes out without it. The reply explains each choice and discloses commission. The job
-summary records the evidence, catalog date, topic, caption and reply. No news or seller
-copy is posted.
+When the reserve is used up, a trend run ranks Taiwan Google Trends and Google News
+items from the last 24 hours, then matches a reviewed Traditional Chinese scene to four
+distinct needs in the Shopee catalog. The main post carries one Threads topic (`tag` in
+`scripts/affiliate_scenes.py`), chosen from communities and topics that exist on
+Threads. If Threads refuses the topic, the post goes out without it. The reply explains
+each choice and discloses commission. The job summary records the evidence, catalog
+date, topic, caption and reply. No news or seller copy is posted.
 
 One direct search trend or at least two relevant headlines qualify. The planner
 weighs freshness, search volume, corroboration and recent use. It skips a day if
