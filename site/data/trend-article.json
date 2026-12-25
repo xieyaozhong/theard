@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-25T02:50:25+08:00",
+  "generated_at": "2026-12-25T09:23:37+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "402 pts / 867 comments",
+      "score": 95,
+      "traffic": "665 pts / 1013 comments",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "877 pts / 521 comments",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Shellvetica",
+      "title": "Open-source AI backers are organizing for a Washington fight",
       "source": "HACKER NEWS",
       "score": 93,
-      "traffic": "1275 pts / 163 comments",
-      "url": "https://eieio.games/shellvetica/",
+      "traffic": "962 pts / 354 comments",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tell HN: Merry Christmas",
+      "title": "Getting Started with Open Models",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "409 pts / 120 comments",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "score": 90,
+      "traffic": "663 pts / 91 comments",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "248 pts / 112 comments",
+      "score": 90,
+      "traffic": "406 pts / 196 comments",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "鄭朝方",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "170 pts / 299 comments",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "表 二 併 表 三",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
+      "score": 88,
+      "traffic": "5000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title": "Backdoor in upstream anacron since Dec 2025",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "96 pts / 8 comments",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 88,
+      "traffic": "289 pts / 63 comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "63 pts / 6 comments",
+      "score": 87,
+      "traffic": "187 pts / 82 comments",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "swift",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
-      "context": "Chiefs workers reportedly receive holiday bonus from Taylor Swift"
-    },
-    {
-      "title": "李稻葵",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "https://www.worldjournal.com/wj/story/121343/9959931",
-      "context": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由"
-    },
-    {
-      "title": "習近平",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
-      "url": "http://j.people.com.cn/n3/2026/1222/c94474-20531790.html",
-      "context": "香港特区の李家超行政長官が習近平国家主席に活動状況を報告"
-    },
-    {
-      "title": "Getting Started with Open Models",
+      "title": "Show HN: Say Sans – see how English sounds",
       "source": "HACKER NEWS",
-      "score": 79,
-      "traffic": "35 pts / 4 comments",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 87,
+      "traffic": "156 pts / 88 comments",
+      "url": "https://adam.am/saysans/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "An Ode to Header Files",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "107 pts / 72 comments",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "新聞",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://www.sanin-chuo.co.jp/articles/-/1141499",
+      "context": "新年へクジラ模型、ほこり落とし"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "120 pts / 28 comments",
+      "url": "https://calif.io/research/airdrop",
       "context": "High-engagement technology discussion"
     }
   ],
@@ -137,15 +137,15 @@
       ]
     },
     {
-      "topic": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "topic": "Open-source AI backers are organizing for a Washington fight",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Jensen Huang says Nvidia will now be a frontier AI model company」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Open-source AI backers are organizing for a Washington fight」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Jensen Huang says Nvidia will now be a frontier AI model company」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Open-source AI backers are organizing for a Washington fight」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
         }
       ]
     },
     {
-      "topic": "Shellvetica",
+      "topic": "Getting Started with Open Models",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Shellvetica」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Getting Started with Open Models」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Shellvetica」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Getting Started with Open Models」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/"
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
         }
       ]
     }
