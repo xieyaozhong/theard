@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:42:17+08:00",
+  "generated_at": "2026-12-27T05:56:53+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
@@ -7,96 +7,96 @@
       "source": "GOOGLE TRENDS / TW",
       "score": 96,
       "traffic": "100000+",
-      "url": "https://news.ebc.net.tw/news/living/587710",
-      "context": "壯觀！寒流冰封東亞 明轉乾冷圖表一次看懂"
+      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%AF%92%E6%B5%81%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%8F%B0%E3%80%8C%E9%9D%9E%E5%B8%B8%E5%86%B7%E3%80%8D%E6%B8%85%E6%99%A8%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A26%E2%84%83-%E5%85%83%E6%97%A6%E5%8F%88%E6%9C%89%E5%86%B7%E6%B0%A3%E5%9C%98-103153368.html",
+      "context": "明天天氣寒流影響全台「非常冷」清晨低溫下探6℃ 元旦又有冷氣團"
     },
     {
-      "title": "Freenet 1.0",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1331 pts / 487 comments",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "End of an Era",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "826 pts / 694 comments",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Everyone is building something and no one is using anything",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "391 pts / 288 comments",
+      "score": 95,
+      "traffic": "1020 pts / 747 comments",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "205 pts / 105 comments",
-      "url": "https://namios.dev/#",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "227 pts / 72 comments",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "166 pts / 70 comments",
+      "score": 91,
+      "traffic": "592 pts / 241 comments",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "180 pts / 51 comments",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "score": 89,
+      "traffic": "184 pts / 232 comments",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "title": "Simpler, Faster, Alternative to Nix",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "92 pts / 88 comments",
-      "url": "https://news.ycombinator.com/item?id=51061126",
+      "score": 89,
+      "traffic": "285 pts / 141 comments",
+      "url": "https://namios.dev/#",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "127 pts / 88 comments",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "traffic": "190 pts / 35 comments",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "line 綁 定",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://www.storm.mg/lifestyle/11194152",
-      "context": "LINE不能用了！官方宣布1/1起「帳號直接刪除」無法傳訊息打電話，1 類人服務全面終止"
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "143 pts / 69 comments",
+      "url": "https://roughlyhere.com/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.stock.yahoo.com/news/%E5%86%B7%E5%86%B7%E5%86%AC%E5%A4%9C%E6%83%B3%E9%9D%A0%E4%B8%AD%E7%8D%8E%E6%9A%96%E5%BF%83-%E4%BB%8A%E5%BD%A9539%E4%BB%8A%E6%99%9A%E9%96%8B%E7%8D%8E-%E5%B9%B8%E9%81%8B%E8%99%9F%E7%A2%BC%E5%BF%AB%E4%BE%86%E5%B0%8D-132500408.html",
-      "context": "冷冷冬夜想靠中獎暖心！今彩539今晚開獎 幸運號碼快來對"
+      "traffic": "108 pts / 32 comments",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "114 pts / 17 comments",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "巫師 對 拓荒者",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910187",
+      "context": "Wizards 123-113 Trail Blazers (Dec 26, 2026) Game Recap"
+    },
+    {
+      "title": "We Built the Saturn V",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "64 pts / 19 comments",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "35 pts / 22 comments",
+      "url": "https://rysana.com/ftlc",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
@@ -109,7 +109,7 @@
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議」推到更高的注意力位置。壯觀！寒流冰封東亞 明轉乾冷圖表一次看懂。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議」推到更高的注意力位置。明天天氣寒流影響全台「非常冷」清晨低溫下探6℃ 元旦又有冷氣團。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -132,20 +132,20 @@
         {
           "source": "GOOGLE TRENDS / TW",
           "title": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
-          "url": "https://news.ebc.net.tw/news/living/587710"
+          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%AF%92%E6%B5%81%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%8F%B0%E3%80%8C%E9%9D%9E%E5%B8%B8%E5%86%B7%E3%80%8D%E6%B8%85%E6%99%A8%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A26%E2%84%83-%E5%85%83%E6%97%A6%E5%8F%88%E6%9C%89%E5%86%B7%E6%B0%A3%E5%9C%98-103153368.html"
         }
       ]
     },
     {
-      "topic": "Freenet 1.0",
+      "topic": "Tell HN: Everyone is building something and no one is using anything",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Freenet 1.0」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: Everyone is building something and no one is using anything」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Freenet 1.0」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: Everyone is building something and no one is using anything」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Freenet 1.0",
-          "url": "https://freenet.org/about/news/freenet-1-0/"
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881"
         }
       ]
     },
     {
-      "topic": "End of an Era",
+      "topic": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「End of an Era」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Frontier AI arrives in laptop-sized open models approximately 11 months later」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「End of an Era」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Frontier AI arrives in laptop-sized open models approximately 11 months later」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "End of an Era",
-          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
         }
       ]
     }
