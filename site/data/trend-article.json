@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-26T02:45:37+08:00",
+  "generated_at": "2026-12-26T09:14:52+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "title": "Freenet 1.0",
       "source": "HACKER NEWS",
       "score": 92,
-      "traffic": "668 pts / 275 comments",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Found a backdoor on my NixOS laptop",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "354 pts / 224 comments",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "traffic": "699 pts / 235 comments",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "The Grug Brained Developer (2022)",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "435 pts / 145 comments",
+      "score": 91,
+      "traffic": "573 pts / 188 comments",
       "url": "https://grugbrain.dev/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "139 pts / 288 comments",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Inference Cooperative",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "194 pts / 114 comments",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "142 pts / 101 comments",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "尼克 對 馬刺",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tw.sports.yahoo.com/news/nba%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1226-%E8%81%96%E8%AA%95%E5%A4%A7%E8%B3%BD%E9%A6%96%E7%A7%80-%E9%A6%AC%E5%88%BA%E6%8C%9F%E9%80%A3%E5%8B%9D%E5%88%B0%E8%A8%AA%E7%9B%BC%E5%8A%9B%E5%A3%93%E7%96%B2%E5%BC%B1%E5%B0%BC%E5%85%8B%E6%90%8F%E5%A5%BD%E5%BD%A9%E9%A0%AD-102901471.html",
-      "context": "NBA運彩分析》12/26 聖誕大賽首秀 馬刺挟連勝到訪盼力壓疲弱尼克搏好彩頭"
-    },
-    {
-      "title": "Inference Cooperative is AI under users' control",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "129 pts / 40 comments",
+      "traffic": "286 pts / 110 comments",
       "url": "https://docs.inference.coop/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "title": "美國擬簽署現代化出口管制法案並收緊ai晶片限制對中國股市有何最新影響?",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "106 pts / 49 comments",
+      "url": "https://github.com/daedlock/hyperbox",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "89 pts / 54 comments",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "军公教",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
+    },
+    {
+      "title": "Post-Millennium Problem 1",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "110 pts / 28 comments",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "traffic": "101 pts / 37 comments",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Christmas HN Edition?",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "74 pts / 26 comments",
-      "url": "https://news.ycombinator.com/item?id=51050983",
+      "traffic": "117 pts / 4 comments",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "nba直播",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://m.igao7.com/index.php/answer/42529636.html",
-      "context": "勇士vs太阳直播在线观看直播_无插件观看_高清流畅_24直播网"
-    },
-    {
-      "title": "储蓄",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://cn.inform.kz/news/min2935-d8710890/",
-      "context": "哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈"
-    },
-    {
-      "title": "王祖賢",
+      "title": "半導體",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "70 pts / 19 comments",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Opus disagreed with my decisions changed my project and lied about it",
+      "topic": "Freenet 1.0",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Opus disagreed with my decisions changed my project and lied about it」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Freenet 1.0」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Opus disagreed with my decisions changed my project and lied about it」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Freenet 1.0」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,51 +131,15 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Opus disagreed with my decisions changed my project and lied about it",
-          "url": "https://twitter.com/ky__zo/status/2136193907243286847"
-        }
-      ]
-    },
-    {
-      "topic": "Found a backdoor on my NixOS laptop",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「Found a backdoor on my NixOS laptop」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Found a backdoor on my NixOS laptop」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Found a backdoor on my NixOS laptop",
-          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/"
         }
       ]
     },
     {
       "topic": "The Grug Brained Developer (2022)",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
+      "angle": "TECH × ECONOMICS",
       "title": "當「The Grug Brained Developer (2022)」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -205,6 +169,42 @@
           "source": "HACKER NEWS",
           "title": "The Grug Brained Developer (2022)",
           "url": "https://grugbrain.dev/"
+        }
+      ]
+    },
+    {
+      "topic": "Ask HN: What fiction books have you been reading in 2026?",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Ask HN: What fiction books have you been reading in 2026?」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Ask HN: What fiction books have you been reading in 2026?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147"
         }
       ]
     }
