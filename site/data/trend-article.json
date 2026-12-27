@@ -1,73 +1,81 @@
 {
-  "generated_at": "2026-12-27T21:28:01+08:00",
+  "generated_at": "2026-12-28T03:50:27+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "明天的天氣",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 95,
-      "traffic": "50000+",
-      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html",
-      "context": "明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團"
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title": "New Collision Attacks on SHA-512",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1091 pts / 428 comments",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 90,
+      "traffic": "434 pts / 145 comments",
+      "url": "https://eprint.iacr.org/2026/3595",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "398 pts / 30 comments",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "score": 89,
+      "traffic": "333 pts / 149 comments",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "201 pts / 129 comments",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "126 pts / 182 comments",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "score": 89,
+      "traffic": "251 pts / 173 comments",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "129 pts / 60 comments",
+      "score": 89,
+      "traffic": "363 pts / 149 comments",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "273 pts / 75 comments",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "220 pts / 49 comments",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "176 pts / 38 comments",
+      "score": 87,
+      "traffic": "238 pts / 46 comments",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "cuaca besok",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://www.cnnindonesia.com/tv/20261227172038-407-1443377/video-traveling-saat-musim-hujan-apa-saja-yang-harus-disiapkan",
-      "context": "VIDEO: Traveling Saat Musim Hujan, Apa Saja yang Harus Disiapkan?"
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "226 pts / 33 comments",
+      "url": "https://tinyapps.org/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "輝達",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "126 pts / 69 comments",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "渣打 銀行",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
@@ -75,41 +83,33 @@
       "context": ""
     },
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "144 pts / 38 comments",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "weather tomorrow",
+      "title": "曼聯 對 諾丁漢森林",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://travel.yahoo.com/advice/article/a-powerful-noreaster-could-disrupt-flights-monday-and-tuesday-heres-what-to-do-if-yours-is-delayed-or-canceled-231711128.html",
-      "context": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled."
+      "url": "https://tw.sports.yahoo.com/news/%E8%B6%B3%E7%90%83%E9%81%8B%E5%BD%A9%E5%88%86%E6%9E%90%E3%80%8B1228-%E6%9B%BC%E8%81%AF%E5%82%B7%E5%85%B5%E6%BB%BF%E7%87%9F%E4%BB%8D%E5%9C%A8%E9%99%8D%E7%B4%9A%E5%8D%80%E6%8E%99%E6%89%8E-%E6%A3%AE%E6%9E%97delap%E7%8B%80%E6%85%8B%E7%81%AB%E7%87%99-082540715.html",
+      "context": "足球運彩分析》12/28 曼聯傷兵滿營仍在降級區掙扎 森林Delap狀態火燙"
     },
     {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "89 pts / 32 comments",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "score": 83,
+      "traffic": "82 pts / 29 comments",
+      "url": "https://github.com/LewisOrton/tailremote",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "明天的天氣",
+      "topic": "New Collision Attacks on SHA-512",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「明天的天氣」開始升溫，我們真正該看的不是熱度",
+      "title": "當「New Collision Attacks on SHA-512」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「明天的天氣」推到更高的注意力位置。明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「New Collision Attacks on SHA-512」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "明天的天氣",
-          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html"
+          "source": "HACKER NEWS",
+          "title": "New Collision Attacks on SHA-512",
+          "url": "https://eprint.iacr.org/2026/3595"
         }
       ]
     },
     {
-      "topic": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "topic": "Pulling Up the Ladder, Locking Down the Future",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Frontier AI arrives in laptop-sized open models approximately 11 months later」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Pulling Up the Ladder, Locking Down the Future」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Frontier AI arrives in laptop-sized open models approximately 11 months later」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Pulling Up the Ladder, Locking Down the Future」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+          "title": "Pulling Up the Ladder, Locking Down the Future",
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
         }
       ]
     },
     {
-      "topic": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "topic": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Filling arbitrary shapes with non-overlapping procedural floral patterns」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Filling arbitrary shapes with non-overlapping procedural floral patterns」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
         }
       ]
     }
