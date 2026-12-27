@@ -1,151 +1,115 @@
 {
-  "generated_at": "2026-12-27T13:53:30+08:00",
+  "generated_at": "2026-12-27T21:28:01+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1535 pts / 1085 comments",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "寒流",
+      "title": "明天的天氣",
       "source": "GOOGLE TRENDS / TW",
       "score": 95,
       "traffic": "50000+",
-      "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html",
-      "context": "寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨"
+      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html",
+      "context": "明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團"
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "915 pts / 371 comments",
+      "score": 94,
+      "traffic": "1091 pts / 428 comments",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "164 pts / 43 comments",
-      "url": "https://ukpirateradio.co.uk/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "143 pts / 7 comments",
+      "score": 88,
+      "traffic": "398 pts / 30 comments",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "元旦前夕",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.epochtimes.com/gb/26/12/26/n14914425.htm",
-      "context": "楊肖傑：在中國為什麼聖誕樹活不過聖誕節？"
-    },
-    {
-      "title": "庫珀·弗拉格",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.nba.com/watch/video/fantastic-finish-flagg-fuels-mavs-comeback-vs-suns",
-      "context": "Fantastic Finish: Flagg fuels Mavericks comeback vs. Suns"
-    },
-    {
-      "title": "New Model Decay",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "25 pts / 18 comments",
-      "url": "https://jeremycai.com/writing/new-model-decay",
+      "score": 88,
+      "traffic": "201 pts / 129 comments",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "24 pts / 17 comments",
+      "score": 88,
+      "traffic": "126 pts / 182 comments",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: An ESP32 Car Gauge",
+      "title": "Asahi Linux Progress Linux 7.4",
       "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "39 pts / 12 comments",
-      "url": "https://github.com/zhengnanli/round-gauge",
+      "score": 86,
+      "traffic": "129 pts / 60 comments",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "title": "Dav1d 1.6.0 Concorde",
       "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "44 pts / 9 comments",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "score": 86,
+      "traffic": "176 pts / 38 comments",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
+      "title": "cuaca besok",
       "source": "GOOGLE TRENDS / TW",
-      "score": 79,
-      "traffic": "200+",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://www.cnnindonesia.com/tv/20261227172038-407-1443377/video-traveling-saat-musim-hujan-apa-saja-yang-harus-disiapkan",
+      "context": "VIDEO: Traveling Saat Musim Hujan, Apa Saja yang Harus Disiapkan?"
+    },
+    {
+      "title": "輝達",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "144 pts / 38 comments",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "weather tomorrow",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://travel.yahoo.com/advice/article/a-powerful-noreaster-could-disrupt-flights-monday-and-tuesday-heres-what-to-do-if-yours-is-delayed-or-canceled-231711128.html",
+      "context": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled."
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "89 pts / 32 comments",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Tell HN: Everyone is building something and no one is using anything",
+      "topic": "明天的天氣",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Tell HN: Everyone is building something and no one is using anything」開始升溫，我們真正該看的不是熱度",
+      "title": "當「明天的天氣」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: Everyone is building something and no one is using anything」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Tell HN: Everyone is building something and no one is using anything",
-          "url": "https://news.ycombinator.com/item?id=51061881"
-        }
-      ]
-    },
-    {
-      "topic": "寒流",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
-      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「明天的天氣」推到更高的注意力位置。明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,15 +131,15 @@
       "sources": [
         {
           "source": "GOOGLE TRENDS / TW",
-          "title": "寒流",
-          "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html"
+          "title": "明天的天氣",
+          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html"
         }
       ]
     },
     {
       "topic": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
+      "angle": "TECH × ECONOMICS",
       "title": "當「Frontier AI arrives in laptop-sized open models approximately 11 months later」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -205,6 +169,42 @@
           "source": "HACKER NEWS",
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        }
+      ]
+    },
+    {
+      "topic": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Filling arbitrary shapes with non-overlapping procedural floral patterns」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Filling arbitrary shapes with non-overlapping procedural floral patterns」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
         }
       ]
     }
