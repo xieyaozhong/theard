@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-27T05:56:53+08:00",
+  "generated_at": "2026-12-27T13:53:30+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 96,
-      "traffic": "100000+",
-      "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%AF%92%E6%B5%81%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%8F%B0%E3%80%8C%E9%9D%9E%E5%B8%B8%E5%86%B7%E3%80%8D%E6%B8%85%E6%99%A8%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A26%E2%84%83-%E5%85%83%E6%97%A6%E5%8F%88%E6%9C%89%E5%86%B7%E6%B0%A3%E5%9C%98-103153368.html",
-      "context": "明天天氣寒流影響全台「非常冷」清晨低溫下探6℃ 元旦又有冷氣團"
-    },
-    {
       "title": "Tell HN: Everyone is building something and no one is using anything",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1020 pts / 747 comments",
+      "score": 96,
+      "traffic": "1535 pts / 1085 comments",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "context": "High-engagement technology discussion"
     },
     {
+      "title": "寒流",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 95,
+      "traffic": "50000+",
+      "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html",
+      "context": "寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨"
+    },
+    {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "592 pts / 241 comments",
+      "score": 93,
+      "traffic": "915 pts / 371 comments",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "184 pts / 232 comments",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "285 pts / 141 comments",
-      "url": "https://namios.dev/#",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "190 pts / 35 comments",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "traffic": "164 pts / 43 comments",
+      "url": "https://ukpirateradio.co.uk/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "143 pts / 69 comments",
-      "url": "https://roughlyhere.com/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "108 pts / 32 comments",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "traffic": "143 pts / 7 comments",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "114 pts / 17 comments",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "巫師 對 拓荒者",
+      "title": "元旦前夕",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://www.espn.com/nba/recap/_/gameId/401910187",
-      "context": "Wizards 123-113 Trail Blazers (Dec 26, 2026) Game Recap"
+      "url": "https://www.epochtimes.com/gb/26/12/26/n14914425.htm",
+      "context": "楊肖傑：在中國為什麼聖誕樹活不過聖誕節？"
     },
     {
-      "title": "We Built the Saturn V",
-      "source": "HACKER NEWS",
+      "title": "庫珀·弗拉格",
+      "source": "GOOGLE TRENDS / TW",
       "score": 82,
-      "traffic": "64 pts / 19 comments",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "traffic": "500+",
+      "url": "https://www.nba.com/watch/video/fantastic-finish-flagg-fuels-mavs-comeback-vs-suns",
+      "context": "Fantastic Finish: Flagg fuels Mavericks comeback vs. Suns"
+    },
+    {
+      "title": "New Model Decay",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "25 pts / 18 comments",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "C/C++: Faster Than Light Compiler",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
       "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "35 pts / 22 comments",
-      "url": "https://rysana.com/ftlc",
+      "score": 80,
+      "traffic": "24 pts / 17 comments",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "39 pts / 12 comments",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "44 pts / 9 comments",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 79,
+      "traffic": "200+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     }
   ],
   "articles": [
     {
-      "topic": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議」推到更高的注意力位置。明天天氣寒流影響全台「非常冷」清晨低溫下探6℃ 元旦又有冷氣團。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
-          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%AF%92%E6%B5%81%E5%BD%B1%E9%9F%BF%E5%85%A8%E5%8F%B0%E3%80%8C%E9%9D%9E%E5%B8%B8%E5%86%B7%E3%80%8D%E6%B8%85%E6%99%A8%E4%BD%8E%E6%BA%AB%E4%B8%8B%E6%8E%A26%E2%84%83-%E5%85%83%E6%97%A6%E5%8F%88%E6%9C%89%E5%86%B7%E6%B0%A3%E5%9C%98-103153368.html"
-        }
-      ]
-    },
-    {
       "topic": "Tell HN: Everyone is building something and no one is using anything",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Tell HN: Everyone is building something and no one is using anything」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -169,6 +133,42 @@
           "source": "HACKER NEWS",
           "title": "Tell HN: Everyone is building something and no one is using anything",
           "url": "https://news.ycombinator.com/item?id=51061881"
+        }
+      ]
+    },
+    {
+      "topic": "寒流",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "GOOGLE TRENDS / TW",
+          "title": "寒流",
+          "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html"
         }
       ]
     },
