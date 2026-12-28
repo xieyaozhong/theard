@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-28T19:41:40+08:00",
+  "generated_at": "2026-12-29T06:34:33+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1520 pts / 631 comments",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1599 pts / 453 comments",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "I'm Exhausted",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "734 pts / 312 comments",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "558 pts / 285 comments",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Writing Leads to Thinking",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "466 pts / 110 comments",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "U.S. Has Launched Military Strike on Cuba",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "328 pts / 247 comments",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "142 pts / 362 comments",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "第 三 次 世界 大戰",
+      "title": "寒流",
       "source": "GOOGLE TRENDS / TW",
-      "score": 88,
-      "traffic": "5000+",
-      "url": "https://www.storm.mg/article/11195080",
-      "context": "川普貼文將台灣放在中國之下！學者示警「刻意加1符號」：對台十分不利 | 蔣季容 | 新聞"
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://www.taichung.gov.tw/8868/8872/9962/3438488",
+      "context": "寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康"
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "title": "Time to DeClaude",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "584 pts / 107 comments",
+      "url": "https://de-claude.net/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "380 pts / 166 comments",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "467 pts / 120 comments",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "327 pts / 111 comments",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "496 pts / 89 comments",
+      "url": "https://github.com/fournarin/claymation",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "361 pts / 81 comments",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "162 pts / 65 comments",
-      "url": "https://status.ansible.community",
+      "traffic": "184 pts / 50 comments",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "I Give Up on Games",
+      "title": "The Mind of a DeepSeek Engineer",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "69 pts / 36 comments",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "score": 86,
+      "traffic": "134 pts / 56 comments",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Playing Chess with Astra and Fable",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "78 pts / 29 comments",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "context": "High-engagement technology discussion"
+      "title": "天氣預報",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html",
+      "context": "低溫特報"
     },
     {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "thời tiết",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://tuoitre.vn/thoi-tiet-hom-nay-29-12-bac-bo-ret-dam-vung-nui-cao-co-bang-gia-nam-bo-bi-nang-nong-tro-lai-10026122817370341.htm",
+      "context": "Thời tiết hôm nay 29-12: Bắc Bộ rét đậm, vùng núi cao có băng giá, Nam Bộ bị nắng nóng trở lại"
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "111 pts / 9 comments",
-      "url": "https://it.arizona.edu/incident",
+      "traffic": "68 pts / 36 comments",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Pulling up the ladder, locking down the future",
+      "topic": "寒流",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Pulling up the ladder, locking down the future」開始升溫，我們真正該看的不是熱度",
+      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Pulling up the ladder, locking down the future」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "HACKER NEWS",
-          "title": "Pulling up the ladder, locking down the future",
-          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+          "source": "GOOGLE TRENDS / TW",
+          "title": "寒流",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3438488"
         }
       ]
     },
     {
-      "topic": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "topic": "Time to DeClaude",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Anthropic engineer confirms putting a trojan in Claude Desktop」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Time to DeClaude」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Anthropic engineer confirms putting a trojan in Claude Desktop」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Time to DeClaude」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+          "title": "Time to DeClaude",
+          "url": "https://de-claude.net/"
         }
       ]
     },
     {
-      "topic": "I'm Exhausted",
+      "topic": "Linux man-pages are no longer maintained due to lack of funding",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「I'm Exhausted」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Linux man-pages are no longer maintained due to lack of funding」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「I'm Exhausted」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Linux man-pages are no longer maintained due to lack of funding」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "I'm Exhausted",
-          "url": "https://news.ycombinator.com/item?id=51083345"
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
         }
       ]
     }
