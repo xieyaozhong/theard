@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-28T09:15:25+08:00",
+  "generated_at": "2026-12-28T19:41:40+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Pulling up the ladder, locking down the future",
       "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1001 pts / 463 comments",
+      "score": 95,
+      "traffic": "1520 pts / 631 comments",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "546 pts / 169 comments",
-      "url": "https://eprint.iacr.org/2026/3595",
+      "score": 95,
+      "traffic": "1599 pts / 453 comments",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "title": "I'm Exhausted",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "350 pts / 279 comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 92,
+      "traffic": "734 pts / 312 comments",
+      "url": "https://news.ycombinator.com/item?id=51083345",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "558 pts / 285 comments",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Writing Leads to Thinking",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "449 pts / 180 comments",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "traffic": "466 pts / 110 comments",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title": "U.S. Has Launched Military Strike on Cuba",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "452 pts / 86 comments",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 90,
+      "traffic": "328 pts / 247 comments",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
       "source": "HACKER NEWS",
+      "score": 90,
+      "traffic": "142 pts / 362 comments",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "第 三 次 世界 大戰",
+      "source": "GOOGLE TRENDS / TW",
       "score": 88,
-      "traffic": "323 pts / 66 comments",
-      "url": "https://tinyapps.org/",
-      "context": "High-engagement technology discussion"
+      "traffic": "5000+",
+      "url": "https://www.storm.mg/article/11195080",
+      "context": "川普貼文將台灣放在中國之下！學者示警「刻意加1符號」：對台十分不利 | 蔣季容 | 新聞"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "222 pts / 99 comments",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 86,
+      "traffic": "162 pts / 65 comments",
+      "url": "https://status.ansible.community",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
+      "title": "I Give Up on Games",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "267 pts / 95 comments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "score": 83,
+      "traffic": "69 pts / 36 comments",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "勇士 對 灰狼",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html",
-      "context": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏"
+      "title": "Playing Chess with Astra and Fable",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "78 pts / 29 comments",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "日本股市",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://finance.ettoday.net/news/3295659",
-      "context": "晶片股領跌！日股一度失守6萬點　韓股挫1.5%"
-    },
-    {
-      "title": "請告訴我實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播的最新消息。",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "辭職",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "111 pts / 9 comments",
+      "url": "https://it.arizona.edu/incident",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
@@ -137,15 +137,15 @@
       ]
     },
     {
-      "topic": "New Collision Attacks on SHA-512",
+      "topic": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「New Collision Attacks on SHA-512」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Anthropic engineer confirms putting a trojan in Claude Desktop」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「New Collision Attacks on SHA-512」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Anthropic engineer confirms putting a trojan in Claude Desktop」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "New Collision Attacks on SHA-512",
-          "url": "https://eprint.iacr.org/2026/3595"
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
         }
       ]
     },
     {
-      "topic": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "topic": "I'm Exhausted",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023」開始升溫，我們真正該看的不是熱度",
+      "title": "當「I'm Exhausted」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「I'm Exhausted」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+          "title": "I'm Exhausted",
+          "url": "https://news.ycombinator.com/item?id=51083345"
         }
       ]
     }
