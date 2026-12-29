@@ -2,10 +2,11 @@ name: Daily affiliate Threads post
 
 on:
   schedule:
-    # Posts go out at `post_at` in data/post-queue.json. GitHub usually starts these runs 6-8 hours
-    # late and drops some, so four are queued. Early ones wait and late ones post at once, until 23:45.
+    # Posts go out at `post_at` in data/post-queue.json. GitHub usually starts these runs 6-10 hours
+    # late and drops some, so five are queued. Early ones wait and late ones post at once, until 23:45.
     # The planner never posts twice on one Taipei date.
-    - cron: '30 4 * * *'   # 12:30 Taipei, normally begins around 18:00-20:00
+    - cron: '30 2 * * *'   # 10:30 Taipei, normally begins around 16:30-20:30
+    - cron: '30 4 * * *'   # 12:30 Taipei
     - cron: '7 6 * * *'    # 14:07 Taipei
     - cron: '11 9 * * *'   # 17:11 Taipei
     - cron: '23 12 * * *'  # 20:23 Taipei

@@ -159,7 +159,7 @@ Performance automation and publishing authorization remain separate. A product r
 
 The GitHub Actions workflow `daily-affiliate-post.yml` publishes at most one post per
 Taipei date, at the time in `post_at` of `data/post-queue.json` (20:30 Asia/Taipei). GitHub
-often starts cron runs 6–8 hours late or drops them, so four runs are queued each day. Runs
+often starts cron runs 6–10 hours late or drops them, so five runs are queued each day. Runs
 that start up to five and a half hours early wait, and late ones publish at once until 23:45.
 A run stops when a daily post already exists that day. Manual publishing follows the same
 hours unless `publish_now` is enabled.
