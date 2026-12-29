@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-30T01:19:37+08:00",
+  "generated_at": "2026-12-30T07:43:39+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "請告訴我本週三與跨年夜的最新天氣預報,包括各地氣溫變化與降雨機率。",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "HACKER NEWS",
       "score": 95,
-      "traffic": "50000+",
-      "url": "https://udn.com/news/story/7266/9969458",
-      "context": "跨年倒數水氣也到了！氣溫圖北台灣一路降 冷氣團南侵「完美包覆連假三天」"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1013 pts / 705 comments",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "745 pts / 421 comments",
+      "traffic": "1459 pts / 739 comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "495 pts / 266 comments",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "traffic": "538 pts / 194 comments",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "title": "Europe's Electricity, Live",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "372 pts / 175 comments",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "score": 91,
+      "traffic": "532 pts / 222 comments",
+      "url": "https://380kv.eu/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "title": "Ask HN: Best short but information dense books?",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "158 pts / 109 comments",
-      "url": "https://github.com/constantterm/gln",
+      "score": 88,
+      "traffic": "192 pts / 145 comments",
+      "url": "https://news.ycombinator.com/item?id=51109767",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "223 pts / 49 comments",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title": "Why is everyone making the same game?",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "126 pts / 36 comments",
-      "url": "https://github.com/simeronAI/marlin",
+      "traffic": "127 pts / 45 comments",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "109 pts / 52 comments",
-      "url": "https://kantiai.com/",
+      "traffic": "118 pts / 48 comments",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "121 pts / 19 comments",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "全台近期發生多起心肺驟停送醫案件的最新統計數據與醫師建議的低溫保暖注意事項為何?",
+      "title": "公職 人員",
       "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
+      "score": 84,
+      "traffic": "1000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "黃立行",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "120 pts / 21 comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "108 pts / 10 comments",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "新聞",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://tw.news.yahoo.com/%E9%BA%BB%E5%90%89%E5%A4%A7%E5%93%A5%E6%9B%9D%E5%BC%9F%E5%BC%9F%E8%BF%91%E6%B3%81-%E9%BB%83%E7%AB%8B%E8%A1%8C%E5%8F%B0%E7%BE%8E%E5%85%A9%E5%9C%B0%E7%88%BD%E9%81%8E%E9%80%80%E4%BC%91%E7%94%9F%E6%B4%BB-103847659.html",
-      "context": "麻吉大哥曝弟弟近況 黃立行台美兩地爽過退休生活"
+      "url": "https://news.yahoo.co.jp/pickup/6608071",
+      "context": "新聞販売店火災 5人目の遺体発見"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "48 pts / 14 comments",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "41 pts / 8 comments",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "請告訴我本週三與跨年夜的最新天氣預報,包括各地氣溫變化與降雨機率。",
+      "topic": "Unauthorized exfiltration from a testing environment",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「請告訴我本週三與跨年夜的最新天氣預報,包括各地氣溫變化與降雨機率。」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Unauthorized exfiltration from a testing environment」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「請告訴我本週三與跨年夜的最新天氣預報,包括各地氣溫變化與降雨機率。」推到更高的注意力位置。跨年倒數水氣也到了！氣溫圖北台灣一路降 冷氣團南侵「完美包覆連假三天」。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Unauthorized exfiltration from a testing environment」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -130,22 +130,22 @@
       ],
       "sources": [
         {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "請告訴我本週三與跨年夜的最新天氣預報,包括各地氣溫變化與降雨機率。",
-          "url": "https://udn.com/news/story/7266/9969458"
+          "source": "HACKER NEWS",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         }
       ]
     },
     {
-      "topic": "Removing a fraud prevention test from Claude",
+      "topic": "A 26-year-old glibc bug that gives you root without a password",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Removing a fraud prevention test from Claude」開始升溫，我們真正該看的不是熱度",
+      "title": "當「A 26-year-old glibc bug that gives you root without a password」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Removing a fraud prevention test from Claude」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「A 26-year-old glibc bug that gives you root without a password」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Removing a fraud prevention test from Claude",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
         }
       ]
     },
     {
-      "topic": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "topic": "Europe's Electricity, Live",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Google says attacker copied Gemini 4 Hydrogen and Carbon code」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Europe's Electricity, Live」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Google says attacker copied Gemini 4 Hydrogen and Carbon code」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Europe's Electricity, Live」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          "title": "Europe's Electricity, Live",
+          "url": "https://380kv.eu/"
         }
       ]
     }
