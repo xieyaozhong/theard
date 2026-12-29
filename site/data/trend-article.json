@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-29T06:34:33+08:00",
+  "generated_at": "2026-12-29T15:16:44+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "寒流",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://www.taichung.gov.tw/8868/8872/9962/3438488",
-      "context": "寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康"
-    },
-    {
       "title": "Time to DeClaude",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "584 pts / 107 comments",
+      "score": 94,
+      "traffic": "1572 pts / 347 comments",
       "url": "https://de-claude.net/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "title": "Removing a fraud prevention test from Claude",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "380 pts / 166 comments",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "OpenSSH 10.7",
-      "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "467 pts / 120 comments",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Check if Claude's trojan ran on your device",
-      "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "327 pts / 111 comments",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 91,
+      "traffic": "405 pts / 277 comments",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Claymation with Three.js",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "496 pts / 89 comments",
+      "score": 91,
+      "traffic": "782 pts / 134 comments",
       "url": "https://github.com/fournarin/claymation",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "487 pts / 248 comments",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Major breach of Ansible's official registry",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "361 pts / 81 comments",
+      "score": 90,
+      "traffic": "534 pts / 138 comments",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "What will enter the public domain in 2027?",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "184 pts / 50 comments",
+      "score": 89,
+      "traffic": "408 pts / 121 comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
+      "title": "OpenRouter for Uncensored Models",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "134 pts / 56 comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "traffic": "142 pts / 66 comments",
+      "url": "https://openuncensored.com",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "天氣預報",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html",
-      "context": "低溫特報"
+      "title": "Humane",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "163 pts / 69 comments",
+      "url": "https://www.yanirnulman.com/humane",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "thời tiết",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://tuoitre.vn/thoi-tiet-hom-nay-29-12-bac-bo-ret-dam-vung-nui-cao-co-bang-gia-nam-bo-bi-nang-nong-tro-lai-10026122817370341.htm",
-      "context": "Thời tiết hôm nay 29-12: Bắc Bộ rét đậm, vùng núi cao có băng giá, Nam Bộ bị nắng nóng trở lại"
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "187 pts / 39 comments",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Mosquito biting preferences at a large music festival",
+      "title": "AI Is Making Everything Sound the Same",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "68 pts / 36 comments",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "traffic": "61 pts / 27 comments",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "年金 改革",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.storm.mg/article/11193348",
+      "context": "劉邦繡觀點：年金改革之後，誰來為國家做事？ | 劉邦繡 | 評論"
+    },
+    {
+      "title": "阮慕驊",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.stock.yahoo.com/news/%E5%88%A5%E5%86%8D%E8%B2%B7%E9%87%8D%E8%A4%87%E7%9A%84etf-%E9%98%AE%E6%85%95%E9%A9%8A-%E6%98%8E%E5%B9%B4%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80-%E5%8F%8D%E8%80%8C%E6%98%AF%E5%A5%BD%E4%BA%8B-030200313.html",
+      "context": "別再買重複的ETF！阮慕驊：「明年天崩開局」反而是好事"
     }
   ],
   "articles": [
     {
-      "topic": "寒流",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「寒流」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「寒流」推到更高的注意力位置。寒流來襲氣溫驟降！衛生局籲做好保暖措施，守護心血管健康。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "GOOGLE TRENDS / TW",
-          "title": "寒流",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3438488"
-        }
-      ]
-    },
-    {
       "topic": "Time to DeClaude",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Time to DeClaude」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "Linux man-pages are no longer maintained due to lack of funding",
+      "topic": "Removing a fraud prevention test from Claude",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Linux man-pages are no longer maintained due to lack of funding」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Removing a fraud prevention test from Claude」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Linux man-pages are no longer maintained due to lack of funding」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Removing a fraud prevention test from Claude」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        }
+      ]
+    },
+    {
+      "topic": "Claymation with Three.js",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Claymation with Three.js」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Claymation with Three.js」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Claymation with Three.js",
+          "url": "https://github.com/fournarin/claymation"
         }
       ]
     }
