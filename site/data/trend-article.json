@@ -1,145 +1,109 @@
 {
-  "generated_at": "2026-12-30T14:40:00+08:00",
+  "generated_at": "2026-12-31T01:04:14+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Unauthorized exfiltration from a testing environment",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
       "source": "HACKER NEWS",
-      "score": 96,
-      "traffic": "1623 pts / 815 comments",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 95,
+      "traffic": "1326 pts / 584 comments",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "972 pts / 398 comments",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 94,
+      "traffic": "856 pts / 567 comments",
+      "url": "https://news.ycombinator.com/item?id=51090202",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Ask HN: Best short but information dense books?",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "475 pts / 341 comments",
+      "score": 93,
+      "traffic": "738 pts / 492 comments",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Europe's Electricity, Live",
+      "title": "跨年夜",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 90,
+      "traffic": "10000+",
+      "url": "https://udn.com/news/story/7266/9971465",
+      "context": "跨年夜變天！ 看曙光往中南部跑…兩波冷空氣襲台 中間只有一天空檔"
+    },
+    {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "657 pts / 275 comments",
-      "url": "https://380kv.eu/",
+      "score": 89,
+      "traffic": "262 pts / 159 comments",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Why is everyone making the same game?",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "460 pts / 326 comments",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "The next wave of software innovation will come from removing layers",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "214 pts / 111 comments",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
       "source": "HACKER NEWS",
       "score": 87,
-      "traffic": "261 pts / 33 comments",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "traffic": "160 pts / 82 comments",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "234 pts / 22 comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "context": "High-engagement technology discussion"
+      "title": "川 普",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "213 pts / 35 comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
       "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "112 pts / 46 comments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "traffic": "100 pts / 59 comments",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "127 pts / 23 comments",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "traffic": "95 pts / 27 comments",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "France's National Assembly website defaced",
+      "title": "Debunking the cats vs. snakes response time myth",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "89 pts / 16 comments",
-      "url": "https://www.assemblee-nationale.fr/",
+      "traffic": "54 pts / 36 comments",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "地震",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.cmoney.tw/forum/article/192515108",
+      "context": "台北士林區發生規模3.1地震 最大震度1級"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "66 pts / 2 comments",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "Unauthorized exfiltration from a testing environment",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Unauthorized exfiltration from a testing environment」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Unauthorized exfiltration from a testing environment」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        }
-      ]
-    },
-    {
       "topic": "A 26-year-old glibc bug that gives you root without a password",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「A 26-year-old glibc bug that gives you root without a password」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -169,6 +133,42 @@
           "source": "HACKER NEWS",
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        }
+      ]
+    },
+    {
+      "topic": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Ask HN: Is requiring Full Disk Access for a coding test normal now?」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Ask HN: Is requiring Full Disk Access for a coding test normal now?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+          "url": "https://news.ycombinator.com/item?id=51090202"
         }
       ]
     },
