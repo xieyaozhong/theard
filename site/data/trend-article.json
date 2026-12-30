@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-30T07:43:39+08:00",
+  "generated_at": "2026-12-30T14:40:00+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Unauthorized exfiltration from a testing environment",
       "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1459 pts / 739 comments",
+      "score": 96,
+      "traffic": "1623 pts / 815 comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "538 pts / 194 comments",
+      "score": 93,
+      "traffic": "972 pts / 398 comments",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "532 pts / 222 comments",
-      "url": "https://380kv.eu/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Ask HN: Best short but information dense books?",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "192 pts / 145 comments",
+      "score": 92,
+      "traffic": "475 pts / 341 comments",
       "url": "https://news.ycombinator.com/item?id=51109767",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "657 pts / 275 comments",
+      "url": "https://380kv.eu/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Why is everyone making the same game?",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "127 pts / 45 comments",
+      "score": 91,
+      "traffic": "460 pts / 326 comments",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "title": "The next wave of software innovation will come from removing layers",
       "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "118 pts / 48 comments",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "公職 人員",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "120 pts / 21 comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "score": 88,
+      "traffic": "214 pts / 111 comments",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "108 pts / 10 comments",
+      "score": 87,
+      "traffic": "261 pts / 33 comments",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "新聞",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://news.yahoo.co.jp/pickup/6608071",
-      "context": "新聞販売店火災 5人目の遺体発見"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "234 pts / 22 comments",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "The next wave of software innovation will come from removing layers",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "48 pts / 14 comments",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "score": 86,
+      "traffic": "213 pts / 35 comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "112 pts / 46 comments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "A £6 radar motion sensor that detects people through a closed door",
       "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "41 pts / 8 comments",
+      "score": 84,
+      "traffic": "127 pts / 23 comments",
       "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "France's National Assembly website defaced",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "89 pts / 16 comments",
+      "url": "https://www.assemblee-nationale.fr/",
       "context": "High-engagement technology discussion"
     }
   ],
@@ -173,15 +173,15 @@
       ]
     },
     {
-      "topic": "Europe's Electricity, Live",
+      "topic": "Ask HN: Best short but information dense books?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Europe's Electricity, Live」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ask HN: Best short but information dense books?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Europe's Electricity, Live」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ask HN: Best short but information dense books?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Europe's Electricity, Live",
-          "url": "https://380kv.eu/"
+          "title": "Ask HN: Best short but information dense books?",
+          "url": "https://news.ycombinator.com/item?id=51109767"
         }
       ]
     }
