@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-31T01:04:14+08:00",
+  "generated_at": "2026-12-31T07:40:47+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "source": "HACKER NEWS",
-      "score": 95,
-      "traffic": "1326 pts / 584 comments",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "856 pts / 567 comments",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
+      "title": "Ladybird is now available for Windows",
       "source": "HACKER NEWS",
       "score": 93,
-      "traffic": "738 pts / 492 comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "traffic": "825 pts / 415 comments",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "跨年夜",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 90,
-      "traffic": "10000+",
-      "url": "https://udn.com/news/story/7266/9971465",
-      "context": "跨年夜變天！ 看曙光往中南部跑…兩波冷空氣襲台 中間只有一天空檔"
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "639 pts / 134 comments",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "title": "Down the USB-C rabbit hole",
       "source": "HACKER NEWS",
       "score": 89,
-      "traffic": "262 pts / 159 comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "traffic": "274 pts / 166 comments",
+      "url": "https://chuck.is/usb-c/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "title": "Shrooms.md – recreational drugs for your agent",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "160 pts / 82 comments",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "score": 89,
+      "traffic": "344 pts / 114 comments",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "川 普",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "260 pts / 99 comments",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "輝 達",
       "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
+      "score": 84,
+      "traffic": "1000+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
     },
     {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "100 pts / 59 comments",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "title": "NIST – Cryptographic Algorithm Transitions",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "95 pts / 27 comments",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "traffic": "112 pts / 26 comments",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Debunking the cats vs. snakes response time myth",
+      "title": "Terminal Graphics Kit",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "78 pts / 39 comments",
+      "url": "https://www.tgk.dev/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "100 pts / 26 comments",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "54 pts / 36 comments",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "traffic": "86 pts / 18 comments",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "地震",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 82,
-      "traffic": "500+",
-      "url": "https://www.cmoney.tw/forum/article/192515108",
-      "context": "台北士林區發生規模3.1地震 最大震度1級"
-    },
-    {
-      "title": "Ladybird is now available for Windows",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
       "source": "HACKER NEWS",
       "score": 81,
-      "traffic": "66 pts / 2 comments",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "traffic": "56 pts / 9 comments",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "41 pts / 7 comments",
+      "url": "https://arxiv.org/abs/2612.40127",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "A 26-year-old glibc bug that gives you root without a password",
+      "topic": "Ladybird is now available for Windows",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「A 26-year-old glibc bug that gives you root without a password」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ladybird is now available for Windows」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「A 26-year-old glibc bug that gives you root without a password」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ladybird is now available for Windows」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "title": "Ladybird is now available for Windows",
+          "url": "https://ladybird.org/posts/windows-alpha/"
         }
       ]
     },
     {
-      "topic": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "topic": "How LLMs work, an intuitive and visual guide",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「Ask HN: Is requiring Full Disk Access for a coding test normal now?」開始升溫，我們真正該看的不是熱度",
+      "title": "當「How LLMs work, an intuitive and visual guide」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: Is requiring Full Disk Access for a coding test normal now?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「How LLMs work, an intuitive and visual guide」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-          "url": "https://news.ycombinator.com/item?id=51090202"
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/"
         }
       ]
     },
     {
-      "topic": "Ask HN: Best short but information dense books?",
+      "topic": "Down the USB-C rabbit hole",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Ask HN: Best short but information dense books?」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Down the USB-C rabbit hole」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ask HN: Best short but information dense books?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Down the USB-C rabbit hole」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ask HN: Best short but information dense books?",
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "title": "Down the USB-C rabbit hole",
+          "url": "https://chuck.is/usb-c/"
         }
       ]
     }
