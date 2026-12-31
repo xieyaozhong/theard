@@ -1,145 +1,109 @@
 {
-  "generated_at": "2027-01-01T01:16:22+08:00",
+  "generated_at": "2027-01-01T07:40:07+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1106 pts / 396 comments",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "584 pts / 241 comments",
+      "score": 94,
+      "traffic": "1249 pts / 447 comments",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Tell HN: Happy New Year",
+      "title": "Claude Sift Beacon Evidence",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "465 pts / 165 comments",
-      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 93,
+      "traffic": "566 pts / 524 comments",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
+      "title": "Grok 5",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "116 pts / 74 comments",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 92,
+      "traffic": "522 pts / 374 comments",
+      "url": "https://spacexsi.com/news/grok-5",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "124 pts / 83 comments",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 89,
+      "traffic": "440 pts / 101 comments",
+      "url": "https://river.ai/river-1-base",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "192 pts / 59 comments",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 88,
+      "traffic": "247 pts / 105 comments",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "2027",
+      "title": "台積電",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870449",
-      "context": "New year countdown"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "Performance Prompts",
-      "source": "HACKER NEWS",
+      "title": "藝人",
+      "source": "GOOGLE TRENDS / TW",
       "score": 85,
-      "traffic": "165 pts / 31 comments",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "context": "High-engagement technology discussion"
+      "traffic": "2000+",
+      "url": "https://www.storm.mg/lifestyle/11196422",
+      "context": "2027中國跨年卡司出爐！台灣18位藝人到場，陳妍希、動力火車、張鈞甯...央視等5 大平台名單一次看"
     },
     {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "96 pts / 64 comments",
-      "url": "https://ghuntley.com/quine/",
-      "context": "High-engagement technology discussion"
+      "title": "謝金河",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "Niri 26.12 Released",
+      "title": "李 多 慧",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.sports.yahoo.com/news/%E6%AC%8A%E5%96%9C%E5%8E%9F%E6%98%94-%E6%93%8A%E6%95%97%E6%9D%8E%E7%8F%A0%E7%8F%A2-%E7%A7%81%E4%B8%8B%E5%8D%BB%E6%98%AF%E5%A5%BD%E5%8F%8B-%E7%99%BC%E6%96%87%E5%91%8A%E5%88%A5%E5%91%B3%E5%85%A8%E9%BE%8D-2%E5%A4%A7%E9%9F%93%E6%8F%B4%E5%A5%B3%E7%A5%9E-082400633.html",
+      "context": "權喜原昔「擊敗李珠珢」私下卻是好友 發文告別味全龍「2大韓援女神」暖回應…富邦球迷嗨了"
+    },
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
       "source": "HACKER NEWS",
       "score": 84,
-      "traffic": "88 pts / 36 comments",
-      "url": "https://lwn.net/Articles/1117144/",
+      "traffic": "71 pts / 41 comments",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Home Assistant, beyond the light switch",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "source": "HACKER NEWS",
       "score": 83,
-      "traffic": "67 pts / 33 comments",
-      "url": "https://dr-knz.net/ha/",
+      "traffic": "64 pts / 34 comments",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "new year's day",
+      "title": "投資",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
-      "context": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     }
   ],
   "articles": [
     {
-      "topic": "Claude Sift Beacon Evidence",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Claude Sift Beacon Evidence」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Claude Sift Beacon Evidence」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-        }
-      ]
-    },
-    {
       "topic": "ChatGPT Desktop uploads local code with training and analytics off",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「ChatGPT Desktop uploads local code with training and analytics off」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "Tell HN: Happy New Year",
+      "topic": "Claude Sift Beacon Evidence",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Tell HN: Happy New Year」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Claude Sift Beacon Evidence」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Tell HN: Happy New Year」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Claude Sift Beacon Evidence」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Tell HN: Happy New Year",
-          "url": "https://news.ycombinator.com/item?id=51130763"
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ]
+    },
+    {
+      "topic": "Grok 5",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Grok 5」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Grok 5」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Grok 5",
+          "url": "https://spacexsi.com/news/grok-5"
         }
       ]
     }
