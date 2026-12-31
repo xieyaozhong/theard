@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-31T07:40:47+08:00",
+  "generated_at": "2026-12-31T14:35:08+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "Ladybird is now available for Windows",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "825 pts / 415 comments",
+      "score": 94,
+      "traffic": "1060 pts / 489 comments",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "639 pts / 134 comments",
+      "score": 92,
+      "traffic": "911 pts / 194 comments",
       "url": "https://www.jonathanlhuang.com/llms/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Down the USB-C rabbit hole",
+      "title": "NIST – Cryptographic Algorithm Transitions",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "274 pts / 166 comments",
-      "url": "https://chuck.is/usb-c/",
+      "score": 91,
+      "traffic": "481 pts / 316 comments",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "344 pts / 114 comments",
+      "score": 90,
+      "traffic": "482 pts / 148 comments",
       "url": "https://github.com/xraymemory/shrooms.md",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "title": "Down the USB-C rabbit hole",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "260 pts / 99 comments",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 90,
+      "traffic": "385 pts / 233 comments",
+      "url": "https://chuck.is/usb-c/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "輝 達",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "319 pts / 147 comments",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "source": "HACKER NEWS",
+      "score": 89,
+      "traffic": "397 pts / 98 comments",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "成長 津貼",
       "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://udn.com/news/story/7314/9972918",
+      "context": "5千元成長津貼明年1月4日起分流登記 免納所得稅"
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "散戶",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://finance.ettoday.net/news/3297669",
+      "context": "台股211萬人消失！散戶曝慘況「都套在山頂」：連0050都套牢"
+    },
+    {
+      "title": "Request Your Claude Data",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "112 pts / 26 comments",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 85,
+      "traffic": "197 pts / 21 comments",
+      "url": "https://declauding.org/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Terminal Graphics Kit",
+      "title": "Computer, Please",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "78 pts / 39 comments",
-      "url": "https://www.tgk.dev/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "100 pts / 26 comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "86 pts / 18 comments",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "score": 85,
+      "traffic": "129 pts / 43 comments",
+      "url": "https://computerplease.dev/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
       "source": "HACKER NEWS",
-      "score": 81,
-      "traffic": "56 pts / 9 comments",
+      "score": 85,
+      "traffic": "149 pts / 44 comments",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "source": "HACKER NEWS",
-      "score": 80,
-      "traffic": "41 pts / 7 comments",
-      "url": "https://arxiv.org/abs/2612.40127",
       "context": "High-engagement technology discussion"
     }
   ],
@@ -173,15 +173,15 @@
       ]
     },
     {
-      "topic": "Down the USB-C rabbit hole",
+      "topic": "NIST – Cryptographic Algorithm Transitions",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Down the USB-C rabbit hole」開始升溫，我們真正該看的不是熱度",
+      "title": "當「NIST – Cryptographic Algorithm Transitions」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Down the USB-C rabbit hole」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「NIST – Cryptographic Algorithm Transitions」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Down the USB-C rabbit hole",
-          "url": "https://chuck.is/usb-c/"
+          "title": "NIST – Cryptographic Algorithm Transitions",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
         }
       ]
     }
