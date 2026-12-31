@@ -1,115 +1,115 @@
 {
-  "generated_at": "2026-12-31T14:35:08+08:00",
+  "generated_at": "2027-01-01T01:16:22+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "Ladybird is now available for Windows",
+      "title": "Claude Sift Beacon Evidence",
       "source": "HACKER NEWS",
       "score": 94,
-      "traffic": "1060 pts / 489 comments",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "traffic": "1106 pts / 396 comments",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "911 pts / 194 comments",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "source": "HACKER NEWS",
       "score": 91,
-      "traffic": "481 pts / 316 comments",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "traffic": "584 pts / 241 comments",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
+      "title": "Tell HN: Happy New Year",
       "source": "HACKER NEWS",
       "score": 90,
-      "traffic": "482 pts / 148 comments",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "traffic": "465 pts / 165 comments",
+      "url": "https://news.ycombinator.com/item?id=51130763",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Down the USB-C rabbit hole",
+      "title": "\"Good Enough\" Local Inference on Mac",
       "source": "HACKER NEWS",
-      "score": 90,
-      "traffic": "385 pts / 233 comments",
-      "url": "https://chuck.is/usb-c/",
+      "score": 86,
+      "traffic": "116 pts / 74 comments",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "319 pts / 147 comments",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 86,
+      "traffic": "124 pts / 83 comments",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "397 pts / 98 comments",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 86,
+      "traffic": "192 pts / 59 comments",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "成長 津貼",
+      "title": "2027",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
-      "url": "https://udn.com/news/story/7314/9972918",
-      "context": "5千元成長津貼明年1月4日起分流登記 免納所得稅"
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870449",
+      "context": "New year countdown"
     },
     {
-      "title": "散戶",
+      "title": "Performance Prompts",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "165 pts / 31 comments",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "source": "HACKER NEWS",
+      "score": 85,
+      "traffic": "96 pts / 64 comments",
+      "url": "https://ghuntley.com/quine/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "source": "HACKER NEWS",
+      "score": 84,
+      "traffic": "88 pts / 36 comments",
+      "url": "https://lwn.net/Articles/1117144/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "67 pts / 33 comments",
+      "url": "https://dr-knz.net/ha/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "new year's day",
       "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://finance.ettoday.net/news/3297669",
-      "context": "台股211萬人消失！散戶曝慘況「都套在山頂」：連0050都套牢"
-    },
-    {
-      "title": "Request Your Claude Data",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "197 pts / 21 comments",
-      "url": "https://declauding.org/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Computer, Please",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "129 pts / 43 comments",
-      "url": "https://computerplease.dev/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "source": "HACKER NEWS",
-      "score": 85,
-      "traffic": "149 pts / 44 comments",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "context": "High-engagement technology discussion"
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
+      "context": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT"
     }
   ],
   "articles": [
     {
-      "topic": "Ladybird is now available for Windows",
+      "topic": "Claude Sift Beacon Evidence",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「Ladybird is now available for Windows」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Claude Sift Beacon Evidence」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Ladybird is now available for Windows」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Claude Sift Beacon Evidence」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -131,21 +131,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Ladybird is now available for Windows",
-          "url": "https://ladybird.org/posts/windows-alpha/"
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
         }
       ]
     },
     {
-      "topic": "How LLMs work, an intuitive and visual guide",
+      "topic": "ChatGPT Desktop uploads local code with training and analytics off",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「How LLMs work, an intuitive and visual guide」開始升溫，我們真正該看的不是熱度",
+      "title": "當「ChatGPT Desktop uploads local code with training and analytics off」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「How LLMs work, an intuitive and visual guide」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「ChatGPT Desktop uploads local code with training and analytics off」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,21 +167,21 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "How LLMs work, an intuitive and visual guide",
-          "url": "https://www.jonathanlhuang.com/llms/"
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
         }
       ]
     },
     {
-      "topic": "NIST – Cryptographic Algorithm Transitions",
+      "topic": "Tell HN: Happy New Year",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「NIST – Cryptographic Algorithm Transitions」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Tell HN: Happy New Year」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「NIST – Cryptographic Algorithm Transitions」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Tell HN: Happy New Year」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +203,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "NIST – Cryptographic Algorithm Transitions",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+          "title": "Tell HN: Happy New Year",
+          "url": "https://news.ycombinator.com/item?id=51130763"
         }
       ]
     }
