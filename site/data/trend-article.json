@@ -1,49 +1,33 @@
 {
-  "generated_at": "2027-01-01T07:40:07+08:00",
+  "generated_at": "2027-01-01T15:03:51+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "source": "HACKER NEWS",
-      "score": 94,
-      "traffic": "1249 pts / 447 comments",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Claude Sift Beacon Evidence",
       "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "566 pts / 524 comments",
+      "score": 94,
+      "traffic": "819 pts / 601 comments",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Grok 5",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "522 pts / 374 comments",
-      "url": "https://spacexsi.com/news/grok-5",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "source": "HACKER NEWS",
-      "score": 89,
-      "traffic": "440 pts / 101 comments",
+      "score": 92,
+      "traffic": "776 pts / 186 comments",
       "url": "https://river.ai/river-1-base",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "247 pts / 105 comments",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "score": 87,
+      "traffic": "254 pts / 45 comments",
+      "url": "https://thelastshelf.org/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "台積電",
+      "title": "莊翠雲",
       "source": "GOOGLE TRENDS / TW",
       "score": 85,
       "traffic": "2000+",
@@ -51,95 +35,75 @@
       "context": ""
     },
     {
-      "title": "藝人",
-      "source": "GOOGLE TRENDS / TW",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "source": "HACKER NEWS",
       "score": 85,
-      "traffic": "2000+",
-      "url": "https://www.storm.mg/lifestyle/11196422",
-      "context": "2027中國跨年卡司出爐！台灣18位藝人到場，陳妍希、動力火車、張鈞甯...央視等5 大平台名單一次看"
-    },
-    {
-      "title": "謝金河",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
-    },
-    {
-      "title": "李 多 慧",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/%E6%AC%8A%E5%96%9C%E5%8E%9F%E6%98%94-%E6%93%8A%E6%95%97%E6%9D%8E%E7%8F%A0%E7%8F%A2-%E7%A7%81%E4%B8%8B%E5%8D%BB%E6%98%AF%E5%A5%BD%E5%8F%8B-%E7%99%BC%E6%96%87%E5%91%8A%E5%88%A5%E5%91%B3%E5%85%A8%E9%BE%8D-2%E5%A4%A7%E9%9F%93%E6%8F%B4%E5%A5%B3%E7%A5%9E-082400633.html",
-      "context": "權喜原昔「擊敗李珠珢」私下卻是好友 發文告別味全龍「2大韓援女神」暖回應…富邦球迷嗨了"
-    },
-    {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "71 pts / 41 comments",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "traffic": "76 pts / 60 comments",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "title": "Open Problems in History",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "64 pts / 34 comments",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 85,
+      "traffic": "148 pts / 44 comments",
+      "url": "https://historyproblems.com/about",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "投資",
+      "title": "儲蓄",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
       "url": "https://trends.google.com/trending?geo=TW",
       "context": ""
+    },
+    {
+      "title": "多家投顧看好台股2027年挑戰5萬至5萬7千點的最新分析與投資風險建議",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 82,
+      "traffic": "500+",
+      "url": "https://tw.stock.yahoo.com/news/%E9%83%AD%E5%93%B2%E6%A6%AE%E5%8F%88%E6%94%BE%E8%A9%B1%E4%BA%86-%E9%A0%90%E5%91%8A%E5%8F%B0%E8%82%A12027%E5%B9%B4%E8%A1%9D6%E8%90%AC%E9%BB%9E-%E6%88%91%E6%98%AF%E7%82%BA%E6%9C%AA%E4%BE%86%E5%AD%98%E5%9C%A8%E7%9A%84%E7%94%B7%E4%BA%BA-%E9%BB%9E%E5%90%8D%E9%80%99%E6%AA%94-%E7%9C%8B%E5%88%B02000%E5%85%83-014000676.html",
+      "context": "郭哲榮又放話了！預告台股2027年衝6萬點「我是為未來存在的男人」 點名這檔：看到2000元"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "63 pts / 25 comments",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "61 pts / 4 comments",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "54 pts / 1 comments",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "獎金",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 79,
+      "traffic": "200+",
+      "url": "https://udn.com/news/story/7241/9972284",
+      "context": "獨／長榮海運今發年終市場估平均約18個月| 產業綜合| 產經"
     }
   ],
   "articles": [
     {
-      "topic": "ChatGPT Desktop uploads local code with training and analytics off",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「ChatGPT Desktop uploads local code with training and analytics off」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「ChatGPT Desktop uploads local code with training and analytics off」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-        }
-      ]
-    },
-    {
       "topic": "Claude Sift Beacon Evidence",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Claude Sift Beacon Evidence」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "Grok 5",
+      "topic": "River-1-Base: 2.66T-parameter open-weight model",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「Grok 5」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「River-1-Base: 2.66T-parameter open-weight model」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「Grok 5」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「River-1-Base: 2.66T-parameter open-weight model」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "Grok 5",
-          "url": "https://spacexsi.com/news/grok-5"
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base"
+        }
+      ]
+    },
+    {
+      "topic": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「The Last Shelf – A Project to Decentralize Anna's Archive」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「The Last Shelf – A Project to Decentralize Anna's Archive」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+          "url": "https://thelastshelf.org/"
         }
       ]
     }
