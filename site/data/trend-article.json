@@ -1,145 +1,109 @@
 {
-  "generated_at": "2027-01-02T14:34:37+08:00",
+  "generated_at": "2027-01-03T00:20:54+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "source": "HACKER NEWS",
-      "score": 93,
-      "traffic": "553 pts / 495 comments",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "context": "High-engagement technology discussion"
-    },
-    {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "455 pts / 414 comments",
+      "score": 93,
+      "traffic": "682 pts / 598 comments",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "TRELLIS.3",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "765 pts / 245 comments",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Stewart Brand has died",
       "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "334 pts / 54 comments",
+      "score": 91,
+      "traffic": "773 pts / 138 comments",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "source": "HACKER NEWS",
+      "score": 91,
+      "traffic": "602 pts / 224 comments",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
       "source": "HACKER NEWS",
       "score": 88,
-      "traffic": "213 pts / 101 comments",
-      "url": "https://ooopsie.dev/",
+      "traffic": "243 pts / 85 comments",
+      "url": "https://42-decks.vercel.app/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "164 pts / 77 comments",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "207 pts / 68 comments",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
       "source": "HACKER NEWS",
       "score": 86,
-      "traffic": "202 pts / 56 comments",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "traffic": "172 pts / 45 comments",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "台股去年大盤漲幅超過34%創史上最大漲點紀錄,但為何許多投資人卻表示白忙一場且買在高點?",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "source": "HACKER NEWS",
+      "score": 86,
+      "traffic": "195 pts / 58 comments",
+      "url": "https://font.subf.dev/?v=8",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "美伊衝突與油價急漲對台股開紅盤有什麼影響?大盤是否會回測37000點?",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 85,
+      "traffic": "2000+",
+      "url": "https://udn.com/news/story/124061/9976515",
+      "context": "美國伊朗又再互轟 彭博：油價最高漲至130美元"
+    },
+    {
+      "title": "thứ hạng của brighton gặp man utd",
       "source": "GOOGLE TRENDS / TW",
       "score": 84,
       "traffic": "1000+",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E7%B7%8A%E5%BC%B5%E4%BA%86-2026%E8%AD%89%E4%BA%A4%E7%A8%85%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A%E6%9B%9D%E5%85%89-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86%E5%A3%93%E4%B8%8D%E5%9E%AE-053738868.html",
-      "context": "台股周一緊張了？2026證交稅驚人數據曝光 外資狂賣3.5兆壓不垮「他改坐國際主桌」"
+      "url": "https://m.dongqiudi.com/vi/article/100116155",
+      "context": "Ngoại hạng Anh: Hinshelwood ghi bàn trong lần thứ 100 khoác áo Brighton gặp Man Utd"
     },
     {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "78 pts / 21 comments",
-      "url": "https://ghost.hack.build",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "anthropic",
+      "title": "男子跨年挑戰吞12顆葡萄卡食道送醫的詳細經過,以及醫師針對這項招桃花習俗的警告。",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
-      "context": "Anthropic's data scandal grows as more tracking tools surface"
+      "url": "https://trends.google.com/trending?geo=TW",
+      "context": ""
     },
     {
-      "title": "Turn your Mermaid architecture into claymotion",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
       "source": "HACKER NEWS",
-      "score": 82,
-      "traffic": "78 pts / 7 comments",
-      "url": "https://suvirbhargav.github.io/claymaid/",
+      "score": 81,
+      "traffic": "39 pts / 24 comments",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "source": "HACKER NEWS",
+      "score": 81,
+      "traffic": "62 pts / 10 comments",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Toronto Subway (Typeface)",
+      "source": "HACKER NEWS",
+      "score": 80,
+      "traffic": "43 pts / 8 comments",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
       "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
     {
-      "topic": "What if the bottleneck is software demand, not supply?",
-      "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "STRUCTURE × BEHAVIOR",
-      "title": "當「What if the bottleneck is software demand, not supply?」開始升溫，我們真正該看的不是熱度",
-      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
-      "sections": [
-        {
-          "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「What if the bottleneck is software demand, not supply?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
-        },
-        {
-          "label": "02 / UNDER THE SURFACE",
-          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
-        },
-        {
-          "label": "03 / SECOND ORDER",
-          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
-        },
-        {
-          "label": "04 / COUNTERPOINT",
-          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
-        },
-        {
-          "label": "05 / THE QUESTION",
-          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
-        }
-      ],
-      "sources": [
-        {
-          "source": "HACKER NEWS",
-          "title": "What if the bottleneck is software demand, not supply?",
-          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-        }
-      ]
-    },
-    {
       "topic": "Ask HN: What tools are you using to avoid AI lock in?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "TECH × ECONOMICS",
+      "angle": "STRUCTURE × BEHAVIOR",
       "title": "當「Ask HN: What tools are you using to avoid AI lock in?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
@@ -173,15 +137,15 @@
       ]
     },
     {
-      "topic": "TRELLIS.3",
+      "topic": "Stewart Brand has died",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
-      "angle": "SYSTEM × SECOND ORDER",
-      "title": "當「TRELLIS.3」開始升溫，我們真正該看的不是熱度",
+      "angle": "TECH × ECONOMICS",
+      "title": "當「Stewart Brand has died」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「TRELLIS.3」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Stewart Brand has died」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -203,8 +167,44 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "TRELLIS.3",
-          "url": "https://microsoft.github.io/TRELLIS.3/"
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+        }
+      ]
+    },
+    {
+      "topic": "Blood language: More sweat and tears than proper benchmarking",
+      "mode": "LOCAL / SIGNAL SYNTHESIS",
+      "angle": "SYSTEM × SECOND ORDER",
+      "title": "當「Blood language: More sweat and tears than proper benchmarking」開始升溫，我們真正該看的不是熱度",
+      "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
+      "sections": [
+        {
+          "label": "01 / WHAT CHANGED",
+          "text": "目前的公開訊號把「Blood language: More sweat and tears than proper benchmarking」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+        },
+        {
+          "label": "02 / UNDER THE SURFACE",
+          "text": "快速擴散的主題背後，通常至少有一項結構正在鬆動：成本下降、工具變得普及、規則重新配置、信任轉移，或新的入口讓原本無法參與的人進場。判斷趨勢最重要的不是預測搜尋量，而是辨認這項結構改變是否具有持續性。"
+        },
+        {
+          "label": "03 / SECOND ORDER",
+          "text": "第一層影響通常很直觀，例如更多使用、更多討論或更多投資；第二層才是長期差異真正發生的地方。平台會調整規則，工作角色會重新拆分，品牌與資本會改變分配方式，甚至原本不屬於這個市場的人也會進場。"
+        },
+        {
+          "label": "04 / COUNTERPOINT",
+          "text": "熱門也會製造錯覺。媒體集中報導、單一事件或社群情緒，都可能讓短期聲量看起來像長期需求。因此一個有用的反證問題是：如果明天熱搜消失，哪些行為、成本或制度變化仍然會留下？"
+        },
+        {
+          "label": "05 / THE QUESTION",
+          "text": "與其問這是不是下一個風口，更值得問的是：如果這個訊號代表的結構真的成立，六個月後人們會停止做哪件事，又會開始把什麼視為理所當然？"
+        }
+      ],
+      "sources": [
+        {
+          "source": "HACKER NEWS",
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
         }
       ]
     }
