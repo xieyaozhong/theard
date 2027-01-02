@@ -1,102 +1,102 @@
 {
-  "generated_at": "2027-01-02T07:46:29+08:00",
+  "generated_at": "2027-01-02T14:34:37+08:00",
   "mode": "LOCAL / AUTO SIGNAL SYNTHESIS",
   "signals": [
     {
       "title": "What if the bottleneck is software demand, not supply?",
       "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "421 pts / 419 comments",
+      "score": 93,
+      "traffic": "553 pts / 495 comments",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "localhost has automatic subdomains",
-      "source": "HACKER NEWS",
-      "score": 92,
-      "traffic": "834 pts / 192 comments",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "TRELLIS.3",
-      "source": "HACKER NEWS",
-      "score": 91,
-      "traffic": "621 pts / 209 comments",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "context": "High-engagement technology discussion"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "source": "HACKER NEWS",
-      "score": 88,
-      "traffic": "284 pts / 78 comments",
-      "url": "https://news.ycombinator.com/item?id=51150413",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "source": "HACKER NEWS",
-      "score": 87,
-      "traffic": "92 pts / 121 comments",
+      "score": 92,
+      "traffic": "455 pts / 414 comments",
       "url": "https://news.ycombinator.com/item?id=51147014",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "TRELLIS.3",
+      "source": "HACKER NEWS",
+      "score": 92,
+      "traffic": "765 pts / 245 comments",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "source": "HACKER NEWS",
+      "score": 88,
+      "traffic": "334 pts / 54 comments",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "context": "High-engagement technology discussion"
     },
     {
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "source": "HACKER NEWS",
-      "score": 86,
-      "traffic": "130 pts / 87 comments",
+      "score": 88,
+      "traffic": "213 pts / 101 comments",
       "url": "https://ooopsie.dev/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 85,
-      "traffic": "2000+",
-      "url": "https://udn.com/news/story/7266/9975616",
-      "context": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級"
-    },
-    {
-      "title": "巫師 對 馬刺",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://tw.sports.yahoo.com/news/%E8%A6%81%E8%B7%9F226%E5%85%AC%E5%88%86%E6%96%91%E9%A6%AC%E8%B7%B3%E7%90%83%E5%A5%BD%E9%9B%A3-%E5%B0%8F%E5%BE%8C%E8%A1%9B%E4%B8%8D%E8%AA%8D%E8%BC%B8%E5%85%A8%E5%8A%9B%E8%B7%B3%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-090040061.html",
-      "context": "要跟226公分斑馬跳球好難！小後衛不認輸全力跳畫面曝光"
-    },
-    {
-      "title": "5000 成長 津貼",
-      "source": "GOOGLE TRENDS / TW",
-      "score": 84,
-      "traffic": "1000+",
-      "url": "https://www.cna.com.tw/news/ahel/202612310271.aspx",
-      "context": "0至18歲成長津貼專戶可保管至28歲 8大QA一次看| 生活"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "HACKER NEWS",
+      "score": 87,
+      "traffic": "164 pts / 77 comments",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "context": "High-engagement technology discussion"
     },
     {
       "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
       "source": "HACKER NEWS",
-      "score": 84,
-      "traffic": "118 pts / 31 comments",
+      "score": 87,
+      "traffic": "207 pts / 68 comments",
       "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "Detecting speech without AI in just 18 KiB of C",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "source": "HACKER NEWS",
-      "score": 83,
-      "traffic": "93 pts / 23 comments",
-      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 86,
+      "traffic": "202 pts / 56 comments",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
       "context": "High-engagement technology discussion"
     },
     {
-      "title": "投資",
+      "title": "台股去年大盤漲幅超過34%創史上最大漲點紀錄,但為何許多投資人卻表示白忙一場且買在高點?",
+      "source": "GOOGLE TRENDS / TW",
+      "score": 84,
+      "traffic": "1000+",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E7%B7%8A%E5%BC%B5%E4%BA%86-2026%E8%AD%89%E4%BA%A4%E7%A8%85%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A%E6%9B%9D%E5%85%89-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86%E5%A3%93%E4%B8%8D%E5%9E%AE-053738868.html",
+      "context": "台股周一緊張了？2026證交稅驚人數據曝光 外資狂賣3.5兆壓不垮「他改坐國際主桌」"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "source": "HACKER NEWS",
+      "score": 83,
+      "traffic": "78 pts / 21 comments",
+      "url": "https://ghost.hack.build",
+      "context": "High-engagement technology discussion"
+    },
+    {
+      "title": "anthropic",
       "source": "GOOGLE TRENDS / TW",
       "score": 82,
       "traffic": "500+",
-      "url": "https://trends.google.com/trending?geo=TW",
-      "context": ""
+      "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+      "context": "Anthropic's data scandal grows as more tracking tools surface"
+    },
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "source": "HACKER NEWS",
+      "score": 82,
+      "traffic": "78 pts / 7 comments",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "context": "High-engagement technology discussion"
     }
   ],
   "articles": [
@@ -137,15 +137,15 @@
       ]
     },
     {
-      "topic": "localhost has automatic subdomains",
+      "topic": "Ask HN: What tools are you using to avoid AI lock in?",
       "mode": "LOCAL / SIGNAL SYNTHESIS",
       "angle": "TECH × ECONOMICS",
-      "title": "當「localhost has automatic subdomains」開始升溫，我們真正該看的不是熱度",
+      "title": "當「Ask HN: What tools are you using to avoid AI lock in?」開始升溫，我們真正該看的不是熱度",
       "dek": "熱門只告訴我們注意力正在移動；深度判斷要追的是成本、權力、行為與制度，究竟哪一個已經開始改變。",
       "sections": [
         {
           "label": "01 / WHAT CHANGED",
-          "text": "目前的公開訊號把「localhost has automatic subdomains」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
+          "text": "目前的公開訊號把「Ask HN: What tools are you using to avoid AI lock in?」推到更高的注意力位置。High-engagement technology discussion。但單一熱門事件本身並不足以構成趨勢，真正值得追的是它是否開始改變人們的選擇、組織的資源配置，或原本被視為固定不變的工作流程。"
         },
         {
           "label": "02 / UNDER THE SURFACE",
@@ -167,8 +167,8 @@
       "sources": [
         {
           "source": "HACKER NEWS",
-          "title": "localhost has automatic subdomains",
-          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014"
         }
       ]
     },
